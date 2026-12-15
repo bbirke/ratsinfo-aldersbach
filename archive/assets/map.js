@@ -11,6 +11,14 @@
   "use strict";
 
   var ROOT = document.documentElement.getAttribute("data-root") || "";
+  var SITE = document.documentElement.getAttribute("data-site") || ROOT;
+  var LANG = document.documentElement.getAttribute("data-lang") || "de";
+  var STR = {
+    en: { open: "Open decision", pdf: "Source PDF",
+          fail: "The map could not be loaded (offline, or the tile services are blocked). The place links on each decision still open OpenStreetMap." },
+    de: { open: "Beschluss öffnen", pdf: "Quell-PDF",
+          fail: "Die Karte konnte nicht geladen werden (offline oder die Tile-Services sind blockiert). Die Ortslinks bei jedem Beschluss öffnen weiterhin OpenStreetMap." }
+  }[LANG] || {};
   var PROVIDERS = [
     { tiles: "https://sgx.geodatenzentrum.de/wmts_basemapde/tile/1.0.0/de_basemapde_web_raster_farbe/default/GLOBAL_WEBMERCATOR/{z}/{y}/{x}.png",
       attr: 'Hintergrund &copy; GeoBasis-DE / BKG (<a href="https://www.basemap.de">basemap.de</a>) | Flurst&uuml;cke &copy; BayernAtlas (ALKIS)' },
@@ -33,14 +41,14 @@
   // resolves once the stylesheet has applied: Leaflet measures the container on creation
   function loadCss(href) {
     return new Promise(function (resolve) {
-      var l = document.createElement("link"); l.rel = "stylesheet"; l.href = ROOT + href;
+      var l = document.createElement("link"); l.rel = "stylesheet"; l.href = SITE + href;
       l.onload = resolve; l.onerror = resolve;
       document.head.appendChild(l);
     });
   }
   function loadJs(src) {
     return new Promise(function (resolve, reject) {
-      var s = document.createElement("script"); s.src = ROOT + src; s.onload = resolve; s.onerror = reject;
+      var s = document.createElement("script"); s.src = SITE + src; s.onload = resolve; s.onerror = reject;
       document.head.appendChild(s);
     });
   }
@@ -96,7 +104,7 @@
 
   function makeMap(el, provider) {
     var map = L.map(el, { scrollWheelZoom: false, zoomControl: true });
-    L.Icon.Default.imagePath = ROOT + "vendor/leaflet/images/";
+    L.Icon.Default.imagePath = SITE + "vendor/leaflet/images/";
     L.tileLayer(provider.tiles, { maxZoom: 19, attribution: provider.attr }).addTo(map);
     // wheel zoom only after the user has engaged with the map (no scroll traps)
     map.once("focus click", function () { map.scrollWheelZoom.enable(); });
@@ -105,21 +113,21 @@
 
   function marker(item, pin) {
     var c = pinColor(pin);
+    var label = LANG === "de" ? (item.g || item.s) : item.s;
     var m = L.circleMarker([pin.lat, pin.lon], {
       color: c, weight: 2, fillColor: c, fillOpacity: 0.4, radius: pin.local ? (pin.approx ? 7 : 8) : 6
     });
     m.bindPopup(
       "<div class='bamap-popup'><b>" + esc(pin.name) + (pin.approx ? " *" : "") + "</b>" +
       "<span class='k'>" + esc(item.d) + " &middot; TOP " + esc(item.t) + "</span><br>" +
-      esc(item.s).slice(0, 170) + "<br>" +
-      "<a href='" + esc(ROOT + item.p) + "'>Open decision</a> &middot; " +
-      "<a href='" + esc(ROOT + item.pg) + "'>Source PDF</a></div>", { maxWidth: 300 });
+      esc(label).slice(0, 170) + "<br>" +
+      "<a href='" + esc(ROOT + item.p) + "'>" + esc(STR.open) + "</a> &middot; " +
+      "<a href='" + esc(SITE + item.pg) + "'>" + esc(STR.pdf) + "</a></div>", { maxWidth: 300 });
     return m;
   }
 
   function fail(host) {
-    host.innerHTML = "<div class='bamap-note'><p>The map could not be loaded (offline, or the tile services are blocked). " +
-      "The place links on each decision still open OpenStreetMap.</p></div>";
+    host.innerHTML = "<div class='bamap-note'><p>" + esc(STR.fail) + "</p></div>";
   }
 
   function mountAll(host) {

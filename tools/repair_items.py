@@ -9,14 +9,13 @@ import json
 import re
 import sys
 import time
-import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.stdout.reconfigure(encoding="utf-8")
 from verify import norm, squash, top_key  # noqa: E402
-from extract_items import MODEL, MODEL_URL, parse_lenient  # noqa: E402
+from extract_items import MAX_PARALLEL, chat, parse_lenient  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 ITEMS = ROOT / "data/items.jsonl"
@@ -82,25 +81,14 @@ def item_problems(it: dict, page_lines: dict) -> list[str]:
 
 
 def call_repair(it: dict) -> dict:
-    body = {
-        "model": MODEL,
-        "messages": [
-            {"role": "user", "content": REPAIR_PROMPT.format(problems="\n".join(f"- {p}" for p in it["_problems"]))},
-            {"role": "user", "content": "Previous answer (JSON):\n" + json.dumps({
-                "subject": it["subject"], "decision": it["decision"], "topic": it["topic"],
-                "facts": it["facts"], "quote": it["quote"],
-            }, ensure_ascii=False)},
-            {"role": "user", "content": "Source text (verbatim German):\n" + it["source_text_display"]},
-        ],
-        "temperature": 0,
-        "max_tokens": 1600,
-        "reasoning_effort": "low",
-    }
-    req = urllib.request.Request(MODEL_URL, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=600) as r:
-        out = json.loads(r.read().decode("utf-8"))
-    content = out["choices"][0]["message"]["content"].strip()
-    content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content, flags=re.S)
+    content = chat([
+        {"role": "user", "content": REPAIR_PROMPT.format(problems="\n".join(f"- {p}" for p in it["_problems"]))},
+        {"role": "user", "content": "Previous answer (JSON):\n" + json.dumps({
+            "subject": it["subject"], "decision": it["decision"], "topic": it["topic"],
+            "facts": it["facts"], "quote": it["quote"],
+        }, ensure_ascii=False)},
+        {"role": "user", "content": "Source text (verbatim German):\n" + it["source_text_display"]},
+    ])
     return parse_lenient(content)
 
 
@@ -130,7 +118,7 @@ def main():
             except Exception as e:
                 return it["id"], {"__error__": str(e)}
 
-        with ThreadPoolExecutor(max_workers=8) as pool:
+        with ThreadPoolExecutor(max_workers=MAX_PARALLEL) as pool:
             for fut in as_completed([pool.submit(work, it) for it in todo]):
                 iid, data = fut.result()
                 if "__error__" not in data:

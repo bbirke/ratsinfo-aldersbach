@@ -26,7 +26,16 @@ OUT_DIR = ROOT / "data/extracted"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 HEADER_RE = re.compile(r"^Infos aus der .*(?:Gemeinderat|Sitzung).*", re.I)
-TOP_RE = re.compile(r"^TOP\s*(\d+)\s*(?:[-–/]\s*(\d+)|(?:und|bis)\s+(\d+))?$", re.I)
+_NUM = r"\d+(?:\s*(?:[-–/]|und|bis)\s*\d+)?"
+TOP_RE = re.compile(rf"^TOP\s*({_NUM}(?:\s*,\s*{_NUM})*)$", re.I)
+
+
+def top_label(printed: str) -> str:
+    """'05, 07 – 09' -> '05,07-09', '04 und 05' -> '04-05'."""
+    parts = [re.findall(r"\d+", p) for p in printed.split(",")]
+    return ",".join("-".join(p) for p in parts)
+
+
 BODY_H = (14.2, 17.2)
 TOP_H = (12.5, 15.0)
 
@@ -34,6 +43,7 @@ TOP_H = (12.5, 15.0)
 def run_bbox(pdf: Path) -> list[dict]:
     """Return per-page line dicts for the whole PDF."""
     out = ROOT / f"tmp/bbox-{pdf.stem}.xml"
+    out.parent.mkdir(exist_ok=True)
     subprocess.run(
         ["pdftotext", "-bbox-layout", str(pdf), str(out)],
         check=True, capture_output=True,
@@ -136,8 +146,7 @@ def extract_issue(pdf: Path) -> dict:
             for l in col:
                 tm = TOP_RE.match(l["text"])
                 if tm and TOP_H[0] <= l["h"] <= TOP_H[1] and abs(l["x0"] - anchor) <= 6:
-                    end = tm.group(2) or tm.group(3)
-                    top_num = tm.group(1) + (f"-{end}" if end else "")
+                    top_num = top_label(tm.group(1))
                     items.append({
                         "issue": issue,
                         "page_start": pno,

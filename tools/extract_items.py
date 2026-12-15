@@ -8,6 +8,7 @@ quotes and facts against the extracted page text.
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 import threading
@@ -23,9 +24,11 @@ BLOCKS = ROOT / "data/extracted"
 OUT = ROOT / "data/items.jsonl"
 MANUAL = ROOT / "data/manual_review.jsonl"
 
-MODEL_URL = "http://192.168.178.10:8015/v1/chat/completions"
-MODEL = "GLM-5.3-Flash-NVFP4-NVIDIA-TP4"
-MAX_PARALLEL = 8
+# any OpenAI-compatible endpoint; the monthly updater sets these
+MODEL_URL = os.environ.get("RATSINFO_LLM_URL", "http://192.168.178.10:8015/v1").rstrip("/") + "/chat/completions"
+MODEL = os.environ.get("RATSINFO_LLM_MODEL", "GLM-5.3-Flash-NVFP4-NVIDIA-TP4")
+MAX_PARALLEL = int(os.environ.get("RATSINFO_LLM_PARALLEL", "8"))
+MAX_TOKENS = 8000  # includes reasoning tokens
 
 TOPICS = [
     "Bauleitplanung", "Bauanträge", "Finanzen", "Kindergarten/Schule",
@@ -53,6 +56,22 @@ JSON rules: return a single valid JSON object. Keep the German typographic quota
 Return ONLY a JSON object with keys: subject, decision, topic, facts (object with meeting_date, body, top, amounts, vote, places), quote. No markdown, no commentary."""
 
 _lock = threading.Lock()
+
+
+def chat(messages: list[dict], max_tokens: int = MAX_TOKENS) -> str:
+    """One chat completion; returns the text with a markdown fence stripped."""
+    headers = {"Content-Type": "application/json"}
+    if os.environ.get("RATSINFO_LLM_KEY"):
+        headers["Authorization"] = "Bearer " + os.environ["RATSINFO_LLM_KEY"]
+    body = {"model": MODEL, "messages": messages, "temperature": 0,
+            "max_tokens": max_tokens, "reasoning_effort": "low"}
+    req = urllib.request.Request(MODEL_URL, data=json.dumps(body).encode("utf-8"), headers=headers)
+    with urllib.request.urlopen(req, timeout=600) as r:
+        out = json.loads(r.read().decode("utf-8"))
+    content = out["choices"][0]["message"]["content"] or ""
+    if isinstance(content, list):
+        content = "".join(c.get("text", "") for c in content if isinstance(c, dict))
+    return re.sub(r"^```(?:json)?\s*|\s*```$", "", content.strip(), flags=re.S)
 
 
 def join_lines(lines: list[str]) -> str:
@@ -147,28 +166,10 @@ def call_model(rec: dict, attempt: int = 1, repair: str | None = None) -> dict:
             'Escape any ASCII double quote inside string values as \\" and keep '
             "German typographic quotes („ “) unchanged."
         )
-    body = {
-        "model": MODEL,
-        "messages": [
-            {"role": "system", "content": SYSTEM},
-            {"role": "user", "content": user_content},
-        ],
-        "temperature": 0,
-        "max_tokens": 1600,
-        "reasoning_effort": "low",
-    }
-    req = urllib.request.Request(
-        MODEL_URL,
-        data=json.dumps(body).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-    )
-    with urllib.request.urlopen(req, timeout=600) as r:
-        out = json.loads(r.read().decode("utf-8"))
-    content = out["choices"][0]["message"]["content"]
-    if isinstance(content, list):
-        content = "".join(c.get("text", "") for c in content if isinstance(c, dict))
-    content = content.strip()
-    content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content, flags=re.S)
+    content = chat([
+        {"role": "system", "content": SYSTEM},
+        {"role": "user", "content": user_content},
+    ])
     try:
         data = parse_lenient(content)
     except Exception as e:

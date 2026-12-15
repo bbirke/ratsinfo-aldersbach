@@ -39,6 +39,7 @@ def squash(s: str) -> str:
 def top_key(s: str) -> str:
     """Normalize a TOP label: 'TOP 04 - 05', 'TOP 04 und 05', 'TOP04-05' -> '04-05'."""
     t = s.strip().upper().replace("TOP", "").strip()
+    t = re.sub(r"\s*,\s*", ",", t)
     t = re.sub(r"[\s\-–/]+(?:UND|BIS)?[\s\-–/]*", "-", t)
     return t.strip("-")
 

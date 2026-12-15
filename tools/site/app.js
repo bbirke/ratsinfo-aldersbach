@@ -8,22 +8,62 @@
  *  - documents.html: instant filter
  *  - decision pages: "copy citation" button; details are opened for printing
  *
- * <html data-root="../"> tells the script how to reach the site root from the
- * current page, so everything works from file:// and from any sub-path
- * (e.g. GitHub Pages project sites). */
+ * <html data-lang="de|en" data-root="../" data-site="../../"> tells the script
+ * which language the page is in and how to reach the language root (page links)
+ * and the shared site root (assets, data, files, vendor), so everything works
+ * from file:// and from any sub-path (e.g. GitHub Pages project sites). */
 (function () {
   "use strict";
 
   var ROOT = document.documentElement.getAttribute("data-root") || "";
+  var SITE = document.documentElement.getAttribute("data-site") || ROOT;
+  var LANG = document.documentElement.getAttribute("data-lang") || "de";
   var INDEX = null;       // window.ARCHIVE_INDEX once loaded
   var indexPromise = null;
 
+  /* UI strings: English source, German translation (kept in step with tools/i18n.py) */
+  var STR = {
+    en: {
+      theme: "Colour theme: {t} (click to change)", themeShort: "Theme: {t}",
+      modeSystem: "system", modeLight: "light", modeDark: "dark",
+      noMatch: 'No decisions match "{q}".',
+      showAll: "Show all {n} results", openSearch: "Open full search",
+      indexFail: "Search index could not be loaded.",
+      foundOne: "1 item found", found: "{n} items found",
+      inArchiveOne: "1 item in the archive", inArchive: "{n} items in the archive",
+      nothing: "Nothing found. Try fewer words, a place name (e.g. Walchsing), a parcel number (447/7) or a date (30.07.2025).",
+      meeting: "Council meeting {date}", meetingPage: "Meeting page",
+      browseFail: "The search index could not be loaded. Browse via Meetings or Topics, or use All items.",
+      docsCount: "{n} of {m} documents",
+      copied: "Copied", prompt: "Copy this citation:"
+    },
+    de: {
+      theme: "Farbschema: {t} (zum Ändern klicken)", themeShort: "Schema: {t}",
+      modeSystem: "System", modeLight: "Hell", modeDark: "Dunkel",
+      noMatch: 'Keine Treffer für „{q}".',
+      showAll: "Alle {n} Treffer anzeigen", openSearch: "Vollständige Suche öffnen",
+      indexFail: "Der Suchindex konnte nicht geladen werden.",
+      foundOne: "1 Eintrag gefunden", found: "{n} Einträge gefunden",
+      inArchiveOne: "1 Eintrag im Archiv", inArchive: "{n} Einträge im Archiv",
+      nothing: "Nichts gefunden. Versuchen Sie es mit weniger Wörtern, einem Ortsnamen (z. B. Walchsing), einer Flurstücksnummer (447/7) oder einem Datum (30.07.2025).",
+      meeting: "Gemeinderatssitzung {date}", meetingPage: "Sitzungsseite",
+      browseFail: "Der Suchindex konnte nicht geladen werden. Nutzen Sie die Sitzungen oder Themen oder „Alles auf einer Seite\".",
+      docsCount: "{n} von {m} Dokumenten",
+      copied: "Kopiert", prompt: "Diese Zitation kopieren:"
+    }
+  }[LANG] || {};
+
+  function fmt(s, o) {
+    return String(s).replace(/\{(\w+)\}/g, function (m, k) { return o[k] === undefined ? m : o[k]; });
+  }
   function $(sel, el) { return (el || document).querySelector(sel); }
   function $all(sel, el) { return Array.prototype.slice.call((el || document).querySelectorAll(sel)); }
   function esc(s) {
     s = (s === undefined || s === null) ? "" : String(s);
     return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
+  /* item title: English summary, or the German source sentence in the German tree */
+  function title(it) { return LANG === "de" ? (it.g || it.s) : it.s; }
   function store(key, val) {
     try {
       if (val === undefined) return window.localStorage.getItem(key);
@@ -36,10 +76,11 @@
   function initTheme() {
     var btn = $(".theme-btn");
     if (!btn) return;
+    var names = { system: STR.modeSystem, light: STR.modeLight, dark: STR.modeDark };
     function label() {
       var t = document.documentElement.getAttribute("data-theme") || "system";
-      btn.setAttribute("aria-label", "Colour theme: " + t + " (click to change)");
-      btn.title = "Theme: " + t;
+      btn.setAttribute("aria-label", fmt(STR.theme, { t: names[t] }));
+      btn.title = fmt(STR.themeShort, { t: names[t] });
       btn.setAttribute("data-mode", t);
     }
     btn.addEventListener("click", function () {
@@ -81,13 +122,13 @@
     indexPromise = new Promise(function (resolve, reject) {
       if (window.ARCHIVE_INDEX) { resolve(window.ARCHIVE_INDEX); return; }
       var s = document.createElement("script");
-      s.src = ROOT + "data/search-index.js";
+      s.src = SITE + "data/search-index.js";
       s.onload = function () { window.ARCHIVE_INDEX ? resolve(window.ARCHIVE_INDEX) : reject(new Error("empty index")); };
       s.onerror = reject;
       document.head.appendChild(s);
     }).then(function (idx) {
       idx.items.forEach(function (it) {
-        it._s = foldS(it.s);
+        it._s = foldS(it.s + " " + (it.g || ""));
         it._x = foldS(it.x);
         it._l = foldS(it.l);
         it._h = foldS(it.tx + " " + it.d + " top " + it.t + " " + it.tp);
@@ -174,7 +215,8 @@
 
   function badge(idx, k) {
     var kd = idx.kinds[k] || [k, "", "none"];
-    return "<span class='badge tone-" + esc(kd[2]) + "' title='" + esc(kd[1]) + "'>" + esc(kd[0]) + "</span>";
+    var tip = LANG === "de" ? kd[0] : kd[1];
+    return "<span class='badge tone-" + esc(kd[2]) + "' title='" + esc(tip) + "'>" + esc(kd[0]) + "</span>";
   }
 
   function searchUrl(q) {
@@ -207,18 +249,18 @@
           var it = h.it;
           return "<a class='omni-opt' role='option' id='omni-o" + i + "' href='" + esc(ROOT + it.p) + "'>" +
             "<span class='l1'>" + badge(idx, it.k) + "<span>" + esc(it.d) + "</span><span class='top-no'>TOP " + esc(it.t) + "</span></span>" +
-            "<span class='l2'>" + highlight(it.s, r.terms) + "</span></a>";
+            "<span class='l2'>" + highlight(title(it), r.terms) + "</span></a>";
         }).join("");
-        if (!top.length) html = "<div class='omni-empty'>No decisions match \"" + esc(q) + "\".</div>";
+        if (!top.length) html = "<div class='omni-empty'>" + esc(fmt(STR.noMatch, { q: q })) + "</div>";
         html += "<a class='omni-foot' href='" + esc(searchUrl(q)) + "'>" +
-          (r.hits.length > top.length ? "Show all " + r.hits.length + " results" : "Open full search") + " &rarr;</a>";
+          (r.hits.length > top.length ? fmt(STR.showAll, { n: r.hits.length }) : STR.openSearch) + " &rarr;</a>";
         pop.innerHTML = html;
         opts = $all(".omni-opt", pop);
         pop.hidden = false;
         input.setAttribute("aria-expanded", "true");
         setActive(-1);
       }).catch(function () {
-        pop.innerHTML = "<div class='omni-empty'>Search index could not be loaded.</div>";
+        pop.innerHTML = "<div class='omni-empty'>" + esc(STR.indexFail) + "</div>";
         pop.hidden = false;
       });
     }
@@ -253,7 +295,11 @@
       idx.items.forEach(function (it) { topics[it.tp] = 1; years[it.y] = 1; });
       Object.keys(topics).sort().forEach(function (t) { sel.topic.add(new Option(t, t)); });
       Object.keys(years).sort().reverse().forEach(function (y) { sel.year.add(new Option(y, y)); });
-      idx.kindOrder.forEach(function (k) { if (idx.kinds[k]) sel.kind.add(new Option(idx.kinds[k][0] + " (" + idx.kinds[k][1] + ")", k)); });
+      idx.kindOrder.forEach(function (k) {
+        if (!idx.kinds[k]) return;
+        var kd = idx.kinds[k];
+        sel.kind.add(new Option(LANG === "de" ? kd[0] : kd[0] + " (" + kd[1] + ")", k));
+      });
       ["topic", "year", "kind", "sort"].forEach(function (k) { var v = params.get(k); if (v) sel[k].value = v; });
       run();
       input.addEventListener("input", debounce(run, 120));
@@ -272,11 +318,12 @@
         var byRel = sel.sort.value === "relevance" && r.terms.length;
         r.hits.sort(byRel ? function (a, b) { return b.sc - a.sc || b.it.o - a.it.o; }
                           : function (a, b) { return b.it.o - a.it.o; });
-        count.textContent = r.hits.length + (r.hits.length === 1 ? " item" : " items") +
-          (q || f.topic || f.year || f.kind ? " found" : " in the archive");
-        if (!r.hits.length) {
-          out.innerHTML = "<div class='card'><p>Nothing found. Try fewer words, a place name (e.g. <em>Walchsing</em>), " +
-            "a parcel number (<em>447/7</em>) or a date (<em>30.07.2025</em>).</p></div>";
+        var filtered = q || f.topic || f.year || f.kind;
+        var n = r.hits.length;
+        count.textContent = filtered ? fmt(n === 1 ? STR.foundOne : STR.found, { n: n })
+                                     : fmt(n === 1 ? STR.inArchiveOne : STR.inArchive, { n: n });
+        if (!n) {
+          out.innerHTML = "<div class='card'><p>" + esc(STR.nothing) + "</p></div>";
           return;
         }
         var html = [], lastGroup = null, open = false;
@@ -285,20 +332,21 @@
           var group = byRel ? null : it.d;
           if (!byRel && group !== lastGroup) {
             if (open) html.push("</ol>");
-            html.push("<div class='group-h'><h3>Council meeting " + esc(it.d) + "</h3><a href='" + esc(ROOT + it.m) + "'>Meeting page</a></div><ol class='list'>");
+            html.push("<div class='group-h'><h3>" + esc(fmt(STR.meeting, { date: it.d })) + "</h3><a href='" + esc(ROOT + it.m) + "'>" +
+              esc(STR.meetingPage) + "</a></div><ol class='list'>");
             lastGroup = group; open = true;
           } else if (byRel && !open) { html.push("<ol class='list'>"); open = true; }
           var sn = snippet(it.tx, r.terms);
           html.push("<li><a class='row-link' href='" + esc(ROOT + it.p) + "'>" +
             "<span class='date'>" + esc(it.d) + "</span><span class='top-no'>TOP " + esc(it.t) + "</span>" +
-            "<span class='subj'>" + highlight(it.s, r.terms) + "</span>" + badge(idx, it.k) +
+            "<span class='subj'>" + highlight(title(it), r.terms) + "</span>" + badge(idx, it.k) +
             (sn ? "<span class='snip' lang='de'>" + sn + "</span>" : "") + "</a></li>");
         });
         if (open) html.push("</ol>");
         out.innerHTML = html.join("");
       }
     }).catch(function () {
-      count.textContent = "The search index could not be loaded. Browse via Meetings or Topics, or use All items.";
+      count.textContent = STR.browseFail;
     });
   }
 
@@ -319,7 +367,7 @@
         r.hidden = !ok; if (ok) n++;
       });
       groups.forEach(function (g) { g.hidden = !$all("[data-doc]:not([hidden])", g).length; });
-      if (count) count.textContent = n + " of " + rows.length + " documents";
+      if (count) count.textContent = fmt(STR.docsCount, { n: n, m: rows.length });
     });
   }
 
@@ -329,13 +377,13 @@
       btn.addEventListener("click", function () {
         var text = btn.getAttribute("data-cite") + " " + location.href.split("#")[0];
         var done = function () {
-          var old = btn.textContent; btn.textContent = "Copied"; setTimeout(function () { btn.textContent = old; }, 1600);
+          var old = btn.textContent; btn.textContent = STR.copied; setTimeout(function () { btn.textContent = old; }, 1600);
         };
         if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, fallback);
         else fallback();
         function fallback() {
           var ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select();
-          try { document.execCommand("copy"); done(); } catch (e) { window.prompt("Copy this citation:", text); }
+          try { document.execCommand("copy"); done(); } catch (e) { window.prompt(STR.prompt, text); }
           ta.remove();
         }
       });
