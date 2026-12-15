@@ -1,0 +1,2979 @@
+{
+ "issue": "klosterkurier-2026-04",
+ "items": [
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 30,
+   "meeting_date": "30.09.2026",
+   "top": "01",
+   "lines": [
+    "Zu Beginn der Sitzung erfolgte die Bekanntgabe über die",
+    "Errichtung einer Freiflächen PV-Anlage in Edelsbrunn",
+    "durch die Regionalwerke Passauer Land. Geschäftsführer",
+    "Jakob Schätz berichtete über Vertragsabschlüsse, Bauaus-",
+    "führung, Finanzierung und Zeitplan.",
+    "Bürgermeister Mayrhofer betonte die Bedeutung des Pro-",
+    "jektes für die Region und appellierte angesichts des engen",
+    "Zeitplans und der Förderbedingungen an eine weiterhin",
+    "zügige Zusammenarbeit aller Beteiligten."
+   ],
+   "line_refs": [
+    {
+     "page": 30,
+     "y0": 150.3451,
+     "x0": 25.5118,
+     "x1": 283.4662,
+     "y1": 165.8971
+    },
+    {
+     "page": 30,
+     "y0": 163.3411,
+     "x0": 25.5118,
+     "x1": 283.4662,
+     "y1": 178.8931
+    },
+    {
+     "page": 30,
+     "y0": 176.3371,
+     "x0": 25.5118,
+     "x1": 283.4662,
+     "y1": 191.8891
+    },
+    {
+     "page": 30,
+     "y0": 189.3331,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 204.8851
+    },
+    {
+     "page": 30,
+     "y0": 202.3291,
+     "x0": 25.5118,
+     "x1": 191.5918,
+     "y1": 217.8811
+    },
+    {
+     "page": 30,
+     "y0": 215.3251,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 230.8771
+    },
+    {
+     "page": 30,
+     "y0": 228.3211,
+     "x0": 25.5118,
+     "x1": 283.489,
+     "y1": 243.8731
+    },
+    {
+     "page": 30,
+     "y0": 241.3171,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 256.8691
+    },
+    {
+     "page": 30,
+     "y0": 254.3131,
+     "x0": 25.5118,
+     "x1": 209.1766,
+     "y1": 269.8651
+    }
+   ],
+   "pages": [
+    30
+   ],
+   "bboxes": [
+    {
+     "page": 30,
+     "x0": 21.51,
+     "y0": 146.35,
+     "x1": 287.49,
+     "y1": 273.87
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 30,
+   "meeting_date": "30.09.2026",
+   "top": "02",
+   "lines": [
+    "Die veralteten Sanitäranlagen im Bräustüberl sollen auf-",
+    "grund bestehender Mängel, insbesondere der Geruchs-",
+    "belastung, saniert werden. Die Zu- und Ableitungen sind",
+    "laut Überprüfung in Ordnung und müssen nicht erneuert",
+    "werden.",
+    "Der Gemeinderat beschloss die Vergabe der Planungsleis-",
+    "tungen für die Sanierung der WC-Anlagen an das Archi-",
+    "tekturbüro ArcArchitekten aus Hirschbach."
+   ],
+   "line_refs": [
+    {
+     "page": 30,
+     "y0": 293.3131,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 308.8651
+    },
+    {
+     "page": 30,
+     "y0": 306.3091,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 321.8611
+    },
+    {
+     "page": 30,
+     "y0": 319.3051,
+     "x0": 25.5118,
+     "x1": 283.4554,
+     "y1": 334.8571
+    },
+    {
+     "page": 30,
+     "y0": 332.3011,
+     "x0": 25.5118,
+     "x1": 283.459,
+     "y1": 347.8531
+    },
+    {
+     "page": 30,
+     "y0": 345.2971,
+     "x0": 25.5118,
+     "x1": 60.9634,
+     "y1": 360.8491
+    },
+    {
+     "page": 30,
+     "y0": 358.2931,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 373.8451
+    },
+    {
+     "page": 30,
+     "y0": 371.2891,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 386.8411
+    },
+    {
+     "page": 30,
+     "y0": 384.2851,
+     "x0": 25.5118,
+     "x1": 221.0914,
+     "y1": 399.8371
+    }
+   ],
+   "pages": [
+    30
+   ],
+   "bboxes": [
+    {
+     "page": 30,
+     "x0": 21.51,
+     "y0": 289.31,
+     "x1": 287.46,
+     "y1": 403.84
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 30,
+   "meeting_date": "30.09.2026",
+   "top": "03",
+   "lines": [
+    "Der rund 30 Jahre alte Sitzungssaal im Rathaus soll mo-",
+    "dernisiert werden. Geplant sind Verbesserungen bei",
+    "Möblierung, technischer Ausstattung, Belüftung, Boden",
+    "und Akustik.",
+    "Der Gemeinderat stimmte dem Sanierungsbedarf zu und",
+    "vergab die Planungsleistungen an das Architekturbüro",
+    "ArcArchitekten aus Hirschbach."
+   ],
+   "line_refs": [
+    {
+     "page": 30,
+     "y0": 150.3451,
+     "x0": 311.811,
+     "x1": 569.7594,
+     "y1": 165.8971
+    },
+    {
+     "page": 30,
+     "y0": 163.3411,
+     "x0": 311.811,
+     "x1": 569.7618,
+     "y1": 178.8931
+    },
+    {
+     "page": 30,
+     "y0": 176.3371,
+     "x0": 311.811,
+     "x1": 569.7522,
+     "y1": 191.8891
+    },
+    {
+     "page": 30,
+     "y0": 189.3331,
+     "x0": 311.811,
+     "x1": 371.1786,
+     "y1": 204.8851
+    },
+    {
+     "page": 30,
+     "y0": 202.3291,
+     "x0": 311.811,
+     "x1": 569.7438,
+     "y1": 217.8811
+    },
+    {
+     "page": 30,
+     "y0": 215.3251,
+     "x0": 311.811,
+     "x1": 569.7498,
+     "y1": 230.8771
+    },
+    {
+     "page": 30,
+     "y0": 228.3211,
+     "x0": 311.811,
+     "x1": 456.1134,
+     "y1": 243.8731
+    }
+   ],
+   "pages": [
+    30
+   ],
+   "bboxes": [
+    {
+     "page": 30,
+     "x0": 307.81,
+     "y0": 146.35,
+     "x1": 573.76,
+     "y1": 247.87
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 30,
+   "meeting_date": "30.09.2026",
+   "top": "04",
+   "lines": [
+    "Bei der Wartung der Brandschutztüren in der Wolf-",
+    "gang-Marius-Grundschule wurde festgestellt, dass sechs",
+    "veraltete Rauchmelder nicht mehr lieferbar sind. Daher",
+    "müssen die Feststellanlagen einiger Türen erneuert wer-",
+    "den.",
+    "Der Gemeinderat beschloss, die Firma Hippauf & Steg-",
+    "müller GmbH mit dem Austausch zum Angebotspreis von",
+    "11.940,36 € brutto zu beauftragen.",
+    "Die Erneuerung dient der Sicherstellung des Brandschut-",
+    "zes und der Sicherheit von Schülern und Schulpersonal."
+   ],
+   "line_refs": [
+    {
+     "page": 30,
+     "y0": 267.3211,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 282.8731
+    },
+    {
+     "page": 30,
+     "y0": 280.3171,
+     "x0": 311.811,
+     "x1": 569.7654,
+     "y1": 295.8691
+    },
+    {
+     "page": 30,
+     "y0": 293.3131,
+     "x0": 311.811,
+     "x1": 569.7678,
+     "y1": 308.8651
+    },
+    {
+     "page": 30,
+     "y0": 306.3091,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 321.8611
+    },
+    {
+     "page": 30,
+     "y0": 319.3051,
+     "x0": 311.811,
+     "x1": 331.0494,
+     "y1": 334.8571
+    },
+    {
+     "page": 30,
+     "y0": 332.3011,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 347.8531
+    },
+    {
+     "page": 30,
+     "y0": 345.2971,
+     "x0": 311.811,
+     "x1": 569.769,
+     "y1": 360.8491
+    },
+    {
+     "page": 30,
+     "y0": 358.2931,
+     "x0": 311.811,
+     "x1": 462.4638,
+     "y1": 373.8451
+    },
+    {
+     "page": 30,
+     "y0": 371.2891,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 386.8411
+    },
+    {
+     "page": 30,
+     "y0": 384.2851,
+     "x0": 311.811,
+     "x1": 559.0758,
+     "y1": 399.8371
+    }
+   ],
+   "pages": [
+    30
+   ],
+   "bboxes": [
+    {
+     "page": 30,
+     "x0": 307.81,
+     "y0": 263.32,
+     "x1": 573.77,
+     "y1": 403.84
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 30,
+   "meeting_date": "30.09.2026",
+   "top": "05,07-09",
+   "lines": [
+    "Folgenden Bauanträgen wurde zugestimmt:",
+    "- Luisa Eder und Alexander Lehner; Neubau eines Wohn-",
+    "hauses mit zwei Wohneinheiten und einer Doppelgarage",
+    "in Aldersbach",
+    "- Thomas Wagner; Neubau eines Wohnhauses inkl. Ge-",
+    "werbeeinheit und Garage in Aldersbach",
+    "- Simon Scheuer und Isabella Lechner; Aufstockung auf",
+    "ein bestehendes Wohnhaus in Uttigkofen",
+    "- Martin Göttl; Anbau an ein bestehendes Wohnhaus in",
+    "Pörndorf"
+   ],
+   "line_refs": [
+    {
+     "page": 30,
+     "y0": 423.2851,
+     "x0": 311.811,
+     "x1": 506.6394,
+     "y1": 438.8371
+    },
+    {
+     "page": 30,
+     "y0": 436.2811,
+     "x0": 311.811,
+     "x1": 569.7726,
+     "y1": 451.8331
+    },
+    {
+     "page": 30,
+     "y0": 449.2771,
+     "x0": 320.811,
+     "x1": 569.7678,
+     "y1": 464.8291
+    },
+    {
+     "page": 30,
+     "y0": 462.2731,
+     "x0": 320.811,
+     "x1": 383.049,
+     "y1": 477.8251
+    },
+    {
+     "page": 30,
+     "y0": 475.2691,
+     "x0": 311.811,
+     "x1": 569.7666,
+     "y1": 490.8211
+    },
+    {
+     "page": 30,
+     "y0": 488.2651,
+     "x0": 320.811,
+     "x1": 498.0234,
+     "y1": 503.8171
+    },
+    {
+     "page": 30,
+     "y0": 501.2611,
+     "x0": 311.811,
+     "x1": 569.7498,
+     "y1": 516.8131
+    },
+    {
+     "page": 30,
+     "y0": 514.2571,
+     "x0": 320.811,
+     "x1": 504.8718,
+     "y1": 529.8091
+    },
+    {
+     "page": 30,
+     "y0": 527.2531,
+     "x0": 311.811,
+     "x1": 569.7858,
+     "y1": 542.8051
+    },
+    {
+     "page": 30,
+     "y0": 540.2491,
+     "x0": 320.811,
+     "x1": 361.3482,
+     "y1": 555.8011
+    }
+   ],
+   "pages": [
+    30
+   ],
+   "bboxes": [
+    {
+     "page": 30,
+     "x0": 307.81,
+     "y0": 419.29,
+     "x1": 573.79,
+     "y1": 559.8
+    }
+   ],
+   "open_end": true
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 31,
+   "meeting_date": "30.09.2026",
+   "top": "06",
+   "lines": [
+    "Ebenfalls zugestimmt wurde dem Antrag auf Vorbescheid",
+    "von Rudolf Kalhamer für den Neubau eines Wohnhauses",
+    "mit Garage in Freundorf zugestimmt."
+   ],
+   "line_refs": [
+    {
+     "page": 31,
+     "y0": 150.3451,
+     "x0": 25.5118,
+     "x1": 283.447,
+     "y1": 165.8971
+    },
+    {
+     "page": 31,
+     "y0": 163.3411,
+     "x0": 25.5118,
+     "x1": 283.4698,
+     "y1": 178.8931
+    },
+    {
+     "page": 31,
+     "y0": 176.3371,
+     "x0": 25.5118,
+     "x1": 193.0654,
+     "y1": 191.8891
+    }
+   ],
+   "pages": [
+    31
+   ],
+   "bboxes": [
+    {
+     "page": 31,
+     "x0": 21.51,
+     "y0": 146.35,
+     "x1": 287.47,
+     "y1": 195.89
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 31,
+   "meeting_date": "30.09.2026",
+   "top": "10",
+   "lines": [
+    "Zum 01.10.2026 werden die Wasser- und Abwassergebüh-",
+    "ren neu kalkuliert. Gleichzeitig wird die bisher einheitliche",
+    "Abwassergebühr in eine Schmutzwasser- und eine Nie-",
+    "derschlagswassergebühr aufgeteilt. Die neue Berechnung",
+    "berücksichtigt künftig sowohl den Frischwasserverbrauch",
+    "als auch die versiegelten und angeschlossenen Grund-",
+    "stücksflächen. Versickerungsflächen und Regenwasserzis-",
+    "ternen werden dabei gebührenmindernd berücksichtigt.",
+    "Die neuen Gebührensätze betragen:",
+    "• Wassergebühr: 1,94 €/m³ netto (bisher 1,71 €)",
+    "• Schmutzwassergebühr: 2,86 €/m³ (bisher 4,26 €)",
+    "• Niederschlagswassergebühr: 0,22 €/m² abflusswirksa-",
+    "mer Grundstücksfläche",
+    "Der Gemeinderat stimmte der Neukalkulation und Ein-",
+    "führung der gesplitteten Abwassergebühr zu und be-",
+    "schloss den Neuerlass der entsprechenden Beitrags- und",
+    "Gebührensatzungen. Diese treten zum 01.10.2026 in Kraft."
+   ],
+   "line_refs": [
+    {
+     "page": 31,
+     "y0": 215.3371,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 230.8891
+    },
+    {
+     "page": 31,
+     "y0": 228.3331,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 243.8851
+    },
+    {
+     "page": 31,
+     "y0": 241.3291,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 256.8811
+    },
+    {
+     "page": 31,
+     "y0": 254.3251,
+     "x0": 25.5118,
+     "x1": 283.4506,
+     "y1": 269.8771
+    },
+    {
+     "page": 31,
+     "y0": 267.3211,
+     "x0": 25.5118,
+     "x1": 283.4482,
+     "y1": 282.8731
+    },
+    {
+     "page": 31,
+     "y0": 280.3171,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 295.8691
+    },
+    {
+     "page": 31,
+     "y0": 293.3131,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 308.8651
+    },
+    {
+     "page": 31,
+     "y0": 306.3091,
+     "x0": 25.5118,
+     "x1": 275.4634,
+     "y1": 321.8611
+    },
+    {
+     "page": 31,
+     "y0": 319.3051,
+     "x0": 25.5118,
+     "x1": 184.7854,
+     "y1": 334.8571
+    },
+    {
+     "page": 31,
+     "y0": 332.1931,
+     "x0": 25.5118,
+     "x1": 237.139,
+     "y1": 348.4651
+    },
+    {
+     "page": 31,
+     "y0": 345.1891,
+     "x0": 25.5118,
+     "x1": 251.2462,
+     "y1": 361.4611
+    },
+    {
+     "page": 31,
+     "y0": 358.1851,
+     "x0": 25.5118,
+     "x1": 283.4446,
+     "y1": 374.4571
+    },
+    {
+     "page": 31,
+     "y0": 371.2891,
+     "x0": 34.5118,
+     "x1": 139.339,
+     "y1": 386.8411
+    },
+    {
+     "page": 31,
+     "y0": 384.2851,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 399.8371
+    },
+    {
+     "page": 31,
+     "y0": 397.2811,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 412.8331
+    },
+    {
+     "page": 31,
+     "y0": 410.2771,
+     "x0": 25.5118,
+     "x1": 283.4842,
+     "y1": 425.8291
+    },
+    {
+     "page": 31,
+     "y0": 423.2731,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 438.8251
+    }
+   ],
+   "pages": [
+    31
+   ],
+   "bboxes": [
+    {
+     "page": 31,
+     "x0": 21.51,
+     "y0": 211.34,
+     "x1": 287.48,
+     "y1": 442.83
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 31,
+   "meeting_date": "30.09.2026",
+   "top": "11",
+   "lines": [
+    "Am Friedhof St. Peter in Aldersbach ist die Errichtung",
+    "weiterer Urnenwände entlang der bestehenden Friedhofs-",
+    "mauer geplant. Die Umsetzung soll in mehreren Bauab-",
+    "schnitten erfolgen. Vorgesehen sind Urnenwände passend",
+    "zur bestehenden Anlage.",
+    "Die Kosten für den ersten Bauabschnitt werden auf rund",
+    "168.980 € brutto geschätzt.",
+    "Der Gemeinderat befürwortete die vorgestellte Planung",
+    "und beauftragte die Verwaltung, die Ausschreibung vor-",
+    "zubereiten. Zudem soll die langfristige Entwicklung des",
+    "Friedhofs bei der Grabvergabe berücksichtigt werden."
+   ],
+   "line_refs": [
+    {
+     "page": 31,
+     "y0": 462.2731,
+     "x0": 25.5118,
+     "x1": 283.459,
+     "y1": 477.8251
+    },
+    {
+     "page": 31,
+     "y0": 475.2691,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 490.8211
+    },
+    {
+     "page": 31,
+     "y0": 488.2651,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 503.8171
+    },
+    {
+     "page": 31,
+     "y0": 501.2611,
+     "x0": 25.5118,
+     "x1": 283.4686,
+     "y1": 516.8131
+    },
+    {
+     "page": 31,
+     "y0": 514.2571,
+     "x0": 25.5118,
+     "x1": 135.4114,
+     "y1": 529.8091
+    },
+    {
+     "page": 31,
+     "y0": 527.2531,
+     "x0": 25.5118,
+     "x1": 283.4458,
+     "y1": 542.8051
+    },
+    {
+     "page": 31,
+     "y0": 540.1411,
+     "x0": 25.5118,
+     "x1": 145.8406,
+     "y1": 556.4131
+    },
+    {
+     "page": 31,
+     "y0": 553.2451,
+     "x0": 25.5118,
+     "x1": 283.4662,
+     "y1": 568.7971
+    },
+    {
+     "page": 31,
+     "y0": 566.2411,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 581.7931
+    },
+    {
+     "page": 31,
+     "y0": 579.2371,
+     "x0": 25.5118,
+     "x1": 283.4578,
+     "y1": 594.7891
+    },
+    {
+     "page": 31,
+     "y0": 592.2331,
+     "x0": 25.5118,
+     "x1": 264.4318,
+     "y1": 607.7851
+    }
+   ],
+   "pages": [
+    31
+   ],
+   "bboxes": [
+    {
+     "page": 31,
+     "x0": 21.51,
+     "y0": 458.27,
+     "x1": 287.47,
+     "y1": 611.79
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 31,
+   "meeting_date": "30.09.2026",
+   "top": "12",
+   "lines": [
+    "Der Außenbereich der Grundschule soll neugestaltet und",
+    "mit hochwertigen Spiel- und Bewegungsangeboten ausge-",
+    "stattet werden. Ziel ist es, die körperliche und motorische",
+    "Entwicklung der Schülerinnen und Schüler insbesondere",
+    "während der Pausen und der Ganztagsbetreuung zu för-",
+    "dern.",
+    "Die baulichen Maßnahmen werden auf rund 197.540 €",
+    "brutto geschätzt. Für Spielgeräte, Sitzbänke und Tischten-",
+    "nisplatten fallen zusätzlich etwa 65.000 € an, die über die",
+    "Ausstattungspauschale der offenen Ganztagsschule för-",
+    "derfähig sind.",
+    "Der Gemeinderat befürwortete die Planung und beauf-",
+    "tragte die Verwaltung, die Ausschreibung voranzutreiben."
+   ],
+   "line_refs": [
+    {
+     "page": 31,
+     "y0": 150.3451,
+     "x0": 311.811,
+     "x1": 569.7486,
+     "y1": 165.8971
+    },
+    {
+     "page": 31,
+     "y0": 163.3411,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 178.8931
+    },
+    {
+     "page": 31,
+     "y0": 176.3371,
+     "x0": 311.811,
+     "x1": 569.7474,
+     "y1": 191.8891
+    },
+    {
+     "page": 31,
+     "y0": 189.3331,
+     "x0": 311.811,
+     "x1": 569.7546,
+     "y1": 204.8851
+    },
+    {
+     "page": 31,
+     "y0": 202.3291,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 217.8811
+    },
+    {
+     "page": 31,
+     "y0": 215.3251,
+     "x0": 311.811,
+     "x1": 335.313,
+     "y1": 230.8771
+    },
+    {
+     "page": 31,
+     "y0": 228.2131,
+     "x0": 311.811,
+     "x1": 569.7594,
+     "y1": 244.4851
+    },
+    {
+     "page": 31,
+     "y0": 241.2091,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 257.4811
+    },
+    {
+     "page": 31,
+     "y0": 254.2051,
+     "x0": 311.811,
+     "x1": 569.7786,
+     "y1": 270.4771
+    },
+    {
+     "page": 31,
+     "y0": 267.3091,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 282.8611
+    },
+    {
+     "page": 31,
+     "y0": 280.3051,
+     "x0": 311.811,
+     "x1": 374.0166,
+     "y1": 295.8571
+    },
+    {
+     "page": 31,
+     "y0": 293.3011,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 308.8531
+    },
+    {
+     "page": 31,
+     "y0": 306.2971,
+     "x0": 311.811,
+     "x1": 569.7642,
+     "y1": 321.8491
+    }
+   ],
+   "pages": [
+    31
+   ],
+   "bboxes": [
+    {
+     "page": 31,
+     "x0": 307.81,
+     "y0": 146.35,
+     "x1": 573.78,
+     "y1": 325.85
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 31,
+   "meeting_date": "30.09.2026",
+   "top": "13",
+   "lines": [
+    "Das geplante Rottal-Inn Hospiz in Pfarrkirchen soll Mit-",
+    "te 2027 den Betrieb aufnehmen. Aldersbach gehört zum",
+    "vorgesehenen Einzugsgebiet. Da 5 % der Betriebskosten",
+    "durch Spenden finanziert werden müssen, werden regio-",
+    "nale Unterstützung und Öffentlichkeitsarbeit benötigt.",
+    "Die Seniorenbeauftragten Heidy und Dieter Rabs nahmen",
+    "bereits an einer Informationsveranstaltung teil und be-",
+    "richteten über das Projekt.",
+    "Der Gemeinderat begrüßte die Einrichtung des Hospizes",
+    "und ernannte Heidy und Dieter Rabs zu Hospizbotschaf-",
+    "tern der Gemeinde Aldersbach."
+   ],
+   "line_refs": [
+    {
+     "page": 31,
+     "y0": 345.2971,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 360.8491
+    },
+    {
+     "page": 31,
+     "y0": 358.2931,
+     "x0": 311.811,
+     "x1": 569.7666,
+     "y1": 373.8451
+    },
+    {
+     "page": 31,
+     "y0": 371.2891,
+     "x0": 311.811,
+     "x1": 569.7882,
+     "y1": 386.8411
+    },
+    {
+     "page": 31,
+     "y0": 384.2851,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 399.8371
+    },
+    {
+     "page": 31,
+     "y0": 397.2811,
+     "x0": 311.811,
+     "x1": 555.0774,
+     "y1": 412.8331
+    },
+    {
+     "page": 31,
+     "y0": 410.2771,
+     "x0": 311.811,
+     "x1": 569.7666,
+     "y1": 425.8291
+    },
+    {
+     "page": 31,
+     "y0": 423.2731,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 438.8251
+    },
+    {
+     "page": 31,
+     "y0": 436.2691,
+     "x0": 311.811,
+     "x1": 429.4746,
+     "y1": 451.8211
+    },
+    {
+     "page": 31,
+     "y0": 449.2651,
+     "x0": 311.811,
+     "x1": 569.7618,
+     "y1": 464.8171
+    },
+    {
+     "page": 31,
+     "y0": 462.2611,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 477.8131
+    },
+    {
+     "page": 31,
+     "y0": 475.2571,
+     "x0": 311.811,
+     "x1": 451.4814,
+     "y1": 490.8091
+    }
+   ],
+   "pages": [
+    31
+   ],
+   "bboxes": [
+    {
+     "page": 31,
+     "x0": 307.81,
+     "y0": 341.3,
+     "x1": 573.79,
+     "y1": 494.81
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 32,
+   "meeting_date": "28.10.2026",
+   "top": "01",
+   "lines": [
+    "Das ILE-Förderprogramm zur Sanierung und Nutzung",
+    "leerstehender, älterer Immobilien soll die Ortskerne stär-",
+    "ken und attraktiver gestalten. Gefördert werden Investitio-",
+    "nen mit bis zu 10.000 Euro je Anwesen gemäß den Förder-",
+    "richtlinien. Der Gemeinderat beschließt die Verlängerung",
+    "des Programms bis zum 31.12.2028."
+   ],
+   "line_refs": [
+    {
+     "page": 32,
+     "y0": 157.2291,
+     "x0": 25.5118,
+     "x1": 283.471,
+     "y1": 172.7811
+    },
+    {
+     "page": 32,
+     "y0": 170.6091,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 186.1611
+    },
+    {
+     "page": 32,
+     "y0": 183.9891,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 199.5411
+    },
+    {
+     "page": 32,
+     "y0": 197.3691,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 212.9211
+    },
+    {
+     "page": 32,
+     "y0": 210.7491,
+     "x0": 25.5118,
+     "x1": 283.4566,
+     "y1": 226.3011
+    },
+    {
+     "page": 32,
+     "y0": 224.1291,
+     "x0": 25.5118,
+     "x1": 185.2246,
+     "y1": 239.6811
+    }
+   ],
+   "pages": [
+    32
+   ],
+   "bboxes": [
+    {
+     "page": 32,
+     "x0": 21.51,
+     "y0": 153.23,
+     "x1": 287.47,
+     "y1": 243.68
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 32,
+   "meeting_date": "28.10.2026",
+   "top": "02",
+   "lines": [
+    "Die Ortsstraße „Sagmeistergarten“ wird um eine Teilfläche",
+    "des Grundstücks Flur-Nr. 17/7 erweitert. Der Gemeinderat",
+    "stimmt der entsprechenden Widmung als Ortsstraße zu."
+   ],
+   "line_refs": [
+    {
+     "page": 32,
+     "y0": 264.2691,
+     "x0": 25.5118,
+     "x1": 283.429,
+     "y1": 279.8211
+    },
+    {
+     "page": 32,
+     "y0": 277.6491,
+     "x0": 25.5118,
+     "x1": 283.4662,
+     "y1": 293.2011
+    },
+    {
+     "page": 32,
+     "y0": 291.0291,
+     "x0": 25.5118,
+     "x1": 271.3942,
+     "y1": 306.5811
+    }
+   ],
+   "pages": [
+    32
+   ],
+   "bboxes": [
+    {
+     "page": 32,
+     "x0": 21.51,
+     "y0": 260.27,
+     "x1": 287.47,
+     "y1": 310.58
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 32,
+   "meeting_date": "28.10.2026",
+   "top": "03",
+   "lines": [
+    "Das erfolgreiche Förderprojekt „Mehr Bäume für Al-",
+    "dersbach“ wird fortgeführt. Ziel ist es, den Baumbestand",
+    "zu erhöhen, den Klimaschutz zu stärken und die Arten-",
+    "vielfalt zu fördern. Die Gemeinde stellt jährlich bis zu 100",
+    "für Bestattungen in Johanniskirchen, Aldersbach und der Region!",
+    "kostenlose Laubbäume für private Grundstücke und öf-",
+    "fentliche Einrichtungen zur Verfügung. Der Gemeinderat",
+    "stimmt den neuen Förderrichtlinien zu. Das Programm",
+    "gilt vom 01.01.2027 bis zum 31.12.2031."
+   ],
+   "line_refs": [
+    {
+     "page": 32,
+     "y0": 331.1691,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 346.7211
+    },
+    {
+     "page": 32,
+     "y0": 344.5491,
+     "x0": 25.5118,
+     "x1": 283.4434,
+     "y1": 360.1011
+    },
+    {
+     "page": 32,
+     "y0": 357.9291,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 373.4811
+    },
+    {
+     "page": 32,
+     "y0": 371.3091,
+     "x0": 25.5118,
+     "x1": 283.4602,
+     "y1": 386.8611
+    },
+    {
+     "page": 32,
+     "y0": 776.290238,
+     "x0": 31.359619,
+     "x1": 410.858966,
+     "y1": 790.961605
+    },
+    {
+     "page": 32,
+     "y0": 143.4663,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 159.0183
+    },
+    {
+     "page": 32,
+     "y0": 157.3023,
+     "x0": 311.811,
+     "x1": 569.7498,
+     "y1": 172.8543
+    },
+    {
+     "page": 32,
+     "y0": 171.1383,
+     "x0": 311.811,
+     "x1": 569.7642,
+     "y1": 186.6903
+    },
+    {
+     "page": 32,
+     "y0": 184.9743,
+     "x0": 311.811,
+     "x1": 485.5434,
+     "y1": 200.5263
+    }
+   ],
+   "pages": [
+    32
+   ],
+   "bboxes": [
+    {
+     "page": 32,
+     "x0": 21.51,
+     "y0": 139.47,
+     "x1": 573.76,
+     "y1": 794.96
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 32,
+   "meeting_date": "28.10.2026",
+   "top": "04",
+   "lines": [
+    "Die Offene Ganztagsschule Aldersbach wird derzeit von",
+    "rund 120 Kindern besucht. Aufgrund des steigenden Be-",
+    "treuungsbedarfs und des erhöhten Förderbedarfs der Kin-",
+    "der reichen die vorhandenen Räumlichkeiten künftig nicht",
+    "mehr aus. Daher ist eine Aufstockung des östlichen Gebäu-",
+    "deteils geplant. Hierdurch sollen zusätzliche Betreuungs-",
+    "räume und Rückzugsmöglichkeiten geschaffen werden.",
+    "Eine hohe staatliche Förderung wird erwartet.",
+    "Der Gemeinderat befürwortet die Vorplanungen und beauf-",
+    "tragt die Verwaltung, in Abstimmung mit den beteiligten",
+    "Gemeinden Aidenbach und Künzing das Raumprogramm",
+    "und die Fördermöglichkeiten mit der Regierung von Nie-",
+    "derbayern zu ermitteln. Über die weiteren Planungs- und",
+    "Baukosten wird zu einem späteren Zeitpunkt entschieden."
+   ],
+   "line_refs": [
+    {
+     "page": 32,
+     "y0": 226.8663,
+     "x0": 311.811,
+     "x1": 569.7498,
+     "y1": 242.4183
+    },
+    {
+     "page": 32,
+     "y0": 240.7023,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 256.2543
+    },
+    {
+     "page": 32,
+     "y0": 254.5383,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 270.0903
+    },
+    {
+     "page": 32,
+     "y0": 268.3743,
+     "x0": 311.811,
+     "x1": 569.7798,
+     "y1": 283.9263
+    },
+    {
+     "page": 32,
+     "y0": 282.2103,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 297.7623
+    },
+    {
+     "page": 32,
+     "y0": 296.0463,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 311.5983
+    },
+    {
+     "page": 32,
+     "y0": 309.8823,
+     "x0": 311.811,
+     "x1": 569.7666,
+     "y1": 325.4343
+    },
+    {
+     "page": 32,
+     "y0": 323.7183,
+     "x0": 311.811,
+     "x1": 512.0418,
+     "y1": 339.2703
+    },
+    {
+     "page": 32,
+     "y0": 337.5543,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 353.1063
+    },
+    {
+     "page": 32,
+     "y0": 351.3903,
+     "x0": 311.811,
+     "x1": 569.7606,
+     "y1": 366.9423
+    },
+    {
+     "page": 32,
+     "y0": 365.2263,
+     "x0": 311.811,
+     "x1": 569.7606,
+     "y1": 380.7783
+    },
+    {
+     "page": 32,
+     "y0": 379.0623,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 394.6143
+    },
+    {
+     "page": 32,
+     "y0": 392.8983,
+     "x0": 311.811,
+     "x1": 569.781,
+     "y1": 408.4503
+    },
+    {
+     "page": 32,
+     "y0": 406.7343,
+     "x0": 311.811,
+     "x1": 564.813,
+     "y1": 422.2863
+    }
+   ],
+   "pages": [
+    32
+   ],
+   "bboxes": [
+    {
+     "page": 32,
+     "x0": 307.81,
+     "y0": 222.87,
+     "x1": 573.78,
+     "y1": 426.29
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 32,
+   "meeting_date": "28.10.2026",
+   "top": "05",
+   "lines": [
+    "Dem Bauantrag von Petra Rathgeber für die Nutzungsän-",
+    "derung von bestehender Wohnfläche zu einem Kosmetik-",
+    "studio in Walchsing wurde zugestimmt."
+   ],
+   "line_refs": [
+    {
+     "page": 32,
+     "y0": 448.2423,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 463.7943
+    },
+    {
+     "page": 32,
+     "y0": 462.0783,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 477.6303
+    },
+    {
+     "page": 32,
+     "y0": 475.9143,
+     "x0": 311.811,
+     "x1": 490.497,
+     "y1": 491.4663
+    }
+   ],
+   "pages": [
+    32
+   ],
+   "bboxes": [
+    {
+     "page": 32,
+     "x0": 307.81,
+     "y0": 444.24,
+     "x1": 573.76,
+     "y1": 495.47
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 32,
+   "meeting_date": "28.10.2026",
+   "top": "06",
+   "lines": [
+    "Der TC Aldersbach e. V. stellte einen Antrag auf Zuschuss",
+    "für die Errichtung einer Photovoltaikanlage zur Vollein-",
+    "speisung sowie eines Balkonkraftwerks. Der Gemeinderat",
+    "beschloss aufgrund der aktuellen Förderrichtlinien einen",
+    "Zuschuss zu gewähren."
+   ],
+   "line_refs": [
+    {
+     "page": 32,
+     "y0": 517.4223,
+     "x0": 311.811,
+     "x1": 569.7702,
+     "y1": 532.9743
+    },
+    {
+     "page": 32,
+     "y0": 531.2583,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 546.8103
+    },
+    {
+     "page": 32,
+     "y0": 545.0943,
+     "x0": 311.811,
+     "x1": 569.7618,
+     "y1": 560.6463
+    },
+    {
+     "page": 32,
+     "y0": 558.9303,
+     "x0": 311.811,
+     "x1": 569.7954,
+     "y1": 574.4823
+    },
+    {
+     "page": 32,
+     "y0": 572.7663,
+     "x0": 311.811,
+     "x1": 415.2102,
+     "y1": 588.3183
+    }
+   ],
+   "pages": [
+    32
+   ],
+   "bboxes": [
+    {
+     "page": 32,
+     "x0": 307.81,
+     "y0": 513.42,
+     "x1": 573.8,
+     "y1": 592.32
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 33,
+   "meeting_date": "23.11.2026",
+   "top": "01",
+   "lines": [
+    "Der Gemeinderat erteilte den Planungsauftrag zur Erwei-",
+    "terung der offenen Ganztagesschule (OGTS) für die Leis-",
+    "tungsphasen 1-2 gem. HOAI 2021 an das Architekturbüro",
+    "Ott aus Vilshofen. Nach Abstimmung mit der Förderstelle",
+    "und den Schulverbandsgemeinden werden die weiteren",
+    "Leistungsphasen in einer gesonderten Sitzung vergeben."
+   ],
+   "line_refs": [
+    {
+     "page": 33,
+     "y0": 155.4206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 170.9726
+    },
+    {
+     "page": 33,
+     "y0": 167.7206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 183.2726
+    },
+    {
+     "page": 33,
+     "y0": 180.0206,
+     "x0": 25.5118,
+     "x1": 283.477,
+     "y1": 195.5726
+    },
+    {
+     "page": 33,
+     "y0": 192.3206,
+     "x0": 25.5118,
+     "x1": 283.4614,
+     "y1": 207.8726
+    },
+    {
+     "page": 33,
+     "y0": 204.6206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 220.1726
+    },
+    {
+     "page": 33,
+     "y0": 216.9206,
+     "x0": 25.5118,
+     "x1": 275.0758,
+     "y1": 232.4726
+    }
+   ],
+   "pages": [
+    33
+   ],
+   "bboxes": [
+    {
+     "page": 33,
+     "x0": 21.51,
+     "y0": 151.42,
+     "x1": 287.48,
+     "y1": 236.47
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 33,
+   "meeting_date": "23.11.2026",
+   "top": "02",
+   "lines": [
+    "Im Bereich der Ritter-Ortolf-Straße sind städtebauliche",
+    "Maßnahme zur Sanierung des Wegeumfeldes und der bei-",
+    "den Bushaltestellen sowie den angrenzenden Bereichen",
+    "und dem Gehweg bis zum Festplatz geplant. Der Gemein-",
+    "derat stimmte der Durchführung dieser städtebaulichen",
+    "Maßnahme zu und ermächtigte den ersten Bürgermeister",
+    "zur Wahrung der städtebaulichen Belange ein Architek-",
+    "turbüro hinzuzuziehen."
+   ],
+   "line_refs": [
+    {
+     "page": 33,
+     "y0": 253.8206,
+     "x0": 25.5118,
+     "x1": 283.4614,
+     "y1": 269.3726
+    },
+    {
+     "page": 33,
+     "y0": 266.1206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 281.6726
+    },
+    {
+     "page": 33,
+     "y0": 278.4206,
+     "x0": 25.5118,
+     "x1": 283.4722,
+     "y1": 293.9726
+    },
+    {
+     "page": 33,
+     "y0": 290.7206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 306.2726
+    },
+    {
+     "page": 33,
+     "y0": 303.0206,
+     "x0": 25.5118,
+     "x1": 283.4878,
+     "y1": 318.5726
+    },
+    {
+     "page": 33,
+     "y0": 315.3206,
+     "x0": 25.5118,
+     "x1": 283.4722,
+     "y1": 330.8726
+    },
+    {
+     "page": 33,
+     "y0": 327.6206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 343.1726
+    },
+    {
+     "page": 33,
+     "y0": 339.9206,
+     "x0": 25.5118,
+     "x1": 131.659,
+     "y1": 355.4726
+    }
+   ],
+   "pages": [
+    33
+   ],
+   "bboxes": [
+    {
+     "page": 33,
+     "x0": 21.51,
+     "y0": 249.82,
+     "x1": 287.49,
+     "y1": 359.47
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 33,
+   "meeting_date": "23.11.2026",
+   "top": "03",
+   "lines": [
+    "Das Staatliche Bauamt plant zeitgleich die Sanierung der",
+    "St2109 beginnend von Kreisverkehr in Aldersbach bis zum",
+    "aidenbacher Ortsteil Heft. Der Rahmen der Zusammenar-",
+    "beit wurde durch das Staatliche Bauamt in einer Vereinba-",
+    "rung ausgearbeitet. Der Gemeinderat stimmte der Verein-",
+    "barung zur Durchführung der gemeinsamen Maßnahme",
+    "mit dem Staatlichen Bauamt und dem Markt Aidenbach",
+    "zu und ermächtigte den ersten Bürgermeister diese zu",
+    "unterzeichnen; zudem befürwortete der Gemeinderat das",
+    "Planungsangebot und vergab die Planungsleistungen zur",
+    "Maßnahme an das Ingenieurbüro Straubinger zu den vor-",
+    "gelegten Konditionen gem. HOAI."
+   ],
+   "line_refs": [
+    {
+     "page": 33,
+     "y0": 376.8206,
+     "x0": 25.5118,
+     "x1": 283.447,
+     "y1": 392.3726
+    },
+    {
+     "page": 33,
+     "y0": 389.1206,
+     "x0": 25.5118,
+     "x1": 283.465,
+     "y1": 404.6726
+    },
+    {
+     "page": 33,
+     "y0": 401.4206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 416.9726
+    },
+    {
+     "page": 33,
+     "y0": 413.7206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 429.2726
+    },
+    {
+     "page": 33,
+     "y0": 426.0206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 441.5726
+    },
+    {
+     "page": 33,
+     "y0": 438.3206,
+     "x0": 25.5118,
+     "x1": 283.4566,
+     "y1": 453.8726
+    },
+    {
+     "page": 33,
+     "y0": 450.6206,
+     "x0": 25.5118,
+     "x1": 283.4386,
+     "y1": 466.1726
+    },
+    {
+     "page": 33,
+     "y0": 462.9206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 478.4726
+    },
+    {
+     "page": 33,
+     "y0": 475.2206,
+     "x0": 25.5118,
+     "x1": 283.465,
+     "y1": 490.7726
+    },
+    {
+     "page": 33,
+     "y0": 487.5206,
+     "x0": 25.5118,
+     "x1": 283.465,
+     "y1": 503.0726
+    },
+    {
+     "page": 33,
+     "y0": 499.8206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 515.3726
+    },
+    {
+     "page": 33,
+     "y0": 512.1206,
+     "x0": 25.5118,
+     "x1": 177.6682,
+     "y1": 527.6726
+    }
+   ],
+   "pages": [
+    33
+   ],
+   "bboxes": [
+    {
+     "page": 33,
+     "x0": 21.51,
+     "y0": 372.82,
+     "x1": 287.46,
+     "y1": 531.67
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 33,
+   "meeting_date": "23.11.2026",
+   "top": "04",
+   "lines": [
+    "Im Rahmen der Erschließung des Baugebietes „Schwaig",
+    "X“ werden eine Anbindung an die Kläranlage sowie das",
+    "im Rahmen des Wasserrechtsverfahrens zu erstellende Re-",
+    "genüberlaufbecken im Bereich der Kläranlage notwendig.",
+    "Der Gemeinderat erteilte den Auftrag zur Erstellung eines",
+    "Bodengutachtens an die Firma GeoPlan aus Osterhofen."
+   ],
+   "line_refs": [
+    {
+     "page": 33,
+     "y0": 549.0206,
+     "x0": 25.5118,
+     "x1": 283.4614,
+     "y1": 564.5726
+    },
+    {
+     "page": 33,
+     "y0": 561.3206,
+     "x0": 25.5118,
+     "x1": 283.453,
+     "y1": 576.8726
+    },
+    {
+     "page": 33,
+     "y0": 573.6206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 589.1726
+    },
+    {
+     "page": 33,
+     "y0": 585.9206,
+     "x0": 25.5118,
+     "x1": 283.4494,
+     "y1": 601.4726
+    },
+    {
+     "page": 33,
+     "y0": 598.2206,
+     "x0": 25.5118,
+     "x1": 283.4914,
+     "y1": 613.7726
+    },
+    {
+     "page": 33,
+     "y0": 610.5206,
+     "x0": 25.5118,
+     "x1": 274.7386,
+     "y1": 626.0726
+    }
+   ],
+   "pages": [
+    33
+   ],
+   "bboxes": [
+    {
+     "page": 33,
+     "x0": 21.51,
+     "y0": 545.02,
+     "x1": 287.49,
+     "y1": 630.07
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 33,
+   "meeting_date": "23.11.2026",
+   "top": "05",
+   "lines": [
+    "Die Planungen für eine Ortsumfahrung im Zuge der",
+    "Staatsstraße 2109 beschäftigen die Gemeinde Aldersbach",
+    "und die umliegenden Gemeinden bereits seit mehreren",
+    "Jahrzehnten. Ziel ist es, die Ortsdurchfahrten vom Durch-",
+    "gangsverkehr zu entlasten und die Verkehrssicherheit so-",
+    "wie die Verkehrsverhältnisse insgesamt zu verbessern.",
+    "Der Gemeinderat hat sich bereits frühzeitig und wieder-",
+    "holt für die Ortsumfahrung Aldersbach – Aidenbach –",
+    "Egglham ausgesprochen und damit die grundsätzliche",
+    "politische Richtung für die weitere Planung vorgege-",
+    "ben. – Informationen dazu auf Seite 8 / Informationen",
+    "aus dem Jahr 2026. Damit die örtlichen Belange der Ge-",
+    "meinde Aldersbach rechtzeitig eingebracht und berück-",
+    "sichtigt werden können, ist eine frühzeitige Einbindung",
+    "in die weitere Planung erforderlich. Die Abstimmung",
+    "sollte daher bereits im Vorfeld der abschließenden Aus-",
+    "arbeitung der Genehmigungsunterlagen erfolgen. Der",
+    "Gemeinderat stimmte für die Einleitung der Genehmi-",
+    "gungsplanung für die Staatsstraße St 2109 – Ortsumfah-",
+    "rung Abschnitt Aidenbach-Aldersbach."
+   ],
+   "line_refs": [
+    {
+     "page": 33,
+     "y0": 647.4206,
+     "x0": 25.5118,
+     "x1": 283.459,
+     "y1": 662.9726
+    },
+    {
+     "page": 33,
+     "y0": 659.7206,
+     "x0": 25.5118,
+     "x1": 283.4566,
+     "y1": 675.2726
+    },
+    {
+     "page": 33,
+     "y0": 672.0206,
+     "x0": 25.5118,
+     "x1": 283.4734,
+     "y1": 687.5726
+    },
+    {
+     "page": 33,
+     "y0": 684.3206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 699.8726
+    },
+    {
+     "page": 33,
+     "y0": 696.6206,
+     "x0": 25.5118,
+     "x1": 283.4506,
+     "y1": 712.1726
+    },
+    {
+     "page": 33,
+     "y0": 708.9206,
+     "x0": 25.5118,
+     "x1": 266.5954,
+     "y1": 724.4726
+    },
+    {
+     "page": 33,
+     "y0": 721.2206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 736.7726
+    },
+    {
+     "page": 33,
+     "y0": 733.5206,
+     "x0": 25.5118,
+     "x1": 283.4578,
+     "y1": 749.0726
+    },
+    {
+     "page": 33,
+     "y0": 745.8206,
+     "x0": 25.5118,
+     "x1": 283.4518,
+     "y1": 761.3726
+    },
+    {
+     "page": 33,
+     "y0": 758.1206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 773.6726
+    },
+    {
+     "page": 33,
+     "y0": 770.4206,
+     "x0": 25.5118,
+     "x1": 283.4866,
+     "y1": 785.9726
+    },
+    {
+     "page": 33,
+     "y0": 782.7206,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 798.2726
+    },
+    {
+     "page": 33,
+     "y0": 143.6371,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 159.1891
+    },
+    {
+     "page": 33,
+     "y0": 156.1171,
+     "x0": 311.811,
+     "x1": 569.7714,
+     "y1": 171.6691
+    },
+    {
+     "page": 33,
+     "y0": 168.5971,
+     "x0": 311.811,
+     "x1": 569.7534,
+     "y1": 184.1491
+    },
+    {
+     "page": 33,
+     "y0": 181.0771,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 196.6291
+    },
+    {
+     "page": 33,
+     "y0": 193.5571,
+     "x0": 311.811,
+     "x1": 569.7786,
+     "y1": 209.1091
+    },
+    {
+     "page": 33,
+     "y0": 206.0371,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 221.5891
+    },
+    {
+     "page": 33,
+     "y0": 218.5171,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 234.0691
+    },
+    {
+     "page": 33,
+     "y0": 230.9971,
+     "x0": 311.811,
+     "x1": 491.8458,
+     "y1": 246.5491
+    }
+   ],
+   "pages": [
+    33
+   ],
+   "bboxes": [
+    {
+     "page": 33,
+     "x0": 21.51,
+     "y0": 139.64,
+     "x1": 573.78,
+     "y1": 802.27
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 33,
+   "meeting_date": "23.11.2026",
+   "top": "06",
+   "lines": [
+    "Aufgrund des vom TC Aldersbach e. V. gestellten Zuschus-",
+    "santrages beim BLSV bezüglich einer Umrüstung der beste-",
+    "henden Ziegelmehlplätze in Ganzjahres-Allwetterplätze, ist",
+    "die Aufhebung des bisherigen Pachtvertrages und der Ab-",
+    "schluss eines neuen Pachtvertrages erforderlich. Dabei wird",
+    "eine längere Vertragslaufzeit sowie ein uneingeschränktes",
+    "Haus- und Nutzungsrecht für den Verein geregelt."
+   ],
+   "line_refs": [
+    {
+     "page": 33,
+     "y0": 268.4251,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 283.9771
+    },
+    {
+     "page": 33,
+     "y0": 280.9051,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 296.4571
+    },
+    {
+     "page": 33,
+     "y0": 293.3851,
+     "x0": 311.811,
+     "x1": 569.7714,
+     "y1": 308.9371
+    },
+    {
+     "page": 33,
+     "y0": 305.8651,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 321.4171
+    },
+    {
+     "page": 33,
+     "y0": 318.3451,
+     "x0": 311.811,
+     "x1": 569.7582,
+     "y1": 333.8971
+    },
+    {
+     "page": 33,
+     "y0": 330.8251,
+     "x0": 311.811,
+     "x1": 569.7774,
+     "y1": 346.3771
+    },
+    {
+     "page": 33,
+     "y0": 343.3051,
+     "x0": 311.811,
+     "x1": 528.9942,
+     "y1": 358.8571
+    }
+   ],
+   "pages": [
+    33
+   ],
+   "bboxes": [
+    {
+     "page": 33,
+     "x0": 307.81,
+     "y0": 264.43,
+     "x1": 573.78,
+     "y1": 362.86
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 33,
+   "meeting_date": "23.11.2026",
+   "top": "07",
+   "lines": [
+    "Der DJK Pörndorf e. V. stellte einen Antrag auf Zuschuss",
+    "gem. Richtlinien für die Gewährung von Zuschüssen an",
+    "Vereine. Der Gemeinderat beschloss für die Verkleidung",
+    "des Pumpenhauses einen Zuschuss in Höhe von 50 % sowie",
+    "für die Erneuerung des Zaunes einen Zuschuss in Höhe von",
+    "30 % der tatsächlichen Anschaffungskosten zu gewähren."
+   ],
+   "line_refs": [
+    {
+     "page": 33,
+     "y0": 380.7331,
+     "x0": 311.811,
+     "x1": 569.7654,
+     "y1": 396.2851
+    },
+    {
+     "page": 33,
+     "y0": 393.2131,
+     "x0": 311.811,
+     "x1": 569.7798,
+     "y1": 408.7651
+    },
+    {
+     "page": 33,
+     "y0": 405.6931,
+     "x0": 311.811,
+     "x1": 569.7678,
+     "y1": 421.2451
+    },
+    {
+     "page": 33,
+     "y0": 418.1731,
+     "x0": 311.811,
+     "x1": 569.7726,
+     "y1": 433.7251
+    },
+    {
+     "page": 33,
+     "y0": 430.6531,
+     "x0": 311.811,
+     "x1": 569.805,
+     "y1": 446.2051
+    },
+    {
+     "page": 33,
+     "y0": 443.1331,
+     "x0": 311.811,
+     "x1": 561.5706,
+     "y1": 458.6851
+    }
+   ],
+   "pages": [
+    33
+   ],
+   "bboxes": [
+    {
+     "page": 33,
+     "x0": 307.81,
+     "y0": 376.73,
+     "x1": 573.8,
+     "y1": 462.69
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 33,
+   "meeting_date": "23.11.2026",
+   "top": "08",
+   "lines": [
+    "Die zur Aufstellung des Bebauungsplanes „Schwaig X“ im",
+    "Rahmen der Bürgerbeteiligung und Beteiligung der Träger",
+    "öffentlicher Belange vorgebrachten Bedenken und Anre-",
+    "gungen wurden abgewägt. Aufgrund der Stellungnahme",
+    "des Naturschutzes wird der Ausgleichsflächenplan ange-",
+    "passt. So wird auf einer Fläche im Ortsteil Moos eine Be-",
+    "pflanzung mit einer dreireihigen Hecke vorgesehen. Dem",
+    "Einwand des Bayerischen Bauernverbands, im Bebauungs-",
+    "plan die Erweiterung der Pflanzabstände zu landwirt-",
+    "schaftlichen Nutzflächen bei einer Wuchshöhe von bis zu",
+    "2,0 m auf 2,0 m und bei einer Wuchshöhe von über 2,0 m",
+    "auf 4,0 m zu ergänzen, wird ebenfalls entsprochen. Auch",
+    "die Einwände eines Anwohners wurden abgewägt. Dabei",
+    "wurde sich mit dem Anwohner u. a. geeinigt Maßnahmen",
+    "zu Verbesserung wie die Geschwindigkeitsreduzierung im",
+    "Bereich der Abt-Zanker-Straße auf 30 km/h, die Erneue-",
+    "rung der Asphaltdeckschicht sowie den Wegfall der Fahr-",
+    "bahnschwelle bei der Erschließung umzusetzen. Aufgrund",
+    "der Einwände sind Ergänzungen und Anpassungen vorzu-",
+    "nehmen v. a. bei der Ausgleichsflächenplanung."
+   ],
+   "line_refs": [
+    {
+     "page": 33,
+     "y0": 480.5611,
+     "x0": 311.811,
+     "x1": 569.7558,
+     "y1": 496.1131
+    },
+    {
+     "page": 33,
+     "y0": 493.0411,
+     "x0": 311.811,
+     "x1": 569.7618,
+     "y1": 508.5931
+    },
+    {
+     "page": 33,
+     "y0": 505.5211,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 521.0731
+    },
+    {
+     "page": 33,
+     "y0": 518.0011,
+     "x0": 311.811,
+     "x1": 569.7846,
+     "y1": 533.5531
+    },
+    {
+     "page": 33,
+     "y0": 530.4811,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 546.0331
+    },
+    {
+     "page": 33,
+     "y0": 542.9611,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 558.5131
+    },
+    {
+     "page": 33,
+     "y0": 555.4411,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 570.9931
+    },
+    {
+     "page": 33,
+     "y0": 567.9211,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 583.4731
+    },
+    {
+     "page": 33,
+     "y0": 580.4011,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 595.9531
+    },
+    {
+     "page": 33,
+     "y0": 592.8811,
+     "x0": 311.811,
+     "x1": 569.7546,
+     "y1": 608.4331
+    },
+    {
+     "page": 33,
+     "y0": 605.3611,
+     "x0": 311.811,
+     "x1": 569.7546,
+     "y1": 620.9131
+    },
+    {
+     "page": 33,
+     "y0": 617.8411,
+     "x0": 311.811,
+     "x1": 569.7558,
+     "y1": 633.3931
+    },
+    {
+     "page": 33,
+     "y0": 630.3211,
+     "x0": 311.811,
+     "x1": 569.7834,
+     "y1": 645.8731
+    },
+    {
+     "page": 33,
+     "y0": 642.8011,
+     "x0": 311.811,
+     "x1": 569.7762,
+     "y1": 658.3531
+    },
+    {
+     "page": 33,
+     "y0": 655.2811,
+     "x0": 311.811,
+     "x1": 569.7534,
+     "y1": 670.8331
+    },
+    {
+     "page": 33,
+     "y0": 667.7611,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 683.3131
+    },
+    {
+     "page": 33,
+     "y0": 680.2411,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 695.7931
+    },
+    {
+     "page": 33,
+     "y0": 692.7211,
+     "x0": 311.811,
+     "x1": 569.7702,
+     "y1": 708.2731
+    },
+    {
+     "page": 33,
+     "y0": 705.2011,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 720.7531
+    },
+    {
+     "page": 33,
+     "y0": 717.6811,
+     "x0": 311.811,
+     "x1": 520.0158,
+     "y1": 733.2331
+    }
+   ],
+   "pages": [
+    33
+   ],
+   "bboxes": [
+    {
+     "page": 33,
+     "x0": 307.81,
+     "y0": 476.56,
+     "x1": 573.78,
+     "y1": 737.23
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 33,
+   "meeting_date": "23.11.2026",
+   "top": "09",
+   "lines": [
+    "Nachdem die Arbeiten des ersten Bauabschnittes zur Neu-",
+    "gestaltung des Umfeldes Zisterzienserstraße mit Parkplatz",
+    "in diesem Jahr abgeschlossen wurden, wurde das Archi-",
+    "tekturbüro ArcArchitekten, Hirschbach mit der weiteren",
+    "Planung des 2. Bauabschnittes beauftragt. Im Zuge der",
+    "Planungen wurde der Maßnahmenbereich um die seitli-",
+    "chen Randbereiche der Zisterzienserstraße in Richtung",
+    "Schulstraße, entlang der Sportanlage, noch ergänzend",
+    "mit aufgenommen. Die Kosten für die Gesamtmaßnah-",
+    "me, samt Abbruch Öltank, Abbruch und Verfüllung Tan-",
+    "kraum, Betonsanierung Kellerräume, Deckenverstärkung",
+    "Kellerräume, liegen laut Kostenberechnung des Archi-",
+    "tekten bei 1.276.606,01 €. Die Maßnahme wird von der",
+    "Städtebauförderung der Regierung von Niederbayern ge-",
+    "fördert. Hinsichtlich der Neuanlage des öffentlichen Park-",
+    "platzes am Brauereigelände, gab es ausschließlich positive",
+    "Resonanzen."
+   ],
+   "line_refs": [
+    {
+     "page": 33,
+     "y0": 757.1251,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 772.6771
+    },
+    {
+     "page": 33,
+     "y0": 770.3011,
+     "x0": 311.811,
+     "x1": 569.7762,
+     "y1": 785.8531
+    },
+    {
+     "page": 33,
+     "y0": 783.4771,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 799.0291
+    },
+    {
+     "page": 34,
+     "y0": 141.9919,
+     "x0": 25.5118,
+     "x1": 283.4926,
+     "y1": 157.5439
+    },
+    {
+     "page": 34,
+     "y0": 154.9879,
+     "x0": 25.5118,
+     "x1": 283.4566,
+     "y1": 170.5399
+    },
+    {
+     "page": 34,
+     "y0": 167.9839,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 183.5359
+    },
+    {
+     "page": 34,
+     "y0": 180.9799,
+     "x0": 25.5118,
+     "x1": 283.4506,
+     "y1": 196.5319
+    },
+    {
+     "page": 34,
+     "y0": 193.9759,
+     "x0": 25.5118,
+     "x1": 283.4518,
+     "y1": 209.5279
+    },
+    {
+     "page": 34,
+     "y0": 206.9719,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 222.5239
+    },
+    {
+     "page": 34,
+     "y0": 219.9679,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 235.5199
+    },
+    {
+     "page": 34,
+     "y0": 232.9639,
+     "x0": 25.5118,
+     "x1": 283.4566,
+     "y1": 248.5159
+    },
+    {
+     "page": 34,
+     "y0": 245.9599,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 261.5119
+    },
+    {
+     "page": 34,
+     "y0": 258.9559,
+     "x0": 25.5118,
+     "x1": 283.4626,
+     "y1": 274.5079
+    },
+    {
+     "page": 34,
+     "y0": 271.9519,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 287.5039
+    },
+    {
+     "page": 34,
+     "y0": 284.9479,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 300.4999
+    },
+    {
+     "page": 34,
+     "y0": 297.9439,
+     "x0": 25.5118,
+     "x1": 283.4602,
+     "y1": 313.4959
+    },
+    {
+     "page": 34,
+     "y0": 310.9399,
+     "x0": 25.5118,
+     "x1": 82.4098,
+     "y1": 326.4919
+    }
+   ],
+   "pages": [
+    33,
+    34
+   ],
+   "bboxes": [
+    {
+     "page": 33,
+     "x0": 307.81,
+     "y0": 753.13,
+     "x1": 573.78,
+     "y1": 803.03
+    },
+    {
+     "page": 34,
+     "x0": 21.51,
+     "y0": 137.99,
+     "x1": 287.49,
+     "y1": 330.49
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 34,
+   "meeting_date": "23.11.2026",
+   "top": "10",
+   "lines": [
+    "Bürgermeister Mayrhofer informierte über den Ände-",
+    "rungsgenehmigungsantrag vom 14.03.2025 für die be-",
+    "reits genehmigte Anlage zur Sortierung von Bauabfällen.",
+    "Der Antrag beinhaltet den Betrieb einer Bauschutt-Recy-",
+    "clinganlage zum Brechen und zeitweiligen Lagern von",
+    "mineralischen Abfällen am Standort Deponie Hiendlöd",
+    "(Grundstücke Flur-Nrn. 647 und 649, je der Gemarkung",
+    "Walchsing). Laut den Antragsunterlagen und dem vor-",
+    "gelegten Schreiben vom Bayerischen Staatsministerium",
+    "Umwelt und Verbraucherschutz wäre die Anlage aufgrund",
+    "des neu dargestellten Stoffstroms nach § 35 des Bauge-",
+    "setzbuches gesetzlich privilegiert und dadurch genehmi-",
+    "gungsfähig. Dadurch könnte auch das gemeindliche Ein-",
+    "vernehmen durch das Landratsamt ersetzt werden. Herr",
+    "Hacker hat bei einem Treffen gegenüber den Anliegern",
+    "Zugeständnisse gemacht im täglichen Betrieb der Brech-",
+    "und Siebanlage, im Radladerbetrieb und dass samstags",
+    "kein Betrieb stattfindet. Lärmschutzmaßnahmen wer-",
+    "den im südlichen und nördlichen Bereich in Form eines",
+    "Lärmschutzwalles errichtet. Zudem wurde seitens der Fa.",
+    "Hacker ein Sondernutzungsvertrag über die Nutzung der",
+    "Gemeindeverbindungsstraße als Zufahrt zur Kiesgrube,",
+    "Deponie und Recyclinganlage der Gemeinde vorgelegt. In",
+    "diesem Vertrag ist insbesondere der Streckenabschnitt, der",
+    "Ausgangszustand und die Beweissicherung, die Unterhal-",
+    "tungspflicht des Unternehmers sowie die Überwachung",
+    "und Kontrolle geregelt. Da der Änderungsgenehmigungs-",
+    "antrag seitens des Landratsamtes Passau genehmigungs-",
+    "fähig wäre und das Einvernehmen der Gemeinde ersetzt",
+    "werden könnte, musste der Gemeinderat nach Aufforde-",
+    "rung des Landratsamtes über den Antrag entscheiden.",
+    "Der Gemeinderat stimmt dem Änderungsgenehmigungs-",
+    "antrag sowie den neu eingereichten Antragsunterlagen zu",
+    "und erteilt das hierfür erforderliche Einvernehmen unter",
+    "Einhaltung der vereinbarten Auflagen (Sondernutzungs-",
+    "vertrag und Sicherstellung der Wasserversorgung). Des",
+    "Weiteren stimmt der Gemeinderat dem Sondernutzungs-",
+    "vertrag zwischen der Gemeinde Aldersbach und der BRG",
+    "Donau-Wald GmbH & Co. KG zu und beauftragt Bürger-",
+    "meister Mayrhofer diesen zu unterzeichnen."
+   ],
+   "line_refs": [
+    {
+     "page": 34,
+     "y0": 351.7879,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 367.3399
+    },
+    {
+     "page": 34,
+     "y0": 364.7839,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 380.3359
+    },
+    {
+     "page": 34,
+     "y0": 377.7799,
+     "x0": 25.5118,
+     "x1": 283.4626,
+     "y1": 393.3319
+    },
+    {
+     "page": 34,
+     "y0": 390.7759,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 406.3279
+    },
+    {
+     "page": 34,
+     "y0": 403.7719,
+     "x0": 25.5118,
+     "x1": 283.4566,
+     "y1": 419.3239
+    },
+    {
+     "page": 34,
+     "y0": 416.7679,
+     "x0": 25.5118,
+     "x1": 283.4506,
+     "y1": 432.3199
+    },
+    {
+     "page": 34,
+     "y0": 429.7639,
+     "x0": 25.5118,
+     "x1": 283.4698,
+     "y1": 445.3159
+    },
+    {
+     "page": 34,
+     "y0": 442.7599,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 458.3119
+    },
+    {
+     "page": 34,
+     "y0": 455.7559,
+     "x0": 25.5118,
+     "x1": 283.453,
+     "y1": 471.3079
+    },
+    {
+     "page": 34,
+     "y0": 468.7519,
+     "x0": 25.5118,
+     "x1": 283.4434,
+     "y1": 484.3039
+    },
+    {
+     "page": 34,
+     "y0": 481.7479,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 497.2999
+    },
+    {
+     "page": 34,
+     "y0": 494.7439,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 510.2959
+    },
+    {
+     "page": 34,
+     "y0": 507.7399,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 523.2919
+    },
+    {
+     "page": 34,
+     "y0": 520.7359,
+     "x0": 25.5118,
+     "x1": 283.4626,
+     "y1": 536.2879
+    },
+    {
+     "page": 34,
+     "y0": 533.7319,
+     "x0": 25.5118,
+     "x1": 283.4758,
+     "y1": 549.2839
+    },
+    {
+     "page": 34,
+     "y0": 546.7279,
+     "x0": 25.5118,
+     "x1": 283.4458,
+     "y1": 562.2799
+    },
+    {
+     "page": 34,
+     "y0": 559.7239,
+     "x0": 25.5118,
+     "x1": 283.4554,
+     "y1": 575.2759
+    },
+    {
+     "page": 34,
+     "y0": 572.7199,
+     "x0": 25.5118,
+     "x1": 283.4638,
+     "y1": 588.2719
+    },
+    {
+     "page": 34,
+     "y0": 585.7159,
+     "x0": 25.5118,
+     "x1": 283.489,
+     "y1": 601.2679
+    },
+    {
+     "page": 34,
+     "y0": 141.9741,
+     "x0": 311.811,
+     "x1": 569.7654,
+     "y1": 157.5261
+    },
+    {
+     "page": 34,
+     "y0": 154.9701,
+     "x0": 311.811,
+     "x1": 569.7846,
+     "y1": 170.5221
+    },
+    {
+     "page": 34,
+     "y0": 167.9661,
+     "x0": 311.811,
+     "x1": 569.7582,
+     "y1": 183.5181
+    },
+    {
+     "page": 34,
+     "y0": 180.9621,
+     "x0": 311.811,
+     "x1": 569.7558,
+     "y1": 196.5141
+    },
+    {
+     "page": 34,
+     "y0": 193.9581,
+     "x0": 311.811,
+     "x1": 569.769,
+     "y1": 209.5101
+    },
+    {
+     "page": 34,
+     "y0": 206.9541,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 222.5061
+    },
+    {
+     "page": 34,
+     "y0": 219.9501,
+     "x0": 311.811,
+     "x1": 569.7522,
+     "y1": 235.5021
+    },
+    {
+     "page": 34,
+     "y0": 232.9461,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 248.4981
+    },
+    {
+     "page": 34,
+     "y0": 245.9421,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 261.4941
+    },
+    {
+     "page": 34,
+     "y0": 258.9381,
+     "x0": 311.811,
+     "x1": 569.7702,
+     "y1": 274.4901
+    },
+    {
+     "page": 34,
+     "y0": 271.9341,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 287.4861
+    },
+    {
+     "page": 34,
+     "y0": 284.9301,
+     "x0": 311.811,
+     "x1": 569.7594,
+     "y1": 300.4821
+    },
+    {
+     "page": 34,
+     "y0": 297.9261,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 313.4781
+    },
+    {
+     "page": 34,
+     "y0": 310.9221,
+     "x0": 311.811,
+     "x1": 569.7546,
+     "y1": 326.4741
+    },
+    {
+     "page": 34,
+     "y0": 323.9181,
+     "x0": 311.811,
+     "x1": 569.7654,
+     "y1": 339.4701
+    },
+    {
+     "page": 34,
+     "y0": 336.9141,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 352.4661
+    },
+    {
+     "page": 34,
+     "y0": 349.9101,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 365.4621
+    },
+    {
+     "page": 34,
+     "y0": 362.9061,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 378.4581
+    },
+    {
+     "page": 34,
+     "y0": 375.9021,
+     "x0": 311.811,
+     "x1": 569.7654,
+     "y1": 391.4541
+    },
+    {
+     "page": 34,
+     "y0": 388.8981,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 404.4501
+    },
+    {
+     "page": 34,
+     "y0": 401.8941,
+     "x0": 311.811,
+     "x1": 508.0626,
+     "y1": 417.4461
+    }
+   ],
+   "pages": [
+    34
+   ],
+   "bboxes": [
+    {
+     "page": 34,
+     "x0": 21.51,
+     "y0": 137.97,
+     "x1": 573.78,
+     "y1": 605.27
+    }
+   ],
+   "open_end": false
+  },
+  {
+   "issue": "klosterkurier-2026-04",
+   "page_start": 34,
+   "meeting_date": "23.11.2026",
+   "top": "11",
+   "lines": [
+    "Im Rahmen des Bewerbungsverfahrens 2026 für Photovol-",
+    "taik-Freiflächenanlagen wurde ein Antrag zur Überarbei-",
+    "tung der Vergabekriterien gestellt, vor allem in Bezug auf",
+    "den festgelegten Mindestabstand zur bestehenden Wohn-",
+    "bebauung. Hinsichtlich der Änderung der Vergabekrite-",
+    "rien für die Photovoltaik-Freiflächenanlagen wurde ein",
+    "gemeinsamer Vorschlag ausgearbeitet, der u.a. beinhaltet:",
+    "Die Verpflichtung eines Batteriespeichers ab 2027 soll die",
+    "Akzeptanz der Gesamtanlagen, wie auch die Verwendung",
+    "des produzierten Stroms außerhalb der Produktion för-",
+    "dern. Der neue Mindestabstand von 150 m statt der bishe-",
+    "rigen 100m wird als angemessen gesehen."
+   ],
+   "line_refs": [
+    {
+     "page": 34,
+     "y0": 442.7661,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 458.3181
+    },
+    {
+     "page": 34,
+     "y0": 455.7621,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 471.3141
+    },
+    {
+     "page": 34,
+     "y0": 468.7581,
+     "x0": 311.811,
+     "x1": 569.7702,
+     "y1": 484.3101
+    },
+    {
+     "page": 34,
+     "y0": 481.7541,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 497.3061
+    },
+    {
+     "page": 34,
+     "y0": 494.7501,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 510.3021
+    },
+    {
+     "page": 34,
+     "y0": 507.7461,
+     "x0": 311.811,
+     "x1": 569.7642,
+     "y1": 523.2981
+    },
+    {
+     "page": 34,
+     "y0": 520.7421,
+     "x0": 311.811,
+     "x1": 568.3038,
+     "y1": 536.2941
+    },
+    {
+     "page": 34,
+     "y0": 533.7381,
+     "x0": 311.811,
+     "x1": 569.745,
+     "y1": 549.2901
+    },
+    {
+     "page": 34,
+     "y0": 546.7341,
+     "x0": 311.811,
+     "x1": 569.7666,
+     "y1": 562.2861
+    },
+    {
+     "page": 34,
+     "y0": 559.7301,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 575.2821
+    },
+    {
+     "page": 34,
+     "y0": 572.7261,
+     "x0": 311.811,
+     "x1": 569.763,
+     "y1": 588.2781
+    },
+    {
+     "page": 34,
+     "y0": 585.7221,
+     "x0": 311.811,
+     "x1": 496.9002,
+     "y1": 601.2741
+    }
+   ],
+   "pages": [
+    34
+   ],
+   "bboxes": [
+    {
+     "page": 34,
+     "x0": 307.81,
+     "y0": 438.77,
+     "x1": 573.77,
+     "y1": 605.27
+    }
+   ],
+   "open_end": false
+  }
+ ],
+ "warnings": []
+}

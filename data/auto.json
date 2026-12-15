@@ -1,0 +1,460 @@
+{
+ "docs": {
+  "bekanntmachung-sagmeistergarten": {
+   "title": "Public notice: Sagmeistergarten",
+   "title_de": "Bekanntmachung: Sagmeistergarten",
+   "group": "other",
+   "date": "2026-11-02",
+   "dossier": null
+  },
+  "foerderrichtlinien-mehr-baeume-fuer-aldersbach-ab-01-01-2027": {
+   "title": "Förderrichtlinien (funding guidelines) 'Mehr Bäume für Aldersbach', from 01.01.2027",
+   "title_de": "Förderrichtlinien ‚Mehr Bäume für Aldersbach‘ ab 01.01.2027",
+   "group": "statutes",
+   "date": "2026-11-02",
+   "dossier": null
+  },
+  "beitrags-und-gebuehrensatzung-zur-entwaesserungssatzung-bgs-ews": {
+   "title": "Beitrags- und Gebührensatzung zur Entwässerungssatzung (BGS_EWS) (sewage contribution and fee statute)",
+   "title_de": "Beitrags- und Gebührensatzung zur Entwässerungssatzung (BGS_EWS)",
+   "group": "statutes",
+   "date": "2026-11-04",
+   "dossier": "wasser-abwasser"
+  },
+  "beitrags-und-gebuehrensatzung-zur-wasserabgabesatzung-bgs-was": {
+   "title": "Beitrags- und Gebührensatzung zur Wasserabgabesatzung (BGS_WAS) (water contribution and fee statute)",
+   "title_de": "Beitrags- und Gebührensatzung zur Wasserabgabesatzung (BGS_WAS)",
+   "group": "statutes",
+   "date": "2026-11-04",
+   "dossier": "wasser-abwasser"
+  },
+  "bekanntmachung-gemeinderatssitzung-23-11-2026": {
+   "title": "Public notice: Gemeinderat meeting agenda, 23.11.2026",
+   "title_de": "Bekanntmachung: Gemeinderatssitzung 23.11.2026",
+   "group": "other",
+   "date": "2026-11-17",
+   "dossier": null
+  },
+  "bekanntmachung-satzungsbeschluss-bebauungsplan-ortskern-aldersbach-deckblatt-15": {
+   "title": "Public notice: Satzungsbeschluss Bebauungsplan Ortskern Aldersbach, Deckblatt 15 (statute resolution)",
+   "title_de": "Bekanntmachung: Satzungsbeschluss Bebauungsplan Ortskern Aldersbach, Deckblatt 15",
+   "group": "plans",
+   "date": "2026-11-20",
+   "dossier": null
+  },
+  "bekanntmachung-genehmigung-flaechennutzungsplan-deckblatt-34": {
+   "title": "Public notice: Genehmigung Flächennutzungsplan Deckblatt 34 (approval)",
+   "title_de": "Bekanntmachung: Genehmigung Flächennutzungsplan Deckblatt 34",
+   "group": "plans",
+   "date": "2026-11-20",
+   "dossier": null
+  },
+  "anlage-1-bebauungsplan-aldersbach-ortskern-deckblatt-15-endfassung": {
+   "title": "Bebauungsplan Aldersbach Ortskern, Deckblatt 15 (cover sheet, final version) [22 MB, external link]",
+   "title_de": "Bebauungsplan Aldersbach Ortskern, Deckblatt 15, Endfassung [22 MB, externer Link]",
+   "group": "plans",
+   "date": "2026-11-25",
+   "dossier": "ortskern-staedtebaufoerderung"
+  },
+  "anlage-2-begruendung-bebauungsplan-aldersbach-ortskern-deckblatt-15": {
+   "title": "Begründung (statement of reasons) for Bebauungsplan Aldersbach Ortskern, Deckblatt 15",
+   "title_de": "Begründung zum Bebauungsplan Aldersbach Ortskern, Deckblatt 15",
+   "group": "plans",
+   "date": "2026-11-25",
+   "dossier": "ortskern-staedtebaufoerderung"
+  },
+  "anlage-3-zusammenfassende-erklaerung-bebauungsplan-aldersbach-ortskern-deckblatt": {
+   "title": "Zusammenfassende Erklärung (summary declaration) for Bebauungsplan Aldersbach Ortskern, Deckblatt 15",
+   "title_de": "Zusammenfassende Erklärung zum Bebauungsplan Aldersbach Ortskern, Deckblatt 15",
+   "group": "plans",
+   "date": "2026-11-25",
+   "dossier": "ortskern-staedtebaufoerderung"
+  },
+  "anlage-4-flaechennutzungsplan-deckblatt-34-endfassung": {
+   "title": "Flächennutzungsplan, Deckblatt 34 (land-use plan, final version)",
+   "title_de": "Flächennutzungsplan, Deckblatt 34, Endfassung",
+   "group": "plans",
+   "date": "2026-11-25",
+   "dossier": null
+  },
+  "anlage-5-begruendung-flaechennutzungsplan-deckblatt-34": {
+   "title": "Begründung (statement of reasons) for Flächennutzungsplan, Deckblatt 34",
+   "title_de": "Begründung zum Flächennutzungsplan, Deckblatt 34",
+   "group": "plans",
+   "date": "2026-11-25",
+   "dossier": null
+  },
+  "anlage-6-zusammenfassende-erklaerung-flaechennutzungsplan-deckblatt-34": {
+   "title": "Zusammenfassende Erklärung (summary declaration) for Flächennutzungsplan, Deckblatt 34",
+   "title_de": "Zusammenfassende Erklärung zum Flächennutzungsplan, Deckblatt 34",
+   "group": "plans",
+   "date": "2026-11-25",
+   "dossier": null
+  },
+  "schwaig-x-erneute-auslegung-bebauungsplan": {
+   "title": "Bebauungsplan Schwaig X, erneute Auslegung (renewed public display)",
+   "title_de": "Bebauungsplan Schwaig X, erneute Auslegung",
+   "group": "plans",
+   "date": "2026-12-03",
+   "dossier": "bplan-schwaig-x"
+  },
+  "schwaig-x-erneute-auslegung-begruendung": {
+   "title": "Begründung (statement of reasons) for Bebauungsplan Schwaig X, erneute Auslegung",
+   "title_de": "Begründung zum Bebauungsplan Schwaig X, erneute Auslegung",
+   "group": "plans",
+   "date": "2026-12-03",
+   "dossier": "bplan-schwaig-x"
+  },
+  "schwaig-x-erneute-auslegung-umweltbericht": {
+   "title": "Umweltbericht (environmental report) for Bebauungsplan Schwaig X, erneute Auslegung",
+   "title_de": "Umweltbericht zum Bebauungsplan Schwaig X, erneute Auslegung",
+   "group": "plans",
+   "date": "2026-12-03",
+   "dossier": "bplan-schwaig-x"
+  },
+  "schwaig-x-erneute-auslegung-umweltbericht-anlage-1": {
+   "title": "Umweltbericht Anlage 1: externe Ausgleichsfläche (external compensation area)",
+   "title_de": "Umweltbericht, Anlage 1: externe Ausgleichsfläche",
+   "group": "plans",
+   "date": "2026-12-03",
+   "dossier": "bplan-schwaig-x"
+  },
+  "schwaig-x-erneute-auslegung-schalltechnischer-bericht": {
+   "title": "Schalltechnischer Bericht (noise report), 19.11.2026 [14 MB, external link]",
+   "title_de": "Schalltechnischer Bericht, 19.11.2026 [14 MB, externer Link]",
+   "group": "plans",
+   "date": "2026-12-03",
+   "dossier": "bplan-schwaig-x"
+  },
+  "schwaig-x-erneute-auslegung-schalltechnischer-bericht-verkehrslaermprognose": {
+   "title": "Schalltechnischer Bericht Verkehrslärmprognose (traffic noise forecast), 22.10.2026",
+   "title_de": "Schalltechnischer Bericht Verkehrslärmprognose, 22.10.2026",
+   "group": "plans",
+   "date": "2026-12-03",
+   "dossier": "bplan-schwaig-x"
+  },
+  "schwaig-x-erneute-auslegung-beschlussauszug": {
+   "title": "Beschlussauszug (resolution extract) [47 MB, external link]",
+   "title_de": "Beschlussauszug [47 MB, externer Link]",
+   "group": "minutes",
+   "date": "2026-12-03",
+   "dossier": "bplan-schwaig-x"
+  },
+  "schwaig-x-erneute-auslegung-umweltbezogene-stellungnahmen-03-12-2026": {
+   "title": "Umweltbezogene Stellungnahmen (environmental statements), 03.12.2026 [78 MB, external link]",
+   "title_de": "Umweltbezogene Stellungnahmen, 03.12.2026 [78 MB, externer Link]",
+   "group": "plans",
+   "date": "2026-12-03",
+   "dossier": "bplan-schwaig-x"
+  },
+  "bekanntmachung-gemeinderatssitzung-10-12-2026": {
+   "title": "Public notice: Gemeinderatssitzung (council meeting), 10.12.2026",
+   "title_de": "Bekanntmachung: Gemeinderatssitzung, 10.12.2026",
+   "group": "other",
+   "date": "2026-12-03",
+   "dossier": null
+  },
+  "schwaig-x-erneute-auslegung-oeffentliche-bekanntmachung": {
+   "title": "Öffentliche Bekanntmachung (public notice): Schwaig X erneute Auslegung",
+   "title_de": "Öffentliche Bekanntmachung: Schwaig X erneute Auslegung",
+   "group": "plans",
+   "date": "2026-12-03",
+   "dossier": "bplan-schwaig-x"
+  },
+  "bekanntmachung-bewerbungsfrist-freiflaechenphotovoltaik-2027": {
+   "title": "Public notice: Bewerbungsfrist Freiflächenphotovoltaik (ground-mounted PV), 2027",
+   "title_de": "Bekanntmachung: Bewerbungsfrist Freiflächenphotovoltaik 2027",
+   "group": "other",
+   "date": "2026-12-03",
+   "dossier": null
+  },
+  "vergabekriterien-stand-24-11-2026": {
+   "title": "Vergabekriterien (allocation criteria), 24.11.2026",
+   "title_de": "Vergabekriterien, 24.11.2026",
+   "group": "other",
+   "date": "2026-12-03",
+   "dossier": null
+  },
+  "vergabekriterien-stand-24-11-2026-neu": {
+   "title": "Vergabekriterien (allocation criteria), 24.11.2026",
+   "title_de": "Vergabekriterien, 24.11.2026",
+   "group": "statutes",
+   "date": "2026-12-03",
+   "dossier": null
+  },
+  "schwaig-x-erneute-auslegung-begruendung-07-12-2026": {
+   "title": "Schwaig X: erneute Auslegung - Begründung (justification), 07.12.2026",
+   "title_de": "Schwaig X: erneute Auslegung - Begründung, 07.12.2026",
+   "group": "plans",
+   "date": "2026-12-07",
+   "dossier": "bplan-schwaig-x"
+  },
+  "schwaig-x-erneute-auslegung-bebauungsplan-07-12-2026": {
+   "title": "Schwaig X: erneute Auslegung - Bebauungsplan (development plan), 07.12.2026",
+   "title_de": "Schwaig X: erneute Auslegung - Bebauungsplan, 07.12.2026",
+   "group": "plans",
+   "date": "2026-12-07",
+   "dossier": "bplan-schwaig-x"
+  },
+  "schwaig-x-erneute-auslegung-oeffentliche-bekanntmachung-07-12-2026": {
+   "title": "Public notice: Schwaig X erneute Auslegung, 07.12.2026",
+   "title_de": "Öffentliche Bekanntmachung: Schwaig X erneute Auslegung, 07.12.2026",
+   "group": "plans",
+   "date": "2026-12-07",
+   "dossier": "bplan-schwaig-x"
+  }
+ },
+ "dossiers": {
+  "bplan-schwaig-x": {
+   "status_note": "Abwägung am 23.11.2026; erneute öffentliche Auslegung des angepassten Entwurfs (Unterlagen/Bekanntmachung 07.12.2026); Bodengutachten für Wasserrechtsverfahren vergeben.",
+   "intro": "Bebauungsplan \"Schwaig X\" (new residential area): from the Aufstellungsbeschluss (20.04.2022) via preliminary draft, first public Auslegung (2025) and Abwägung, the council weighed objections on 23.11.2026 and adjusted the plan (compensation area, planting distances, traffic measures). The revised draft (23.11.2026) is out for renewed public Auslegung (notice/documents 07.12.2026). Traffic and noise reports accompany the process; a soil survey for the water-law procedure was commissioned.",
+   "intro_de": "Bebauungsplan „Schwaig X“ (neues Wohngebiet): vom Aufstellungsbeschluss (20.04.2022) über Vorentwurf, erste öffentliche Auslegung (2025) und Abwägung; der Gemeinderat wägte am 23.11.2026 die Stellungnahmen ab und passte den Plan an (Ausgleichsfläche, Pflanzabstände, Verkehrsmaßnahmen). Der geänderte Entwurf (23.11.2026) liegt zur erneuten öffentlichen Auslegung aus (Bekanntmachung/Unterlagen 07.12.2026). Verkehrs- und Schallgutachten begleiten; Bodengutachten für Wasserrechtsverfahren vergeben."
+  },
+  "ortskern-staedtebaufoerderung": {
+   "status_note": "1. Bauabschnitt abgeschlossen; 2. Bauabschnitt: ArcArchitekten mit weiterer Planung beauftragt, Bereich erweitert (23.11.2026); Förderung durch Regierung von Niederbayern",
+   "intro": "Urban-renewal programme in the town centre: the 1st construction phase (parking at the Brauerei and redesign of the Zisterzienserstraße surroundings) was completed in 2026. ArcArchitekten, Hirschbach, was commissioned with further planning of the 2nd phase along Zisterzienserstraße; the area was expanded to side margins toward Schulstraße along the sports facility. The final Bebauungsplan Ortskern Deckblatt 15, its statement of reasons and summary declaration are available.",
+   "intro_de": "Städtebauförderung Ortskern: Der 1. Bauabschnitt (Parkplatz am Brauereigelände und Neugestaltung des Umfeldes Zisterzienserstraße) wurde 2026 abgeschlossen. ArcArchitekten, Hirschbach, wurde mit der weiteren Planung des 2. Bauabschnittes entlang der Zisterzienserstraße beauftragt; der Maßnahmenbereich wurde um seitliche Randbereiche in Richtung Schulstraße entlang der Sportanlage erweitert. Der Bebauungsplan Ortskern Deckblatt 15 (Endfassung), seine Begründung und die zusammenfassende Erklärung liegen vor."
+  },
+  "wasser-abwasser": {
+   "status_note": "Getrennte Abwassergebühr zum 01.10.2026 beschlossen; am 23.11.2026 Bodengutachten für Kläranlagenanbindung und Regenüberlaufbecken Schwaig X vergeben.",
+   "intro": "Pump stations, the sewage treatment plant agreement with Markt Aidenbach, and the introduction of the split sewage fee (GAG). On 30.09.2026 the Gemeinderat approved the recalculation and the split fee and re-issued the contribution and fee statutes effective 01.10.2026. On 23.11.2026 it awarded a soil survey for the Schwaig X sewage connection and retention basin.",
+   "intro_de": "Pumpstationen, die Kläranlagen-Vereinbarung mit Markt Aidenbach und die Einführung der getrennten Abwassergebühr (GAG). Am 30.09.2026 stimmte der Gemeinderat der Neukalkulation und der gesplitteten Abwassergebühr zu und beschloss den Neuerlass der Beitrags- und Gebührensatzungen zum 01.10.2026. Am 23.11.2026 vergab er ein Bodengutachten für die Kläranlagenanbindung und das Regenüberlaufbecken im Bereich Schwaig X."
+  },
+  "glasfaser-breitband": {
+   "intro": "Fibre-optic rollout: a market exploration (15.04.-13.06.2025) found no commercial provider; the council had a federal Gigabit-Richtlinie funding application submitted and, if approved, decided a network-operator selection procedure (30.07.2025). 2025 street works were deferred for ducts (10.09.2025). Walchsing: the 2022 Leonet network passes to UGG, last free house connection until 30.06.2026 (21.05.2026). Open: funding and operator-selection outcome not reported by 23.11.2026 (issue 4/2026).",
+   "intro_de": "Glasfaserausbau: Markterkundung (15.04.-13.06.2025) ergab keinen kommerziellen Anbieter; der Rat ließ einen Förderantrag nach Gigabit-Richtlinie stellen und beschloss, bei Bewilligung ein Auswahlverfahren für einen Netzbetreiber durchzuführen (30.07.2025). Straßenbaumaßnahmen 2025 wurden zurückgestellt, wo zuerst Leerrohre verlegt werden (10.09.2025). Walchsing: Das Leonet-Netz von 2022 geht an UGG über, letzter kostenloser Hausanschluss bis 30.06.2026 (21.05.2026). Offen: Ergebnis von Förderantrag und Betreiberauswahl bis 23.11.2026 nicht berichtet (Ausgabe 4/2026)."
+  }
+ },
+ "gaps": [],
+ "next_issue": null,
+ "reviewed": {
+  "51002": {
+   "name": "Geotechnischer Bericht 01.09.2026",
+   "date": "2026-12-03",
+   "include": false,
+   "reason": "identical to bplan-schwaig-x-geotechnik-2026"
+  },
+  "51003": {
+   "name": "Geotechnischer Bericht 24.11.2022",
+   "date": "2026-12-03",
+   "include": false,
+   "reason": "identical to bplan-schwaig-x-geotechnik-2022"
+  },
+  "51006": {
+   "name": "Starkregenanalyse",
+   "date": "2026-12-03",
+   "include": false,
+   "reason": "identical to bplan-schwaig-x-starkregenanalyse"
+  },
+  "51007": {
+   "name": "Verkehrsuntersuchung",
+   "date": "2026-12-03",
+   "include": false,
+   "reason": "identical to bplan-schwaig-x-verkehrsuntersuchung"
+  },
+  "50956": {
+   "name": "Bekanntmachung Bürgerversammlung",
+   "date": "2026-10-28",
+   "include": false,
+   "reason": "Citizens' assembly invitation, not council decision."
+  },
+  "50957": {
+   "name": "Angebote für Dezember 2026",
+   "date": "2026-10-29",
+   "include": false,
+   "reason": "Events and health courses, not council business."
+  },
+  "50962": {
+   "name": "Bekanntmachung Sagmeistergarten",
+   "date": "2026-11-02",
+   "include": true,
+   "doc": "bekanntmachung-sagmeistergarten"
+  },
+  "50963": {
+   "name": "Förderrichtlinien ‚Mehr Bäume für Aldersbach‘ ab 01.01.2027",
+   "date": "2026-11-02",
+   "include": true,
+   "doc": "foerderrichtlinien-mehr-baeume-fuer-aldersbach-ab-01-01-2027"
+  },
+  "50968": {
+   "name": "Beitrags- und Gebührensatzung zur Entwässerungssatzung (BGS_EWS)",
+   "date": "2026-11-04",
+   "include": true,
+   "doc": "beitrags-und-gebuehrensatzung-zur-entwaesserungssatzung-bgs-ews"
+  },
+  "50969": {
+   "name": "Beitrags- und Gebührensatzung zur Wasserabgabesatzung (BGS_WAS)",
+   "date": "2026-11-04",
+   "include": true,
+   "doc": "beitrags-und-gebuehrensatzung-zur-wasserabgabesatzung-bgs-was"
+  },
+  "50973": {
+   "name": "Stellenausschreibung_Seite",
+   "date": "2026-11-06",
+   "include": false,
+   "reason": "Job advert for administrative trainee."
+  },
+  "50982": {
+   "name": "Bekanntmachung Gemeinderatssitzung 23.11.2026",
+   "date": "2026-11-17",
+   "include": true,
+   "doc": "bekanntmachung-gemeinderatssitzung-23-11-2026"
+  },
+  "50984": {
+   "name": "Bekanntmachung-Satzungsbeschluss-Bebauungsplan-Ortskern-Aldersbach-Deckblatt-15",
+   "date": "2026-11-20",
+   "include": true,
+   "doc": "bekanntmachung-satzungsbeschluss-bebauungsplan-ortskern-aldersbach-deckblatt-15"
+  },
+  "50985": {
+   "name": "Bekanntmachung-Genehmigung-Flaechennutzungsplan-Deckblatt-34",
+   "date": "2026-11-20",
+   "include": true,
+   "doc": "bekanntmachung-genehmigung-flaechennutzungsplan-deckblatt-34"
+  },
+  "50989": {
+   "name": "Anlage-1-Bebauungsplan-Aldersbach-Ortskern-Deckblatt-15-Endfassung",
+   "date": "2026-11-25",
+   "include": true,
+   "doc": "anlage-1-bebauungsplan-aldersbach-ortskern-deckblatt-15-endfassung"
+  },
+  "50990": {
+   "name": "Anlage-2-Begruendung-Bebauungsplan-Aldersbach-Ortskern-Deckblatt-15",
+   "date": "2026-11-25",
+   "include": true,
+   "doc": "anlage-2-begruendung-bebauungsplan-aldersbach-ortskern-deckblatt-15"
+  },
+  "50991": {
+   "name": "Anlage-3-Zusammenfassende-Erklaerung-Bebauungsplan-Aldersbach-Ortskern-Deckblatt-15",
+   "date": "2026-11-25",
+   "include": true,
+   "doc": "anlage-3-zusammenfassende-erklaerung-bebauungsplan-aldersbach-ortskern-deckblatt"
+  },
+  "50992": {
+   "name": "Anlage-4-Flaechennutzungsplan-Deckblatt-34-Endfassung",
+   "date": "2026-11-25",
+   "include": true,
+   "doc": "anlage-4-flaechennutzungsplan-deckblatt-34-endfassung"
+  },
+  "50993": {
+   "name": "Anlage-5-Begruendung-Flaechennutzungsplan-Deckblatt-34",
+   "date": "2026-11-25",
+   "include": true,
+   "doc": "anlage-5-begruendung-flaechennutzungsplan-deckblatt-34"
+  },
+  "50994": {
+   "name": "Anlage-6-Zusammenfassende-Erklaerung-Flaechennutzungsplan-Deckblatt-34",
+   "date": "2026-11-25",
+   "include": true,
+   "doc": "anlage-6-zusammenfassende-erklaerung-flaechennutzungsplan-deckblatt-34"
+  },
+  "50998": {
+   "name": "Schwaig X erneute Auslegung Bebauungsplan",
+   "date": "2026-12-03",
+   "include": true,
+   "doc": "schwaig-x-erneute-auslegung-bebauungsplan"
+  },
+  "50999": {
+   "name": "Schwaig X erneute Auslegung Begründung",
+   "date": "2026-12-03",
+   "include": true,
+   "doc": "schwaig-x-erneute-auslegung-begruendung"
+  },
+  "51000": {
+   "name": "Schwaig X erneute Auslegung Umweltbericht",
+   "date": "2026-12-03",
+   "include": true,
+   "doc": "schwaig-x-erneute-auslegung-umweltbericht"
+  },
+  "51001": {
+   "name": "Schwaig X erneute Auslegung Anlage 1 Umweltbericht",
+   "date": "2026-12-03",
+   "include": true,
+   "doc": "schwaig-x-erneute-auslegung-umweltbericht-anlage-1"
+  },
+  "51004": {
+   "name": "Schalltechnischer Bericht",
+   "date": "2026-12-03",
+   "include": true,
+   "doc": "schwaig-x-erneute-auslegung-schalltechnischer-bericht"
+  },
+  "51005": {
+   "name": "Schalltechnischer Bericht Verkehrslärmprognose",
+   "date": "2026-12-03",
+   "include": true,
+   "doc": "schwaig-x-erneute-auslegung-schalltechnischer-bericht-verkehrslaermprognose"
+  },
+  "51008": {
+   "name": "Beschlussauszug",
+   "date": "2026-12-03",
+   "include": true,
+   "doc": "schwaig-x-erneute-auslegung-beschlussauszug"
+  },
+  "51009": {
+   "name": "Umweltbezogene Stellungnahmen",
+   "date": "2026-12-03",
+   "include": false,
+   "reason": "Superseded by dated version 51010."
+  },
+  "51010": {
+   "name": "Schwaig X erneute Auslegung Umweltbezogene Stellungnahmen",
+   "date": "2026-12-03",
+   "include": true,
+   "doc": "schwaig-x-erneute-auslegung-umweltbezogene-stellungnahmen-03-12-2026"
+  },
+  "51011": {
+   "name": "Line Dance Workshop 15.01.2027",
+   "date": "2026-12-03",
+   "include": false,
+   "reason": "Event workshop, not archive material."
+  },
+  "51012": {
+   "name": "Bekanntmachung Gemeinderatssitzung 10.12.2026",
+   "date": "2026-12-03",
+   "include": true,
+   "doc": "bekanntmachung-gemeinderatssitzung-10-12-2026"
+  },
+  "51013": {
+   "name": "Schwaig X erneute Auslegung Öffentliche Bekanntmachung",
+   "date": "2026-12-03",
+   "include": true,
+   "doc": "schwaig-x-erneute-auslegung-oeffentliche-bekanntmachung"
+  },
+  "51014": {
+   "name": "Bekanntmachung-Bewerbungsfrist-Freiflaechenphotovoltaik-2027",
+   "date": "2026-12-03",
+   "include": true,
+   "doc": "bekanntmachung-bewerbungsfrist-freiflaechenphotovoltaik-2027"
+  },
+  "51015": {
+   "name": "Vergabekriterien-Stand-24.11.2026",
+   "date": "2026-12-03",
+   "include": true,
+   "doc": "vergabekriterien-stand-24-11-2026"
+  },
+  "51017": {
+   "name": "Vergabekriterien Stand 24.11.2026",
+   "date": "2026-12-03",
+   "include": true,
+   "doc": "vergabekriterien-stand-24-11-2026-neu"
+  },
+  "51018": {
+   "name": "Schwaig X erneute Auslegung Begruendung 07.12.2026",
+   "date": "2026-12-07",
+   "include": true,
+   "doc": "schwaig-x-erneute-auslegung-begruendung-07-12-2026"
+  },
+  "51019": {
+   "name": "Schwaig X erneute Auslegung Bebauungsplan 07.12.2026",
+   "date": "2026-12-07",
+   "include": true,
+   "doc": "schwaig-x-erneute-auslegung-bebauungsplan-07-12-2026"
+  },
+  "51020": {
+   "name": "Schwaig X erneute Auslegung Oeffentliche Bekanntmachung 07.12.2026",
+   "date": "2026-12-07",
+   "include": true,
+   "doc": "schwaig-x-erneute-auslegung-oeffentliche-bekanntmachung-07-12-2026"
+  }
+ }
+}

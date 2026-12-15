@@ -1,0 +1,1992 @@
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+
+
+
+GEMEINDE ALDERSBACH
+
+
+
+
+Bebauungsplan mit integrierter Grünordnungsplanung
+Gemarkung Aldersbach; Fl.Nr. 312, 312/4
+
+
+„SCHWAIG X“;
+WA n. § 4 BauNVO;
+
+
+
+
+UMWELTBERICHT
+
+ENTWURFSFASSUNG 23.11.2026
+
+
+
+
+Gefertigt: 23.11.2026                                     Geändert:
+
+
+_____________________________________________________________________________
+Bearbeitung:
+Landschaftsarchitekt, Stadtplaner
+Achim Ruhland
+Joseph-von-Eichendorff Str. 37
+94428 Eichendorf
+Tel.: 0151 / 124 087 13
+
+                                                                           Seite 1 von 40
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+Inhaltsverzeichnis:
+
+GEMEINDE ALDERSBACH                                                                              1
+  1.   EINLEITUNG                                                                                4
+  2.   BESCHREIBUNG DES VORHABENS                                                                4
+  3.   DARSTELLUNG DER IN FACHGESETZEN UND FACHPLÄNEN
+       FESTGELEGTEN UMWELTRELEVANTEN ZIELE UND IHRE BEGRÜNDUNG                                   7
+       3.1.Landesentwicklungsprogramm LEP Bayern St. 01.06.2023                                  7
+       3.2.Regionalplanung                                                                       8
+       3.3.rechtskr. Flächennutzungsplan mit integriertem Landschaftsplan                        9
+       3.4.Naturschutz u. Sonst. Schutzgebiete                                                  10
+       3.5.Artenschutz n. (§§39 . u. §§ 44 . d. BNatSchG);                                      10
+             3.5.1.Bewertung des Standortes hinsichtlich der möglichen Betro enheit allgemeiner
+                 Arten n. §§39 BNatSchG und streng geschützter Arten §§44 BNatSchG              11
+             3.5.2.Maßnahmen zur Strukturanreicherung innerhalb des Baugebietes hinsichtlich des
+                 Artenschutzes.                                                                12
+  4. BESTANDSAUFNAHME, BESCHREIBUNG UND BEWERTUNG DER
+     UMWELTAUSWIRKUNGEN EINSCHL. PROGNOSE BEI DURCHFÜHRUNG                                     14
+       4.1.Methodik der Umweltprüfung                                                           14
+       4.2.Bestandsaufnahme des Standortes anhand der Schutzgüter                               15
+       4.3.Bewertung des Eingri s anhand der Schutzgüter                                        20
+  5. PROGNOSE ÜBER DIE ENTWICKLUNG DES UMWELTZUSTANDES BEI
+     DURCHFÜHRUNG / NICHTDURCHFÜHRUNG DER PLANUNG                                              22
+       5.1.Prognose bei Nichtdurchführung des Vorhabens                                         22
+       5.2.Prognose bei Durchführung des Vorhabens                                              22
+       5.3.Externe Ausgleichs äche                                                              23
+  6.   MAßNAHMEN ZUR VERMEIDUNG, VERRINGERUNG UND AUSGLEICH                                    24
+       6.1.Maßnahmen zur Vermeidung, Verringerung                                               24
+       6.2.Naturschutzrechtliche Eingri sregelung                                               26
+             6.2.2.Ermittlung des Kompensationsbedarfs anhand Anlagengröße                      27
+  7. BEGRÜNDUNGSPFLICHT FÜR NEUE BAUFLÄCHEN UND
+     AUSGLEICHSMAßNAHMEN IM AUSSENBEREICH - VERLUST AN
+     LANDWIRTSCHAFTLICHER NUTZFLÄCHE                                                           31
+  8. PLANUNGSALTERNATIVEN, ABWÄGUNG - MONITORING                                               33
+       8.1.Standortwahl (FNP-Ebene)                                                             33
+       8.2.Berücksichtigung der Umweltbelange in der Abwägung                                   34
+
+                                                                                     Seite 2 von 40
+  ff
+        fl
+             ff
+              ff
+                   ff
+                        ff
+                                                 ff
+                                                      ff
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+       8.3.Maßnahmen zur Überwachung - Monitoring                                           35
+  9.   ZUSAMMENFASSUNG UND METHODIK                                                        37
+       9.1.Beschreibung der Methodik und Hinweise auf Schwierigkeiten und Kenntnislücken    37
+       9.2.Allgemein verständliche Zusammenfassung                                          38
+
+
+
+
+                                                                                 Seite 3 von 40
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+
+
+1.   EINLEITUNG
+
+Gemäß § 2 Abs. 4 BauGB ist im Rahmen der Bauleitplanung für die Belange des Umweltschutzes
+nach § 1 Abs. 6 Nr. 7 und § 1a BauGB eine Umweltprüfung durchzuführen. Dabei werden die
+voraussichtlichen erheblichen Umweltauswirkungen der Planung ermittelt, beschrieben und bewertet.
+Die Ergebnisse der Umweltprüfung werden gemäß § 2a BauGB in einem Umweltbericht als
+gesondertem Bestandteil der Begründung zum Bebauungsplan dargestellt. Inhalt und Umfang richten
+sich nach Anlage 1 zum Baugesetzbuch.
+
+Gegenstand der Umweltprüfung sind insbesondere die Auswirkungen der Planung auf die
+Schutzgüter Mensch, Tiere, P anzen und biologische Vielfalt, Fläche, Boden, Wasser, Klima und Luft,
+Landschaft sowie Kultur- und sonstige Sachgüter einschließlich ihrer Wechselwirkungen.
+
+Neben der Bestandsaufnahme und Bewertung des Umweltzustands werden die voraussichtlichen
+Auswirkungen der Planung sowie die vorgesehenen Maßnahmen zur Vermeidung, Verringerung und
+zum Ausgleich erheblicher Beeinträchtigungen dargestellt.
+
+Die Umweltprüfung umfasst den räumlichen Geltungsbereich des Bebauungsplans „Schwaig X“ sowie
+die für die Beurteilung relevanten angrenzenden Bereiche. Die außerhalb des Geltungsbereichs
+vorgesehene Ausgleichs äche wird hinsichtlich ihres Ausgangszustands und der geplanten
+naturschutzfachlichen Entwicklung gesondert berücksichtigt. Die zugehörigen Maßnahmen sind in
+Anlage 1 zum Umweltbericht beschrieben.
+
+
+
+2.   BESCHREIBUNG DES VORHABENS
+
+s.a. Begründung zum Bebauungsplan
+
+Ziel des Bebauungsplans „Schwaig X“ mit integrierter Grünordnungsplanung ist die Schaffung der
+bauplanungsrechtlichen Voraussetzungen für die Entwicklung eines Allgemeinen Wohngebiets gemäß
+§ 4 BauNVO.
+
+Das Planungsgebiet be ndet sich am westlichen Ortsrand von Aldersbach und umfasst die Flurstücke
+312 und 312/4 der Gemarkung Aldersbach. Die bislang überwiegend landwirtschaftlich genutzten
+Flächen werden einer wohnbaulichen Nutzung zugeführt.
+
+Die geplante Bebauung schließt an die vorhandenen Siedlungsstrukturen an und führt die bestehende
+Ortsentwicklung nach Westen fort. Damit wird dem Grundsatz einer möglichst angebundenen
+Siedlungsentwicklung und der Vermeidung einer Zersiedelung der Landschaft Rechnung getragen.
+Der räumliche Geltungsbereich des Bebauungsplans umfasst insgesamt 34.654 m².
+
+
+
+
+                                                                                      Seite 4 von 40
+          fi
+               fl
+                    fl
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+
+
+Innerhalb des Geltungsbereichs werden neben den Wohnbau ächen die erforderlichen
+Erschließungs ächen sowie öffentliche und private Grün ächen vorgesehen. Die grünordnerischen
+Festsetzungen dienen insbesondere der Durchgrünung des Wohngebiets, der landschaftlichen
+Einbindung und der Verringerung planbedingter Beeinträchtigungen.
+
+Das anfallende Niederschlagswasser wird über eine entsprechend dimensionierte Rückhalte- und
+Versickerungsmulde bewirtschaftet. Zum Schutz vor Verkehrslärm ist im nördlichen Bereich eine
+Lärmschutzanlage vorgesehen.
+
+Die bisherige Grün ächenaufteilung wurde im Zuge der Planüberarbeitung angepasst. Ein Grünstreifen
+mit einer Größe von 159 m² wird zwei angrenzenden Bauparzellen zugeordnet.
+
+Die für die Eingriffsregelung maßgebliche Eingriffs äche beträgt nach aktualisierter Bilanz 30.665,96
+m².
+
+Naturschutzrechtlicher Ausgleich
+
+Zur Kompensation der durch die Planung verursachten Eingriffe in Natur und Landschaft werden
+interne und externe Ausgleichsmaßnahmen vorgesehen.
+
+Innerhalb des Geltungsbereichs verbleibt die Ausgleichs äche A1 mit einer Größe von 843 m².
+Entwicklungsziel ist artenreiches Extensivgrünland des Biotop- und Nutzungstyps G212.
+
+Die ursprünglich als interne Ausgleichs ächen vorgesehenen Bereiche A2 (Regenrückhaltung und
+Versickerung) sowie A3 (öffentliches Grün) werden nicht mehr als naturschutzrechtlicher Ausgleich
+angerechnet. Ihre wasserwirtschaftlichen und grünordnerischen Funktionen bleiben erhalten.
+Der verbleibende Kompensationsbedarf wird auf einer externen Ausgleichs äche gedeckt.
+
+
+Externe Ausgleichs äche – räumlicher Umgri
+
+Die externe Ausgleichs äche be ndet sich im Bereich eines Grabens III. Ordnung mit angrenzendem
+Grünland und vorhandenen Gehölzstrukturen.
+
+Der räumliche Umgriff der externen Maßnahmen umfasst insgesamt 2.864 m² und liegt außerhalb des
+Geltungsbereichs des Bebauungsplans.
+
+Ziel der Maßnahme ist die ökologische Verbindung zweier vorhandener Gehölzstrukturen durch die
+Entwicklung einer mesophilen Hecke sowie die ergänzende Entwicklung gewässerbegleitender
+Saumvegetation und artenreichen Extensivgrünlands.
+
+
+
+
+                                                                                       Seite 5 von 40
+ fl
+      fl
+           fl
+                fl
+                     fi
+                            fl
+                                      fl
+                                      ff
+                                             fl
+                                                  fl
+                                                            fl
+                                                                 fl
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+
+
+Die vorgesehenen Entwicklungs ächen gliedern sich wie folgt:
+
+
+     Entwicklungsziel                                   Biotoptyp        Fläche
+
+     Mesophile Hecke                                    B112             673 m²
+
+     Feuchter Saum                                      K123             191 m²
+
+     Artenreiches Extensivgrünland                      G212             2.000 m²
+
+     Gesamtfläche                                                        2.864 m²
+
+Die vorhandenen Gehölzbestände werden erhalten und durch die neue Heckenp anzung miteinander
+verbunden. Der bestehende Graben bleibt in seiner wasserwirtschaftlichen Funktion unverändert.
+
+Die externe Ausgleichs äche wird dem Bebauungsplan „Schwaig X“ zugeordnet. Sie erweitert nicht
+dessen räumlichen Geltungsbereich.
+
+Die genaue räumliche Abgrenzung, die Entwicklungsziele sowie sämtliche Maßnahmen zur
+Herstellung, P ege und dauerhaften Sicherung sind in Anlage 1 zum Umweltbericht – Externe
+Ausgleichs äche dargestellt.
+
+Die Bestandsbewertung und die naturschutzrechtliche Eingriffs- und Ausgleichsbilanzierung erfolgen
+in den nachfolgenden Kapiteln.
+
+
+
+
+                                                                                     Seite 6 von 40
+fl
+      fl
+               fl
+                        fl
+                                                                    fl
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+
+
+3.   DARSTELLUNG DER IN FACHGESETZEN UND FACHPLÄNEN FESTGELEGTEN
+     UMWELTRELEVANTEN ZIELE UND IHRE BEGRÜNDUNG
+
+     3.1.Landesentwicklungsprogramm LEP Bayern St. 01.06.2023
+
+        Nach dem Landschaftsentwicklungsprogramm Bayern 2023 liegt die Gemeinde
+        Aldersbach im Allgemeinen ländlichen Raum. (s. Strukturkarte Anhang 2)
+
+
+
+
+Die Gemeinde Aldersbach liegt gemäß Landesentwicklungsprogramm Bayern (LEP), Stand 2023, im
+allgemeinen ländlichen Raum.
+Das Landesentwicklungsprogramm verfolgt unter anderem die Ziele einer nachhaltigen
+Siedlungsentwicklung, der ächensparenden Inanspruchnahme von Grund und Boden sowie der
+Vermeidung einer Zersiedelung der Landschaft.
+Gemäß LEP 3.3 sollen neue Siedlungs ächen möglichst in Anbindung an geeignete
+Siedlungseinheiten ausgewiesen werden.
+Das geplante Allgemeine Wohngebiet „Schwaig X“ schließt unmittelbar an die vorhandenen
+Siedlungsstrukturen an und führt die bestehende Ortsentwicklung nach Westen fort. Die Planung
+entspricht damit grundsätzlich dem Ziel einer angebundenen Siedlungsentwicklung.
+Die Belange des Natur- und Landschaftsschutzes werden durch die integrierte Grünordnungsplanung
+sowie die vorgesehenen internen und externen Ausgleichsmaßnahmen berücksichtigt.
+
+
+
+
+                                                                                  Seite 7 von 40
+               fl
+                                fl
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+
+
+
+   3.2.Regionalplanung
+
+       Nach dem Regionalplan Region Donau-Wald, Region 12 liegt das Gebiet im
+       Gemeindebereich Aldersbach im Allgemeinen ländlichen Raum.
+
+
+
+
+       Auszug aus der Karte 1 - Raumstruktur (m. Markierung v. Aldersbach)
+
+       Wie der Kartenauszug zeigt liegt Aldersbach in einem ländlichen Teilraum, dessen Entwicklung
+       in besonderem Maße gestärkt werden soll.
+
+       In der Begründung zum Siedlungswesen BII. (Zu II.1.1(G)) steht, „…Die Siedlungsentwicklung
+       soll so weit als möglich auf die Hauptorte der Gemeinden konzentriert werden …“, weiter BII.
+       (Zu II.1.3.(G)) „…Die Siedlungsgebiete sowie sonstige Vorhaben sollen möglichst schonend in
+       die Landschaft eingebundenwerden. Für das Orts- und Landschaftsbild wichtige
+       Siedlungsränder sollen erhalten und strukturreiche Übergänge zwischen Siedlung und
+       Freiraum angestrebt werden. …“ Der Bebauungsplan mit integrierter Grünordnungsplanung
+       folgt diesem Grundsatz.
+
+
+
+
+                                                                                      Seite 8 von 40
+     UMWELTBERICHT
+     GEMEINDE ALDERSBACH
+     „SCHWAIG X“
+     Bebauungsplan m. Int. GOP
+
+
+
+
+            Auszug aus dem Regionalplan Karte R12 (Freiraumsicherung)
+
+            Wie der Auszug aus dem Regionalplan zeigt, liegt die Vorhabens äche in Aldersbach
+            außerhalb von Regionalen Grünzügen, Trenngrün ächen und Landschaftlichen
+            Vorbehaltsgebiete . Die Vorbehaltsgebiete werden von der Planung weder berührt noch
+            beeinträchtigt.
+
+        3.3. rechtskr. Flächennutzungsplan mit integriertem Landschaftsplan
+
+            Für die Gemeinde Aldersbach besteht ein rechtswirksamer Flächennutzungsplan mit
+            integriertem Landschaftsplan.
+
+            Im Bereich des vorgesehenen Bebauungsplans „Schwaig X“ sind bereits Allgemeine
+            Wohnbau ächen beziehungsweise Flächen für ein Allgemeines Wohngebiet dargestellt.
+
+            Der Bebauungsplan wird somit aus den Darstellungen des Flächennutzungsplans entwickelt.
+
+            Die außerhalb des Geltungsbereichs vorgesehene naturschutzrechtliche Ausgleichs äche wird
+            dem Bebauungsplan gesondert zugeordnet. Die räumliche Abgrenzung und die vorgesehenen
+            Entwicklungsmaßnahmen sind in Anlage 1 zum Umweltbericht dargestellt.
+
+
+
+
+                                                                                        Seite 9 von 40
+fl
+                                                 fl
+                                                             fl
+                                                                        fl
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+
+
+   3.4.Naturschutz u. Sonst. Schutzgebiete
+
+       Nach der im bisherigen Umweltbericht dokumentierten Auswertung der Biotopkartierung
+       Bayern (Flachland) sind im unmittelbaren Bereich des geplanten Wohngebiets keine amtlich
+       kartierten Biotope erfasst.
+
+       Unabhängig von einer amtlichen Kartierung bleiben die gesetzlichen Schutzbestimmungen
+       des Bundesnaturschutzgesetzes und des Bayerischen Naturschutzgesetzes zu beachten.
+       Die geplante externe Ausgleichs äche be ndet sich im Bereich eines Grabens III. Ordnung mit
+       angrenzendem Grünland und vorhandenen Gehölzbeständen.
+
+       Die vorhandenen Gehölzstrukturen werden erhalten und durch die Entwicklung einer
+       mesophilen Hecke miteinander verbunden. Ergänzend sind die Entwicklung eines feuchten
+       Saums sowie artenreichen Extensivgrünlands vorgesehen.
+
+       Die Maßnahmen dienen der Verbesserung der Lebensraum- und Biotopverbundfunktionen.
+       Der bestehende Gewässerkörper bleibt unverändert; die erforderliche Gewässerunterhaltung
+       wird berücksichtigt.
+
+       Die konkrete Bestandsbewertung, die Abgrenzung der Maßnahmen ächen sowie die
+       Entwicklungs- und P egeziele sind Bestandteil der Anlage 1 zum Umweltbericht.
+
+
+
+
+   3.5.Artenschutz n. (§§39 ff. u. §§ 44 ff. d. BNatSchG);
+
+       Die artenschutzrechtlichen Anforderungen ergeben sich insbesondere aus den Bestimmungen
+       der §§ 39 und 44 Bundesnaturschutzgesetz (BNatSchG).
+
+       Im Rahmen der Bauleitplanung ist zu prüfen, ob durch die vorgesehene Entwicklung
+       artenschutzrechtliche Verbotstatbestände ausgelöst werden können und ob erforderliche
+       Vermeidungs- oder gegebenenfalls vorgezogene Ausgleichsmaßnahmen vorgesehen werden
+       müssen.
+
+       Die artenschutzfachliche Beurteilung berücksichtigt die vorhandene Nutzung des Plangebiets,
+       seine landschaftliche Einbindung, die angrenzenden Nutzungen sowie die Ergebnisse der
+       örtlichen Begehungen.
+
+
+
+
+                                                                                    Seite 10 von 40
+        fl
+                   fl
+                            fi
+                                                             fl
+     UMWELTBERICHT
+     GEMEINDE ALDERSBACH
+     „SCHWAIG X“
+     Bebauungsplan m. Int. GOP
+
+
+
+            3.5.1.Bewertung des Standortes hinsichtlich der möglichen Betroffenheit allgemeiner
+                Arten n. §§39 ff BNatSchG und streng geschützter Arten §§44 ff BNatSchG
+
+            Das Plangebiet wird überwiegend als intensiv bewirtschaftete Acker äche genutzt.
+            Durch die landwirtschaftliche Bewirtschaftung unterliegt die Fläche regelmäßigen
+            Veränderungen des P anzenbestands und der Bodenober äche. Die Habitatbedingungen
+            werden insbesondere durch die jeweilige Fruchtfolge und die Bewirtschaftungsintensität
+            beein usst.
+            Im Osten und Süden grenzen bestehende Siedlungs ächen mit privaten Gärten an. Im Norden
+            verläuft die Staatsstraße St 2083. Westlich schließen weitere landwirtschaftlich genutzte
+            Flächen an.
+            Aufgrund der vorhandenen Nutzungs- und Störungsstrukturen ist das Lebensraumpotenzial
+            für bestimmte störungsemp ndliche Arten eingeschränkt. Das Vorkommen geschützter Arten
+            kann hierdurch jedoch nicht grundsätzlich ausgeschlossen werden.
+
+            Artenschutzfachliche Begehungen
+            Zur Beurteilung insbesondere möglicher Vorkommen bodenbrütender Vogelarten wurden nach
+            den Angaben der bisherigen Untersuchungsunterlagen vier örtliche Begehungen im Zeitraum
+            zwischen Ende April und Ende Mai durchgeführt.
+            Die Begehungen erfolgten jeweils ungefähr zwei bis drei Stunden nach Sonnenaufgang.
+            Im Rahmen dieser Begehungen wurden innerhalb der untersuchten Fläche keine Feldlerchen
+            (Alauda arvensis) festgestellt.
+            Auch ergaben sich nach den bisherigen Angaben keine Hinweise auf Vorkommen von
+            Amphibien oder Reptilien.
+            Die konkreten Begehungstermine, Uhrzeiten und Witterungsverhältnisse sind aus den
+            zugrunde liegenden Erfassungsprotokollen in die abschließende Dokumentation zu
+            übernehmen.
+
+            Artenschutzrechtliche Bewertung
+            Auf Grundlage der beschriebenen Nutzung und der vorliegenden Begehungsergebnisse liegen
+            bislang keine konkreten Nachweise von Feldlerchenrevieren innerhalb des Plangebiets vor.
+            Die angrenzenden Siedlungsstrukturen und Verkehrs ächen sind bei der Bewertung möglicher
+            Habitatfunktionen zu berücksichtigen.
+            Artenschutzrechtliche Kon ikte während der Bauphase können dennoch nicht allein aufgrund
+            der fehlenden Nachweise ausgeschlossen werden.
+            Zur Vermeidung einer Ansiedlung bodenbrütender Vogelarten während der
+            Erschließungsphase sind deshalb geeignete Maßnahmen zur Baufeldfreihaltung
+            beziehungsweise Vergrämung entsprechend den grünordnerischen Festsetzungen
+            vorzusehen.
+            Art, Umfang und Zeitpunkt der Maßnahmen sind abhängig vom tatsächlichen Baubeginn und
+            in Abstimmung mit der Unteren Naturschutzbehörde festzulegen.
+
+
+
+                                                                                       Seite 11 von 40
+fl
+               fl
+                    fl
+                         fi
+                                          fl
+                                           fl
+                                                   fl
+                                                         fl
+          UMWELTBERICHT
+          GEMEINDE ALDERSBACH
+          „SCHWAIG X“
+          Bebauungsplan m. Int. GOP
+
+
+
+                  Externe Ausgleichs äche
+                  Die externe Ausgleichs äche wird überwiegend als Grünland genutzt. Der angrenzende
+                  Graben sowie die bestehenden Gehölze besitzen potenzielle Habitatfunktionen für
+                  verschiedene Tierarten.
+                  Durch die vorgesehene Heckenp anzung, die Entwicklung feuchter Saumvegetation sowie die
+                  Extensivierung des Grünlands sollen die Lebensraumstrukturen langfristig verbessert werden.
+                  Die bestehenden Gehölze sind während der Maßnahmenherstellung zu erhalten und vor
+                  Beeinträchtigungen zu schützen. Die Durchführung der Maßnahmen hat unter Beachtung der
+                  artenschutzrechtlichen Bestimmungen zu erfolgen.
+
+
+
+                  3.5.2.Maßnahmen zur Strukturanreicherung innerhalb des Baugebietes hinsichtlich
+                      des Artenschutzes.
+
+                  Zur Verbesserung der Lebensraumfunktionen und zur Verringerung nachteiliger Auswirkungen
+                  werden innerhalb des Plangebiets insbesondere folgende grünordnerische Maßnahmen
+                  vorgesehen:
+              •     Entwicklung artenreicher Grün ächen durch Verwendung standortgerechten, gebietseigenen
+                    Saatguts.
+              •     P anzung standortgerechter Laubbäume und heimischer Gehölze.
+              •     Durchgrünung der privaten Baugrundstücke durch festgesetzte Baump anzungen und
+                    Vegetations ächen.
+              •     Verringerung der Bodenversiegelung durch wasserdurchlässige Beläge und naturnahe
+                    Regenwasserbewirtschaftung.
+              •     Extensive P ege geeigneter öffentlicher Grün ächen.
+              •
+                  Ergänzend enthalten die textlichen Hinweise Empfehlungen zur insektenfreundlichen
+                  Außenbeleuchtung und zur Vermeidung groß ächiger Schotter- und Steingärten. Diese
+                  Hinweise besitzen keinen eigenständigen Festsetzungscharakter. Unabhängig geltende
+                  gesetzliche Anforderungen bleiben unberührt.
+
+
+
+
+                                                                                               Seite 12 von 40
+fl
+     fl
+     fl
+                   fl
+                        fl
+                             fl
+                                  fl
+                                          fl
+                                               fl
+                                                                        fl
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+
+
+       Externe Maßnahmen zur Strukturanreicherung
+       Die externe Ausgleichs äche umfasst die Entwicklung folgender Biotop- und Nutzungstypen:
+
+
+       Entwicklungsziel                               BNT     Fläche
+
+       Mesophile Hecke                                B112    673 m²
+
+       Feuchter Saum                                  K123    191 m²
+
+       Artenreiches Extensivgrünland                  G212    2.000 m²
+
+       Gesamtfläche                                           2.864 m²
+
+
+
+
+       Die Herstellung erfolgt unter Verwendung gebietseigener Gehölze des Vorkommensgebiets
+       6.1 – Alpenvorland sowie standortgerechten Saat- beziehungsweise Mahdgutmaterials des
+       Ursprungsgebiets 16 – Unterbayerische Hügel- und Plattenregion.
+       Die Maßnahmen dienen insbesondere der Entwicklung eines zusammenhängenden
+       Biotopverbunds sowie der Verbesserung der Lebensraum- und Nahrungsangebote.
+       Die detaillierten Herstellungs-, P ege- und Monitoringmaßnahmen sind in Anlage 1 zum
+       Umweltbericht festgelegt.
+
+
+
+
+                                                                                   Seite 13 von 40
+          fl
+                      fl
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+
+
+
+4. B E S TA N D S A U F N A H M E , B E S C H R E I B U N G U N D B E W E R T U N G D E R
+   UMWELTAUSWIRKUNGEN EINSCHL. PROGNOSE BEI DURCHFÜHRUNG
+
+   4.1. Methodik der Umweltprüfung
+
+       Die Bestandsaufnahme und Bewertung der umweltrelevanten Schutzgüter erfolgt auf
+       Grundlage des Flächennutzungsplans mit integriertem Landschaftsplan der Gemeinde
+       Aldersbach, der übergeordneten Planungsvorgaben sowie der im Rahmen der Bauleitplanung
+       gewonnenen Erkenntnisse.
+       Als Datengrundlagen werden insbesondere das Landesentwicklungsprogramm Bayern, der
+       Regionalplan Donau-Wald (Region 12), die amtlichen Boden- und Umweltinformationen des
+       Bayerischen Landesamtes für Umwelt sowie die verfügbaren Angaben der Biotopkartierung
+       Bayern herangezogen.
+       Ergänzend werden die Erkenntnisse aus örtlichen Bestandsaufnahmen, den durchgeführten
+       artenschutzfachlichen Begehungen sowie den vorliegenden fachtechnischen Untersuchungen
+       berücksichtigt.
+       Die Umweltprüfung umfasst den Geltungsbereich des Bebauungsplans „Schwaig X“ mit einer
+       Fläche von 34.654 m² sowie die für die Beurteilung relevanten angrenzenden Bereiche.
+       Die externe Ausgleichs äche mit 2.864 m² wird als gesonderter Maßnahmenraum untersucht.
+       Dabei werden der vorhandene Grünlandbestand, der angrenzende Graben III. Ordnung, die
+       bestehenden Gehölzstrukturen sowie die vorgesehenen Entwicklungsmaßnahmen
+       berücksichtigt.
+       Die Auswirkungen der Planung werden schutzgutbezogen ermittelt und hinsichtlich ihrer
+       Erheblichkeit bewertet. Dabei wird zwischen bau-, anlage- und betriebsbedingten
+       Auswirkungen unterschieden.
+
+
+
+
+                                                                                Seite 14 von 40
+          fl
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+
+
+
+   4.2. Bestandsaufnahme des Standortes anhand der Schutzgüter
+
+
+SCHUTZGÜTER                 BESTANDSAUFNAHME MIT ZIELEN UND MAßNAHMEN
+BODEN                       BESTAND
+
+                            Standortkundliche Landschaftsgliederung 1:1 000 000
+                            Nr. 12 - Tertiärhügelland, Iller-Lechplatte und Donautal
+                            Bodenkarte 1:200 000 / Übersichtsbodenkarte 1:25 000
+                            Bodenkarte M. 1/200000
+                            Boden Nr. 38 - Braunerden und Parabraunerden aus Lösslehm;
+                            Ausgangsgestein Lösslehm
+                            Bodenkarte M. 1/25000
+                            (5) Fast ausschließlich Braunerde aus Schluff bis Schluffton
+                            Baugrund n. Umweltatlas Bayern
+
+                            L, bf
+                            Bindige, feinkörnige Lockergesteine, mäßig bis gut konsolidiert; Mittlere
+                            Tragfähigkeit (gering bis mittel), wasserempfindlich (wechselnde Konsistenz,
+                            Schrumpfen, Quellen) Staunässe möglich.
+                            Frostempfindlich, setzungsempfindlich z.T. besondere Gründungsformen
+                            erforderlich, oft eingeschränkt befahrbar.
+                            ZIELE UND MAßNAHMEN
+
+                            Ziele :
+                            • Sicherstellung, dass die bewachsene, filterfähige Oberbodenschicht auf der
+                              Vorhabenfläche verbleibt.
+                            • Dauerhafte Sicherung des natürlichen Oberbodens durch Bewuchs
+                              (Sicherung der Filterfunktion des Oberbodens)
+                            Maßnahmen:
+                            • Umwandlung von offenem Ackerland zu dauerhaft bewachsenen Flächen mit
+                              z.T. extensiver Nutzung Im Bereich der A1 Fläche und den Becken.
+                            • Anlage von naturschutzfachlich hochwertigen Wiesen- und Baum-
+                              Strauchgesellschaften im Übergang zwischen Wohngebietsflächen und
+                              landwirtschaftlichen Flächen, welche zur Regeneration des Bodens von der
+                              landwirtschaftlich intensiven Nutzung führt.
+                            • Im Rahmen der Bautätigkeiten auf den Flächen ist jeweils ein
+                              Bodengutachten zu erstellen, um sicherzustellen, das die Tragfähigkeit für die
+                              zu errichtenden Bauwerke gesichert ist.
+WASSER                      BESTAND
+
+                            Nach Auskunft des IÜG liegt die Vorhabenfläche außerhalb festgesetzter
+                            Überschwemmungsgebiete; Die Vorhabenfläche liegt aber innerhalb der
+                            HQExtrem Linie, daher sind im Rahmen der Festsetzungen und auch bezüglich
+                            des Umgangs mit Regenwasser weitere Festsetzungen zu treffen.
+                            s. Anlage Planung Ing.-Büro Wagmann, S2 Ingenieure
+
+
+
+
+                                                                                             Seite 15 von 40
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+SCHUTZGÜTER                 BESTANDSAUFNAHME MIT ZIELEN UND MAßNAHMEN
+                            ZIELE UND MAßNAHMEN
+
+                            Ziele
+                            • Schaffung eines dauerhaften Bewuchses auf der Fläche (Erhöhung der
+                              Filterfunktion und Reduzierung der Abflussgeschwindigkeit) im Gegensatz zur
+                              intensiven landwirtschaftlichen Nutzung
+                            • Ggf. Sammlung und Nutzung von Regenwasser zur Bewässerung der
+                              Grünanlagen und somit zur Schließung des Wasserkreislaufes ohne
+                              zusätzlichen Bedarf an Brauchwasser.
+                            • R ü c k h a l t u n g v o n O b e r f l ä c h e n w a s s e r a u f d e r Vo r h a b e n f l ä c h e
+                              (Regenrückhaltung offen)
+                            Maßnahmen
+
+                            • Festsetzung von großflächigen Grünstrukturen und Pflanzflächen innerhalb
+                              der Wohngebietes als extensiv genutzte Flächen
+                            • Ableitung des Oberflächenwassers auf die belebte Oberbodenschicht
+                            • Die inneren Erschließungswege sind z.T., wo keine Barrierefreiheit notwendig
+                              ist als einfache Kieswege oder Pflasterwege mit hohem Fugenanteil
+                              vorgesehen. Das anfallende Oberflächenwasser wird flächig in angrenzende
+                              Seitenflächen abgeleitet.
+                            • Integration von Festsetzungen bezüglich Höhe der baulichen Anlagen,
+                              Ausführung von Kellern s. Anlage Planung Ing.-Büro Wagmann, S2
+                              Ingenieure
+LUFT / KLIMA                BESTAND
+
+                            Frischluftentstehungsgebiete
+                            Durch die geringe Ausdehnung und den direkten Anschluss an bestehende
+                            bebaute Gebiete ist von keinem Frischluftentstehungsgebiet auszugehen.
+                            Bodennahe Aufwärmung
+                            Durch die landwirtschaftliche intensive Nutzung ist keine über dem durchschnitt
+                            erwartbare Aufheizung von bodennahen Schichten zu erwarten.
+                            Staubbelastung
+                            Je nach Bewuchs der Fläche ist von einer geringen Verfrachtung von
+                            Oberbodenmaterial zu rechnen. Bei Maisbewirtschaftung ist keine Sicherung
+                            des Bodens durch Bewuchs vorhanden und eine Luftverfrachtung von
+                            Oberboden ist im Jungstadium des Aufwuchses ersichtlich. Die Bewirtschaftung
+                            der Flächen führt zu einer vermehrten Staubbelastung der anliegenden
+                            Wohngebiete bei Trockenperioden.
+                            ZIELE UND MAßNAHMEN
+
+                            Ziele:
+                            • Durch die Aufgabe der intensiven landwirtschaftlichen Nutzung auf der
+                              Vorhabenfläche wird die Staubbelastung durch luftverfrachteten Oberboden
+                              gemindert.
+                            Maßnahmen:
+                            • Dauerhafte Sicherung des Oberbodens durch Bewuchs und Extensivierung
+                              der Pflege
+                            • Staubbindung durch Eingrünung innerhalb des Vorhabensbereiches
+
+
+
+                                                                                                               Seite 16 von 40
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+SCHUTZGÜTER                 BESTANDSAUFNAHME MIT ZIELEN UND MAßNAHMEN
+ARTEN                  / BESTAND
+LEBENSRÄUME              Die Bestandsaufnahme erfolgte auf Grundlage einer örtlichen Begehung und
+                         den Online-Auskunftssystemen
+                            Naturraum
+                            D65 Unterbayerisches Hügelland und Isar-Inn Schotterplatten.
+                            HPNV
+                            Im Norden der Vorhabensfläche
+                            F2a - Zittergrasseggen-Stieleichen-Hainbuchenwald
+                            Im Süden der Vorhabenfläche
+                            M6a Hexenkraut- oder Zittergrasseggen-Waldmeister-Buchenwald im Komplex
+                            mit Zittergrasseggen-Hainsimsen-Buchenwald; örtlich Waldziest-Eschen-
+                            Hainbuchenwald
+                            ABSP (060-A) Naturraum-Untereinheit
+                            Isar Inn Hügelland
+                            Gebietseigenes Saatgut / Gebietseigene Gehölze; Unterbayerische Hügel-
+                            und Plattenregion; Alpenvorland
+
+
+                            ZIELE UND MAßNAHMEN
+
+                            Ziele
+                            • Durch die Anlage von extensiv genutzten Wiesenstrukturen und Baum-
+                              Strauchgesellschaften (momentan intensiv landwirtschaftlich, genutzte
+                              Fläche) soll der Artenreichtum auf der Vorhabenfläche erhöht werden.
+                            • Seltene oder geschützte Arten des Lebensraums sind nach derzeitigem
+                              Wissenstand nicht betroffen
+                            • Eine Untersuchung des Lebensraums zur Betroffenheit streng geschützter
+                              Arten hat stattgefunden
+                            Maßnahmen
+                            • Festsetzung zur Umwandlung der Ackerfläche in eine artenreiche
+                              Flachlandmähwiese mit Angabe zur Pflege und Entwicklung
+                            • Festsetzung von 15cm Bodenabstand für Einzäunungen zur Sicherung der
+                              Druchlässigkeit für Kleinsäuger und Mittelsäuger
+                            • Durch die Extensivierung der momentanen Offenlandnutzung zur
+                              Grünlandnutzung verbessert sich das Lebensraumgefüge für eine Vielzahl
+                              von Tierarten (Kleinsäuger, Insekten, Fledermäuse, Vögel, …).
+                            • Bezüglich der Feldlerche oder Wiesenbrüter werden
+                              Vermeidungsmaßnahmen getroffen um die Betroffenheit grundsätzlich
+                              auszuschließen; es werden zum vorsorglichen Schutz, dass kein Einwandern
+                              in die Fläche auftritt Flatterbänder auf der Vorhabenfläche in Abstimmung mit
+                              der Unteren Naturschutzbehörde, als Vergrämungsmaßnahme, zwischen
+                              Anfang März und Ende August jeden Jahres auf der Vorhabenfläche je nach
+                              Abschnitt oder Maßnahmengröße angebracht.
+
+
+LANDSCHAFTSBILD             BESTAND
+
+                            Großlandschaft
+                            Alpenvorland
+
+
+
+                                                                                            Seite 17 von 40
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+SCHUTZGÜTER                 BESTANDSAUFNAHME MIT ZIELEN UND MAßNAHMEN
+                            Naturraum Haupteinheiten (Ssymank)
+                            Unterbayerisches Hügelland und Isar-Inn Schotterplatten
+                            Naturraum-Untereinheit (ABSP)
+                            Donau Isar Hügelland
+                            Lage
+                            Die geplante Erweiterung der Wohngebietsflächen im direkten Anschluss an
+                            bestehende Wohngebiete entspricht dem Anbindegebot nach LEP - eingerahmt
+                            wird die Entwicklung momentan nur von Norden her mit einer
+                            Ortsrandeingrünung, da es ggf. eine weitere Entwicklung nach Westen geben
+                            könnte.
+                            ZIELE UND MAßNAHMEN
+
+                            Ziele
+                            • Verringerung der Fernwirkung der Anlage durch ausreichende Eingrünung
+                            • Einbindung in die umgebende Landschaft durch Integration von
+                              landschaftsbildtypischen Lebensräumen
+                            Maßnahmen
+                            • Festsetzung einer Eingrünung
+                            • Integration von Streuobstbestände
+
+
+MENSCH                      BESTAND
+
+                            Erholungswirkung
+                            Durch die Lage angrenzend von landwirtschaftlich genutzten Flächen und
+                            bereits bestehender Bebauung ist nicht davon auszugehen, dass es zu einer
+                            Verschlechterung der Erholungswirkung kommt zu mal nur die Ränder der
+                            Bebauung erweitert werden.
+                            Lärm
+                            Durch die Errichtung der neuen Gebäude wird nur während der Bauzeit die
+                            Lärmbelastung auf der Fläche erhöht.
+                            Im Rahmen der Ausarbeitungen wurde ein Lärmgutachten gefertigt. Ein
+                            entsprechender Lärmschutzwall zur St 2083 zum Schutz der Gebäude wird
+                            errichtet.
+
+
+                            ZIELE UND MAßNAHMEN
+
+                            Ziele
+                            • Begrenzung der Lärmbelastung auf der Vorhabenfläche auf die direkte
+                              Bauzeit
+                            • Eingrünung der Anlage zur Sicherung der momentanen Erholungswirkung
+                            • Überprüfung der Lärmbelastung durch die St 2083
+                            Maßnahmen
+                            • Festlegung einer Eingrünung der Anlage
+                            • Einbindung der Anlage durch die Integration von landschaftstypischen
+                              Freiflächen direkt anliegend.
+                            • Errichtung einer Lärmschutzwand im Norden zur St 2083
+
+
+
+                                                                                       Seite 18 von 40
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+SCHUTZGÜTER                 BESTANDSAUFNAHME MIT ZIELEN UND MAßNAHMEN
+Kultur- und Sachgüter       BESTAND
+
+                            Baudenkmäler
+                            Keine nach Auskunft vorhanden
+                            Kulturgüter
+                            Keine nach Auskunft vorhanden
+                            Bodendenkmäler
+                            Keine nach Online Auskunft vorhanden
+
+
+                            ZIELE UND MAßNAHMEN
+
+                            Ziele
+                            • keine Ziele notwendig; es wird auf die einschlägigen Denkmalschutzgesetze
+                              bezüglich des Auffindens von Bodendenkmäler verwiesen.
+                            Maßnahmen
+                            • ke i n e Ma ßn a h me n n o tw e n d i g ; e s w i rd a u f d i e e i n sch l ä g i g e n
+                              Denkmalschutzgesetze bezüglich des Auffindens von Bodendenkmäler
+                              verwiesen.
+
+
+
+
+                                                                                                      Seite 19 von 40
+          UMWELTBERICHT
+          GEMEINDE ALDERSBACH
+          „SCHWAIG X“
+          Bebauungsplan m. Int. GOP
+                 4.3.Bewertung des Eingriffs anhand der Schutzgüter
+
+                    Die nachfolgende Bewertung der untersuchten Schutzgüter erfolgte in 3 Stufen:
+                    Geringe, mittlere und hohe Beeinträchtigung durch die Erweiterung des Allgemeinen
+                    Wohngebietes an diesem Standort.
+                    Dabei ist die Ausgleichbarkeit ein wichtiger Indikator. Die Erheblichkeit nicht ausgleichbarer
+                    Auswirkungen wird als hoch eingestuft.
+
+
+                   SCHUTZGUT                BAUBEDINGT            ANLAGENBEDINGT              BETRIEBSBEDINGT
+
+
+               BODEN                    - weitgehender Verlust   - Flächeninanspruchna       - Belastung nicht
+                                          der Bodenfunktionen      hme durch WA                versiegelter /
+                                          durch Überbauung /       Nutzung erhöht              überbauter Böden
+                                          Voll bzw.              - Aufgabe der                 durch
+                                          Teilversiegelung.        Bewirtschaftung des         Schadstoffeinträge
+                                        - Seltene Bodentypen       Bodens                      von Verkehrs ächen
+                                          sind nicht betroffen                                 (v. a. Streusalz)
+
+
+               Bewertung                          HOCH                    HOCH                      GERING
+
+               WASSER                   - Keine                  - Versiegelung /            - Verbesserung der
+                                          Ober ächengewässer       Überbauung von              Regenrückhaltefunktio
+                                          vorhanden                Versickerungsbereich        n durch dauerhaften
+                                        - Durch Abschieben des     e                           Bewuchs der Fläche
+                                          Oberbodens geringer    - Erhöhung der              - Errichtung eines
+                                          Verlust der              Filterfunktion durch        Retentionsraums
+                                          Filterfunktion           Anlage von                - Sammelung und
+                                                                   Grünstrukturen und          Nutzung des
+                                                                   dauerhaften Bewuchs         Ober ächenwassers
+                                                                 - Eingriff im Bereich des     erlaubt - Verringerung
+                                                                   HQExtrem                    der abzuleitenden
+                                                                                               Regenwassermengen
+               Bewertung                          MITTEL                  HOCH                      GERING
+
+               LUFT / KLIMA             - Zunahme der            - verstärkte Aufheizung     - geringe Zunahme der
+                                          Schadstoff- und          bodennaher                  Schadstof mmissione
+                                          Feinstaubeimissionen     Luftschichten durch         n durch Hausbrand
+                                          durch                    Bebauung und                und
+                                          Baustellenverkehr        Versiegelung                Anlieferungsverkehr
+                                        - Staubemissionen
+               Bewertung                          MITTEL                 MITTEL                     GERING
+
+               ARTEN                /   - Aufwertung der         - Aufwertung der            - Aufwertung der
+               LEBENSRÄUME                Lebensraumausstattu      Lebensraumausstattu         Lebensraumausstattu
+                                          ng durch Anlage von      ng durch Anlage von         ng durch Anlage von
+                                          extensiv                 extensiv                    extensiv
+                                          bewirtschafteten         bewirtschafteten            bewirtschafteten
+                                          Flächen, Einzelbäume     Flächen, Einzelbäume        Flächen, Einzelbäume
+                                        - Anlage von privaten    - Anlage von privaten       - Anlage von privaten
+                                          Grün ächen               Grün ächen                  Grün ächen
+                                        - Verbotstatbestände
+                                          nach §44 BNatSchG
+                                          treten nicht ein.
+
+                                                                                                       Seite 20 von 40
+fl
+fl
+fl
+fl
+fl
+     fi
+          fl
+      UMWELTBERICHT
+      GEMEINDE ALDERSBACH
+      „SCHWAIG X“
+      Bebauungsplan m. Int. GOP
+              SCHUTZGUT               BAUBEDINGT             ANLAGENBEDINGT             BETRIEBSBEDINGT
+
+
+          Bewertung                       MITTEL                    MITTEL                     GERING
+
+          LANDSCHAFTSBILD         -Auswirkungen auf das     -Die Auswirkungen auf      - Durch den Betrieb und
+                                  Landschaftsbild sind      das Landschaftsbild        die P ege werden keine
+                                  während des Baus der      durch die Anlage werden    negativen Auswirkungen
+                                  Anlagen zu                durch die Eingrünung       erwartet
+                                  berücksichtigen hier      gemildert
+                                  kann es durch die
+                                  Errichtung von Lager-
+                                  und Betriebs ächen
+                                  vorübergehend zu
+                                  negativen Auswirkungen
+                                  kommen
+          Bewertung                       MITTEL                    MITTEL                     GERING
+
+          MENSCH                  - Erholungseignung        - Zusätzlicher             - Zusätzlicher
+                                    durch Baulärm             Verkehrslärm durch         Verkehrslärm durch
+                                    beeinträchtigt            Betrieb                    Betrieb
+                                  - Langjährige
+                                    Bautätigkeit auf der
+                                    Fläche beeinträchtigt
+                                    die Erholungswirkung
+                                  - Erhöhung einer
+                                    Lärmbeeinträchtigung
+                                    durch Ausweisung
+                                    eines WA
+          Bewertung                       MITTEL                   GERING                      GERING
+
+          KULTUR / SACHGÜTER - Keine Beeinträchtigung       - Keine Beeinträchtigung   - Keine Beeinträchtigung
+
+
+          Bewertung                      GERING                    GERING                      GERING
+
+
+
+      Zusammenfassende Bewertung
+      Die wesentlichen nachteiligen Umweltauswirkungen der Planung ergeben sich aus der dauerhaften
+      Inanspruchnahme bisher landwirtschaftlich genutzter Flächen und dem damit verbundenen Verlust
+      natürlicher Bodenfunktionen.
+      Für die Schutzgüter Boden und Fläche werden die anlagebedingten Auswirkungen daher als hoch
+      eingestuft.
+      Die Auswirkungen auf Wasser, Klima und Luft, Arten und Lebensräume sowie das Landschaftsbild
+      werden unter Berücksichtigung der bestehenden Vorbelastungen und der vorgesehenen
+      Vermeidungs- und Minderungsmaßnahmen überwiegend als mittel bewertet.
+      Die betriebsbedingten Auswirkungen werden aufgrund der vorgesehenen Nutzung als Allgemeines
+      Wohngebiet und der festgesetzten Schutzmaßnahmen überwiegend als gering eingestuft.
+      Die unvermeidbaren Eingriffe in Natur und Landschaft werden durch die interne Ausgleichs äche A1
+      sowie die externe Ausgleichsmaßnahme gemäß Anlage 1 zum Umweltbericht kompensiert.
+      Die Ermittlung des Kompensationsbedarfs und die wertpunktbezogene Bilanzierung erfolgen in
+      Kapitel 6.2.
+                                                                                                 Seite 21 von 40
+fl
+     fl
+                                                                                          fl
+     UMWELTBERICHT
+     GEMEINDE ALDERSBACH
+     „SCHWAIG X“
+     Bebauungsplan m. Int. GOP
+
+     5. PROGNOSE ÜBER DIE ENTWICKLUNG DES UMWELTZUSTANDES BEI
+        DURCHFÜHRUNG / NICHTDURCHFÜHRUNG DER PLANUNG
+
+        5.1. Prognose bei Nichtdurchführung des Vorhabens
+
+            Bei Nichtdurchführung der Planung ist davon auszugehen, dass die Flächen innerhalb des
+            vorgesehenen Geltungsbereichs zunächst weiterhin überwiegend intensiv landwirtschaftlich
+            genutzt werden.
+            Die bestehenden Bodenfunktionen sowie die offenen Frei ächen bleiben erhalten. Eine
+            zusätzliche Versiegelung durch Wohngebäude, Erschließungsanlagen und sonstige bauliche
+            Nutzungen erfolgt nicht.
+            Die landwirtschaftlichen Flächen behalten ihre bisherige Funktion als Produktionsstandort
+            sowie ihre Bedeutung für die lokale Kaltluftentstehung und den Wasserhaushalt.
+            Hinsichtlich der Arten- und Lebensraumausstattung ist bei Fortführung der bisherigen
+            intensiven Bewirtschaftung keine wesentliche strukturelle Veränderung zu erwarten. Die
+            vorhandenen Lebensraumfunktionen bleiben grundsätzlich bestehen, ihre Entwicklung wird
+            weiterhin durch die landwirtschaftliche Nutzung geprägt.
+            Das bestehende Landschaftsbild mit dem offenen Übergang zwischen Siedlungsrand und
+            landwirtschaftlicher Flur bleibt zunächst erhalten.
+            Die mit dem Bebauungsplan vorgesehenen grünordnerischen Maßnahmen sowie die
+            zugeordneten externen Ausgleichsmaßnahmen würden bei Nichtdurchführung nicht im
+            Rahmen dieser Planung umgesetzt.
+            Eine wesentliche ökologische Aufwertung der betreffenden Flächen ist ohne gesonderte
+            Maßnahmen daher nicht zu erwarten.
+
+        5.2. Prognose bei Durchführung des Vorhabens
+
+            Mit der Durchführung des Bebauungsplans „Schwaig X“ werden bisher überwiegend
+            landwirtschaftlich genutzte Flächen einer wohnbaulichen Nutzung zugeführt.
+            Durch die Errichtung der Wohngebäude, Erschließungsanlagen und sonstigen befestigten
+            Flächen kommt es zu einer dauerhaften Inanspruchnahme und teilweisen Versiegelung bisher
+            unbebauter Böden.
+            Hierdurch werden natürliche Bodenfunktionen eingeschränkt oder gehen vollständig verloren.
+            Gleichzeitig verändern sich die bestehenden Versickerungs- und Ab ussverhältnisse sowie die
+            kleinklimatischen Bedingungen.
+            Die bisher offene Landschaft am westlichen Ortsrand wird durch die Wohnbebauung und die
+            erforderliche Lärmschutzanlage dauerhaft verändert.
+            Die Auswirkungen werden durch die im Bebauungsplan vorgesehenen Vermeidungs- und
+            Minderungsmaßnahmen begrenzt.
+            Hierzu zählen insbesondere die Begrenzung der Bodenversiegelung, die naturnahe
+            Rückhaltung und Versickerung des Niederschlagswassers, öffentliche und private Grün ächen
+            sowie die P anzung standortgerechter Bäume und Gehölze.
+
+
+
+
+                                                                                         Seite 22 von 40
+fl
+                                                     fl
+                                                          fl
+                                                                             fl
+     UMWELTBERICHT
+     GEMEINDE ALDERSBACH
+     „SCHWAIG X“
+     Bebauungsplan m. Int. GOP
+
+            Durch diese Maßnahmen entstehen innerhalb des Wohngebiets zusätzliche Vegetations- und
+            Gehölzstrukturen, die zur Durchgrünung, zur Verbesserung des örtlichen Kleinklimas und zur
+            landschaftlichen Einbindung beitragen.
+            Die Regenrückhalte- und Versickerungsmulde sowie die öffentlichen Grün ächen werden
+            entsprechend ihrer wasserwirtschaftlichen beziehungsweise grünordnerischen Funktion
+            hergestellt und dauerhaft unterhalten. Eine eigenständige naturschutzrechtliche
+            Ausgleichsanrechnung erfolgt für diese Bereiche nicht.
+
+        5.3. Externe Ausgleichsfläche
+
+            Die verbleibenden erheblichen Eingriffe in Natur und Landschaft werden durch interne und
+            externe Ausgleichsmaßnahmen kompensiert.
+            Innerhalb des Baugebiets wird die Ausgleichs äche A1 mit 843 m² zu artenreichem
+            Extensivgrünland des Biotop- und Nutzungstyps G212 entwickelt.
+            Ergänzend wird eine externe Ausgleichs äche mit insgesamt 2.864 m² dem Bebauungsplan
+            zugeordnet.
+            Auf dieser Fläche werden zwei vorhandene Gehölzstrukturen durch die Anlage einer
+            mesophilen Hecke miteinander verbunden. Gewässerseitig wird ein feuchter Saum entwickelt.
+            Die angrenzenden Wiesen ächen werden durch gezielte Artenanreicherung und extensive
+            P ege zu artenreichem Extensivgrünland entwickelt.
+            Die Maßnahmen dienen langfristig der Verbesserung der Lebensraumvielfalt, der ökologischen
+            Vernetzung und der Entwicklung standortgerechter Vegetationsstrukturen.
+            Die Herstellung und dauerhafte Unterhaltung erfolgen entsprechend den Vorgaben der Anlage
+            1 zum Umweltbericht.
+            Bei fachgerechter Umsetzung und erfolgreicher Entwicklung der vorgesehenen
+            Zielbiotoptypen kann der ermittelte naturschutzrechtliche Kompensationsbedarf rechnerisch
+            vollständig gedeckt werden.
+            Die Ermittlung und Bewertung des Eingriffs sowie die detaillierte Ausgleichsbilanz sind in
+            Kapitel 6 dargestellt.
+
+
+
+
+                                                                                        Seite 23 von 40
+fl
+                   fl
+                                 fl
+                                         fl
+                                                                    fl
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+
+
+
+6.    MAßNAHMEN ZUR VERMEIDUNG, VERRINGERUNG UND AUSGLEICH
+
+      6.1.Maßnahmen zur Vermeidung, Verringerung
+
+         Im Rahmen der Bauleitplanung werden Maßnahmen vorgesehen, durch die die zu
+         erwartenden Beeinträchtigungen von Natur und Landschaft vermieden beziehungsweise auf
+         das notwendige Maß reduziert werden.
+
+         Die Maßnahmen sind Bestandteil des städtebaulichen und grünordnerischen Gesamtkonzepts
+         und werden durch entsprechende planliche und textliche Festsetzungen gesichert.
+
+         Folgende Maßnahmen tragen zur Vermeidung und Verringerung der Eingriffsfolgen bei:
+
+         Flächensparende Siedlungs- und Erschließungsstruktur
+         Durch die Anordnung der Gebäude in Hofgruppen und Nachbarschaften sowie die teilweise
+         gemeinschaftliche Organisation von Stellplätzen und Carportanlagen wird eine kompakte
+         Siedlungsstruktur angestrebt. Die Erschließungs ächen werden auf das erforderliche Maß
+         begrenzt.
+
+         Begrenzung der Bodenversiegelung
+         Die Bodenversiegelung wird durch die festgesetzte Grund ächenzahl sowie die Verwendung
+         wasserdurchlässiger Beläge für geeignete Stellplatz-, Wege- und Neben ächen begrenzt.
+         Nicht überbaute Grundstücks ächen sind entsprechend der Grünordnungsplanung zu
+         begrünen und dauerhaft zu erhalten.
+
+         Niederschlagswasserbewirtschaftung
+         Das anfallende Niederschlagswasser wird über entsprechend dimensionierte Rückhalte- und
+         Versickerungseinrichtungen bewirtschaftet.
+         Hierzu ist im nordöstlichen Bereich eine begrünte Geländemulde vorgesehen. Die
+         wasserwirtschaftliche Bemessung und Ausführung erfolgen entsprechend der Fachplanung.
+         Die Mulde trägt durch die Rückhaltung und Versickerung des Niederschlagswassers sowie
+         ihre Begrünung zur Verringerung der Auswirkungen auf den Wasserhaushalt bei.
+
+         Durchgrünung des Baugebiets
+         Die öffentlichen und privaten Grün ächen werden entsprechend den grünordnerischen
+         Festsetzungen mit standortgerechten Bäumen, Gehölzen und Vegetations ächen entwickelt.
+         Die Baump anzungen tragen zur Verschattung, Verdunstung, Staubbindung und
+         Verbesserung des örtlichen Kleinklimas bei.
+         Die verbleibenden öffentlichen Grün ächen werden extensiv gep egt und dienen zugleich der
+         landschaftlichen Einbindung der Wohnbebauung.
+
+
+
+
+                                                                                     Seite 24 von 40
+ fl
+                    fl
+                         fl
+                              fl
+                                     fl
+                                              fl
+                                                    fl
+                                                          fl
+                                                               fl
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+
+
+       Bodenschutz
+       Der anstehende Oberboden ist fachgerecht abzutragen, zu lagern und möglichst innerhalb
+       des Plangebiets wiederzuverwenden.
+       Bodenverdichtungen und unnötige Eingriffe in den Bodenaufbau sind während der
+       Bauausführung zu vermeiden.
+
+       Artenschutz und Kleintierdurchgängigkeit
+       Die festgesetzten Maßnahmen zur Vermeidung artenschutzrechtlicher Kon ikte sind während
+       der Erschließungs- und Bauphase zu berücksichtigen.
+
+       Einfriedungen sind entsprechend den textlichen Festsetzungen kleintierdurchgängig
+       herzustellen.
+
+       Ergänzende Empfehlungen zur insektenfreundlichen Außenbeleuchtung und zur naturnahen
+       Gestaltung privater Frei ächen bleiben Bestandteil der textlichen Hinweise. Sie werden nicht
+       als eigenständige verbindliche Vermeidungsmaßnahmen zur Begründung des Planungsfaktors
+       herangezogen.
+
+       Berücksichtigung des Planungsfaktors
+       Die im Bebauungsplan verbindlich festgesetzten Vermeidungs- und Minderungsmaßnahmen
+       bilden in ihrer Gesamtheit ein Konzept zur Begrenzung der Auswirkungen auf die Schutzgüter
+       Boden, Wasser, Klima, Arten und Lebensräume sowie Landschaftsbild.
+
+       Insbesondere die ächensparende Erschließung, die Begrenzung der Versiegelung, die
+       Durchgrünung des Baugebiets sowie die naturnahe Rückhaltung und Versickerung des
+       Niederschlagswassers werden hierbei berücksichtigt.
+
+       Auf Grundlage der fachlichen Abstimmung mit der Unteren Naturschutzbehörde wird ein
+       Planungsfaktor von 20 %angesetzt.
+
+       Die bisher als interne Ausgleichs ächen vorgesehenen Bereiche A2 und A3 werden nicht mehr
+       a l s e i g e n s t ä n d i g e n a t u r s c h u t z re c h t l i c h e A u s g l e i c h s ä c h e n b i l a n z i e r t . I h re
+       wasserwirtschaftlichen beziehungsweise grünordnerischen Funktionen bleiben erhalten und
+       werden im Rahmen der Vermeidungs- und Minderungsmaßnahmen berücksichtigt.
+
+       Eine doppelte Anrechnung als Vermeidungsmaßnahme und naturschutzrechtlicher Ausgleich
+       erfolgt nicht.
+
+
+
+
+                                                                                                                      Seite 25 von 40
+       fl
+            fl
+                        fl
+                                                                      fl
+                                                                                    fl
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+   6.2. Naturschutzrechtliche Eingriffsregelung
+
+       Gemäß § 1a BauGB sind die Vermeidung und der Ausgleich der zu erwartenden Eingriffe in
+       Natur und Landschaft bei der Aufstellung von Bauleitplänen in der Abwägung zu
+       berücksichtigen.
+
+       Die Ermittlung des erforderlichen Kompensationsbedarfs erfolgt auf Grundlage des
+       bayerischen Leitfadens „Bauen im Einklang mit Natur und Landschaft – Eingriffsregelung in der
+       Bauleitplanung“.
+
+       Zur Erfassung und Bewertung des Ausgangszustands sowie der vorgesehenen
+       Ausgleichsmaßnahmen werden die Biotop- und Nutzungstypen (BNT) und die zugehörigen
+       Wertpunkte der bayerischen Biotopwertliste herangezogen.
+
+       6.2.1.Bestandsermittlung
+
+       Der Geltungsbereich des Bebauungsplans wird bisher überwiegend intensiv landwirtschaftlich
+       genutzt.
+
+       Bei den vom Eingriff betroffenen Flächen handelt es sich im Wesentlichen um intensiv
+       bewirtschaftete Acker ächen.
+
+       Der Ausgangszustand wird dem Biotop- und Nutzungstyp A11 – Intensiv
+       bewirtschaftete Äcker ohne oder mit stark verarmter Segetalvegetation zugeordnet.
+
+       Für diesen Biotop- und Nutzungstyp wird ein Ausgangswert von 2 Wertpunkten je
+       Quadratmeter angesetzt.
+
+       Der räumliche Geltungsbereich des Bebauungsplans umfasst insgesamt 34.654 m².
+
+       Die für die Eingriffsregelung maßgebliche Fläche beträgt nach der aktualisierten Planung
+       30.665,96 m².
+
+
+
+
+                                                                                     Seite 26 von 40
+         fl
+     UMWELTBERICHT
+     GEMEINDE ALDERSBACH
+     „SCHWAIG X“
+     Bebauungsplan m. Int. GOP
+
+
+
+            6.2.2.Ermittlung des Kompensationsbedarfs anhand Anlagengröße
+
+            Die Berechnung des Kompensationsbedarfs erfolgt durch Multiplikation der Eingriffs äche mit
+            dem Wert des Ausgangsbiotoptyps und dem Beeinträchtigungsfaktor.
+            Für die geplanten Wohnbau ächen wird entsprechend der festgesetzten GRZ von 0,40 ein
+            Beeinträchtigungsfaktor von 0,40 angesetzt.
+            Die bisher bilanzierte Eingriffs äche von 30.506,96 m² erhöht sich aufgrund der zusätzlichen
+            Zuordnung eines 159 m² großen Grünstreifens zu zwei Wohnbauparzellen auf 30.665,96 m².
+
+            Berechnung des Kompensationsbedarfs
+
+             Bilanzposition                      Ansatz                              Ergebnis
+
+             Bisherige Eingriffsfläche                                               30.506,96 m²
+
+             Zusätzliche Eingriffsfläche                                             +159,00 m²
+
+             Eingriffsfläche gesamt                                                  30.665,96 m²
+
+             Ausgangszustand                     A11                                 2 WP/m²
+
+             Beeinträchtigungsfaktor             GRZ                                 0,40
+
+             Ausgangsbedarf                      30.665,96 × 2 × 0,40                24.532,77 WP
+
+             Planungsfaktor                      20 %                                −4.906,55 WP
+
+             Kompensationsbedarf                                                     19.626,22 WP
+
+
+            Der mit der Unteren Naturschutzbehörde abgestimmte Planungsfaktor wird mit 20 % des
+            rechnerisch ermittelten Ausgangsbedarfs berücksichtigt.
+            Hieraus ergibt sich ein naturschutzrechtlicher Kompensationsbedarf von 19.626,22
+            Wertpunkten.
+            Die schmale Lärmschutzwand und die angrenzenden extensiv begrünten Übergangsbereiche
+            werden entsprechend ihrer tatsächlichen Flächenbeanspruchung betrachtet. Eine pauschale
+            zusätzliche Anrechnung der gesamten bisherigen Flächendifferenz von 332 m² als
+            Eingriffs äche erfolgt nicht.
+
+
+
+
+                                                                                            Seite 27 von 40
+fl
+                      fl
+                           fl
+                                                                           fl
+           UMWELTBERICHT
+           GEMEINDE ALDERSBACH
+           „SCHWAIG X“
+           Bebauungsplan m. Int. GOP
+
+
+
+
+                              6.2.3.Interne Ausgleichsmaßnahmen
+
+                              Ausgleichs äche A1 – Artenreiches Extensivgrünland
+                              Die verbleibende interne Ausgleichs äche A1 umfasst nach Anpassung der Abgrenzung im
+                              Bereich der Lärmschutzanlage 843 m².
+                              Die bisher intensiv ackerbaulich genutzte Fläche wird zu mäßig extensiv genutztem,
+                              artenreichem Grünland des Biotop- und Nutzungstyps G212 entwickelt.
+                              Die Herstellung erfolgt durch standortgerechte Ansaat mit gebietseigenem
+                              Wildp anzensaatgut aus dem Ursprungsgebiet 16 – Unterbayerische Hügel- und Plattenregion
+                              – oder durch geeignete regionale Mahdgutübertragung.
+                              Die Grünland ächen werden dauerhaft extensiv bewirtschaftet. Düngung und der Einsatz von
+                              P anzenschutzmitteln sind ausgeschlossen. Das Mähgut ist nach der Mahd abzufahren.
+                              Die ergänzend vorgesehenen
+                               Maßnahme         Fläche      Baump anzungen   dienen der landschaftlichen
+                                                                         Ausgang         Ziel            Einbindung
+                                                                                                          Aufwertungund
+                              werden nicht gesondert bilanziert.
+                              A1 – G212                   843 m²          A11 / 2 WP/m²   G212 / 8 WP/m² 5.058 WP
+
+
+
+                              Bilanzposition                          Wertpunkte
+
+                              Kompensationsbedarf gesamt              19.626,22
+
+                              Interner Ausgleich A1                   -5.058,00
+
+                              Verbleibender externer Bedarf           14.568,22
+
+
+                              6.2.4.Externe Ausgleichsmaßnahme - Anlage 1 zum Umweltbericht
+
+                              Der verbleibende Kompensationsbedarf wird auf einer externen Ausgleichs äche entlang eines
+                              Grabens III. Ordnung erbracht.
+
+                              Die Maßnahmen äche be ndet sich außerhalb des räumlichen Geltungsbereichs des
+                              Bebauungsplans und umfasst insgesamt 2.864 m².
+
+                              Ziel ist die Entwicklung eines zusammenhängenden Biotopverbunds durch die Verbindung
+                              zweier vorhandener Gehölzstrukturen sowie die Entwicklung ergänzender Saum- und
+                              Grünlandlebensräume.
+
+                              Die externe Ausgleichs äche gliedert sich in folgende Entwicklungsmaßnahmen:
+
+                              B112 – Mesophile Hecke
+                              Auf einer Fläche von 673 m² wird eine mesophile Hecke entwickelt.
+                              Die Hecken äche weist eine Breite von 10,00 m auf. Innerhalb dieses Entwicklungskorridors
+                              erfolgt eine dreireihige Gehölzp anzung im Dreiecksverband mit einem Reihenabstand von
+                              1,50 m.
+
+                                                                                                             Seite 28 von 40
+fl
+     fl
+          fl
+               fl
+                    fl
+                         fl
+                                 fl
+                                      fi
+                                           fl
+                                                fl
+                                                     fl
+                                                                                   fl
+     UMWELTBERICHT
+     GEMEINDE ALDERSBACH
+     „SCHWAIG X“
+     Bebauungsplan m. Int. GOP
+
+
+
+            Die gesamte 10,00 m breite Fläche einschließlich der zugehörigen krautigen
+            Übergangsbereiche wird entsprechend der fachlichen Abstimmung dem Entwicklungsziel
+            B112 zugeordnet.
+
+            K123 – Feuchter Saum
+            Entlang des Grabens III. Ordnung wird auf einer Fläche von 191 m² ein feuchter bis nasser
+            Saum entwickelt.
+            Die vorhandene Gewässerstruktur bleibt erhalten. Die Entwicklung und P ege der
+            Saumvegetation erfolgen unter Berücksichtigung der notwendigen Gewässerunterhaltung.
+
+            G212 – Artenreiches Extensivgrünland
+            Auf der wiesenseitigen Fläche von 2.000 m² wird das vorhandene Grünland durch gezielte
+            Artenanreicherung und anschließende extensive Bewirtschaftung zu artenreichem Grünland
+            entwickelt.
+
+            Die Artenanreicherung erfolgt bevorzugt durch streifenweise Öffnung der Grasnarbe und
+            Mahdgutübertragung geeigneter regionaler Spender ächen. Alternativ kann standortgerechtes
+            gebietseigenes Saatgut des Ursprungsgebiets 16 verwendet werden.
+            Für die P anzung gebietseigener Gehölze ist das Vorkommensgebiet 6.1 – Alpenvorland
+            maßgebend.
+
+            Ausgleichsbilanz der externen Maßnahmen
+            Der Ausgangszustand der neu zu entwickelnden Maßnahmen ächen wird vorläu g als G11 –
+            Intensivgrünland mit 3 WP/m² bewertet.
+
+
+             Maßnahme                   Fläche     Ausgang          Ziel              Aufwertung
+             K123 – Feuchter Saum       191 m²     G11 / 3 WP/m² K123 / 7 WP/m²       764 WP
+             B112 – Mesophile Hecke     673 m²     G11 / 3 WP/m² B112 / 10 WP/m² 4.711 WP
+             G212 – Extensivgrünland    2.000 m²   G11 / 3 WP/m² G212 / 8 WP/m²       10.000 WP
+             Gesamt                     2.864 m²                                      15.475 WP
+
+
+            Die geplanten externen Ausgleichsmaßnahmen erbringen somit einen rechnerischen
+            Kompensationsumfang von 15.475 Wertpunkten.
+
+
+
+
+                                                                                       Seite 29 von 40
+fl
+                                          fl
+                                                    fl
+                                                                      fi
+                                                                           fl
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+Gesamtbilanz der Ausgleichsmaßnahmen
+Bilanzposition                                                                Wertpunkte
+
+Kompensationsbedarf gesamt                                                    19.626,22
+
+Interner Ausgleich A1                                                         5.058,00
+
+Externer Ausgleich B112 / K123 / G212                                         15.475,00
+
+Ausgleichsumfang gesamt                                                       20.533,00
+
+Rechnerische Überdeckung                                                      906,78
+
+
+Der ermittelte Kompensationsbedarf wird durch die vorgesehenen internen und externen Maßnahmen
+rechnerisch vollständig gedeckt.
+
+Die endgültige Anrechenbarkeit setzt die Bestätigung des Ausgangszustands und der vorgesehenen
+Entwicklungsziele der externen Ausgleichs äche voraus.
+
+Die räumliche Abgrenzung, die Herstellung, die Entwicklungs- und Unterhaltungsp ege sowie das
+Monitoring werden in Anlage 1 zum Umweltbericht – Externe Ausgleichs äche festgelegt.
+Die externe Ausgleichs äche wird dem Bebauungsplan „Schwaig X“ zugeordnet und ist entsprechend
+den gesetzlichen Anforderungen rechtlich zu sichern.
+Die Maßnahmen sind dauerhaft zu erhalten und entsprechend ihren Entwicklungszielen zu p egen.
+
+
+
+
+                                                                                 Seite 30 von 40
+           fl
+                              fl
+                                                            fl
+                                                                   fl
+                                                                         fl
+     UMWELTBERICHT
+     GEMEINDE ALDERSBACH
+     „SCHWAIG X“
+     Bebauungsplan m. Int. GOP
+
+
+
+     7. B E G R Ü N D U N G S P F L I C H T F Ü R N E U E B A U F L Ä C H E N U N D
+        AUSGLEICHSMAßNAHMEN IM AUSSENBEREICH - VERLUST AN
+        LANDWIRTSCHAFTLICHER NUTZFLÄCHE
+
+            Gemäß § 1a Abs. 2 BauGB soll mit Grund und Boden sparsam und schonend umgegangen
+            werden. Landwirtschaftlich genutzte Flächen sollen nur im notwendigen Umfang umgenutzt
+            werden. Dabei sind insbesondere die Möglichkeiten einer ächensparenden
+            Siedlungsentwicklung und einer Begrenzung der Bodenversiegelung zu berücksichtigen.
+
+            Der Geltungsbereich des Bebauungsplans „Schwaig X“ umfasst 34.654 m² und wird bisher
+            überwiegend intensiv landwirtschaftlich als Acker äche genutzt.
+
+            Mit Umsetzung der Planung gehen die bisherigen landwirtschaftlichen Nutzungsmöglichkeiten
+            innerhalb der künftigen Wohnbau- und Erschließungs ächen dauerhaft verloren.
+
+            Die Inanspruchnahme erfolgt zur Entwicklung eines Allgemeinen Wohngebiets, das bereits im
+            rechtswirksamen Flächennutzungsplan der Gemeinde Aldersbach dargestellt ist.
+
+            Der Standort schließt unmittelbar an bestehende Siedlungs- und Erschließungsstrukturen an.
+            Durch die Anordnung der Bebauung in Hofgruppen und Nachbarschaften sowie teilweise
+            gemeinschaftlich organisierte Stellplatz- und Carportanlagen wird eine kompakte
+            Siedlungsstruktur mit gebündelter Erschließung verfolgt.
+
+            Die Planung berücksichtigt damit das Ziel einer ächensparenden Siedlungsentwicklung.
+
+            Inanspruchnahme landwirtschaftlicher Flächen für den naturschutzrechtlichen
+            Ausgleich
+
+            Der naturschutzrechtliche Ausgleich wird teilweise innerhalb des Geltungsbereichs und
+            ergänzend auf einer externen Maßnahmen äche erbracht.
+
+            Die interne Ausgleichs äche A1 umfasst 843 m² bisher intensiv genutzte Acker äche und wird
+            zu artenreichem Extensivgrünland entwickelt.
+
+            Die externe Ausgleichs äche mit insgesamt 2.864 m² be ndet sich auf bisher
+            landwirtschaftlich genutztem Grünland entlang eines Grabens III. Ordnung.
+
+            Die Maßnahmen umfassen die Entwicklung einer mesophilen Hecke (673 m²), eines feuchten
+            Saums (191 m²) sowie artenreichen Extensivgrünlands (2.000 m²).
+
+            Bei der Auswahl der externen Ausgleichs äche wurden insbesondere die vorhandenen
+            Landschaftsstrukturen und die Möglichkeit zur ökologischen Aufwertung bestehender
+            Grünland ächen berücksichtigt.
+                                                                                        Seite 31 von 40
+fl
+              fl
+                   fl
+                                 fl
+                                      fl
+                                           fl
+                                                fl
+                                                     fl
+                                                          fi
+                                                               fl
+                                                                    fl
+          UMWELTBERICHT
+          GEMEINDE ALDERSBACH
+          „SCHWAIG X“
+          Bebauungsplan m. Int. GOP
+
+                 Durch die Verbindung zweier vorhandener Gehölzbestände wird eine zusätzliche
+                 Biotopverbundfunktion geschaffen.
+
+                 Auf der 2.000 m² großen G212-Fläche bleibt eine landwirtschaftliche Nutzung in Form einer
+                 extensiven Wiesenbewirtschaftung mit regelmäßiger Mahd und Abfuhr des Schnittguts
+                 weiterhin möglich. Die Nutzung wird jedoch hinsichtlich Düngung, P anzenschutz und
+                 Bewirtschaftungsintensität dauerhaft eingeschränkt.
+
+                 Die Hecken- und Saum ächen dienen vorrangig der naturschutzfachlichen Entwicklung und
+                 P ege.
+
+                 Durch die gewählte Maßnahmenkombination kann der erforderliche naturschutzrechtliche
+                 Ausgleich überwiegend durch die ökologische Entwicklung vorhandener Grünlandstrukturen
+                 erbracht werden, ohne die gesamte externe Maßnahmen äche einer landwirtschaftlichen
+                 Bewirtschaftung zu entziehen.
+
+                 Die Inanspruchnahme landwirtschaftlich genutzter Flächen wird damit unter Berücksichtigung
+                 der angestrebten Biotopvernetzung und der weiterhin möglichen extensiven Grünlandnutzung
+                 auf das für die gewählte Ausgleichskonzeption erforderliche Maß begrenzt.
+
+                 Unter Berücksichtigung der vorgesehenen Wohnbauentwicklung, der kompakten
+                 Erschließungsstruktur und der naturschutzfachlichen Aufwertung bestehender
+                 Grünland ächen wird die Inanspruchnahme landwirtschaftlicher Flächen im Rahmen der
+                 bauleitplanerischen Abwägung als vertretbar bewertet.
+
+                 Die dauerhafte Sicherung und P ege der externen Ausgleichsmaßnahmen erfolgt
+                 entsprechend Anlage 1 zum Umweltbericht.
+
+
+
+
+                                                                                             Seite 32 von 40
+fl
+     fl
+                      fl
+                                      fl
+                                                        fl
+                                                                      fl
+     UMWELTBERICHT
+     GEMEINDE ALDERSBACH
+     „SCHWAIG X“
+     Bebauungsplan m. Int. GOP
+
+     8. PLANUNGSALTERNATIVEN, ABWÄGUNG - MONITORING
+
+        8.1. Standortwahl (FNP-Ebene)
+
+              Der Standort des geplanten Wohngebiets „Schwaig X“ ist im rechtswirksamen
+              Flächennutzungsplan der Gemeinde Aldersbach bereits als Allgemeines Wohngebiet
+              dargestellt. Der Bebauungsplan entwickelt sich damit aus den Darstellungen des
+              Flächennutzungsplans.
+              Das Plangebiet schließt unmittelbar an vorhandene Siedlungs- und Erschließungsstrukturen
+              an. Im Süden be ndet sich das bestehende Wohngebiet „Schwaig“, im Osten die Abt-Zanker-
+              Straße und im Norden die Staatsstraße St 2083. Nach Westen schließen landwirtschaftlich
+              genutzte Flächen an.
+              Aufgrund der vorhandenen Darstellung im Flächennutzungsplan und der unmittelbaren
+              Anbindung an den bestehenden Siedlungskörper wurde im Rahmen der Bebauungsplanung
+              keine erneute großräumige Standortuntersuchung durchgeführt.
+              Gegenstand der Planung war vielmehr die Entwicklung einer möglichst ächensparenden und
+              umweltverträglichen Bebauungs- und Erschließungsstruktur innerhalb des vorgesehenen
+              Standorts.
+              Im Rahmen der Planung wurden unterschiedliche Möglichkeiten der Bebauungsstruktur,
+              Erschließung und Freiraumgestaltung berücksichtigt.
+              Die gewählte Anordnung der Gebäude in Hofgruppen und Nachbarschaften sowie die
+              teilweise gemeinschaftliche Organisation der Stellplätze und Carportanlagen ermöglicht eine
+              kompakte Erschließungsstruktur.
+              Durch die integrierte Grünordnungsplanung werden zusammenhängende Grün ächen,
+              Baump anzungen sowie Einrichtungen zur naturnahen Regenwasserbewirtschaftung
+              vorgesehen.
+              Die gewählte Planungsvariante stellt unter Berücksichtigung der städtebaulichen
+              Zielsetzungen und der vorgesehenen Maßnahmen zur Vermeidung und Verringerung von
+              Beeinträchtigungen eine umweltverträgliche Lösung am vorgesehenen Standort dar.
+
+
+
+
+                                                                                           Seite 33 von 40
+fl
+         fi
+                                                                fl
+                                                                              fl
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+   8.2. Berücksichtigung der Umweltbelange in der Abwägung
+
+         Mit der Umsetzung des Bebauungsplans sind insbesondere durch Überbauung und
+         Versiegelung unvermeidbare Eingriffe in die Schutzgüter Boden, Fläche, Wasser, Arten und
+         Lebensräume sowie Landschaftsbild verbunden.
+
+         Die stärksten Auswirkungen ergeben sich aus der dauerhaften Inanspruchnahme bisher
+         unversiegelter landwirtschaftlicher Flächen und dem Verlust natürlicher Bodenfunktionen.
+
+         Zur Verringerung der Eingriffsfolgen werden insbesondere folgende Maßnahmen vorgesehen:
+    •     Flächensparende Bebauungs- und Erschließungsstruktur.
+    •     Begrenzung der Bodenversiegelung und Verwendung wasserdurchlässiger Beläge.
+    •     Naturnahe Rückhaltung und Versickerung des Niederschlagswassers.
+    •     Öffentliche und private Grün ächen mit standortgerechten Baump anzungen.
+    •     Artenschutzrechtliche Vermeidungsmaßnahmen und kleintierdurchgängige Einfriedungen.
+    •     Landschaftliche Einbindung der Wohnbebauung und der Lärmschutzanlage.
+
+         Die Maßnahmen sind Bestandteil der verbindlichen grünordnerischen Festsetzungen
+         beziehungsweise der wasserwirtschaftlichen Planung.
+
+         Im Rahmen der Überarbeitung der Grünordnungsplanung wurden die bisher vorgesehenen
+         internen Ausgleichsmaßnahmen überprüft und entsprechend der fachlichen Abstimmung mit
+         der Unteren Naturschutzbehörde angepasst.
+
+         Die ursprünglich als Ausgleich vorgesehenen Flächen A2 (Regenrückhaltung und
+         Versickerung) und A3 (öffentliches Grün) werden nicht mehr als eigenständige
+         naturschutzrechtliche Ausgleichs ächen angerechnet.
+
+         Ihre wasserwirtschaftlichen und grünordnerischen Funktionen bleiben erhalten und werden im
+         Rahmen der Vermeidungs- und Minderungsmaßnahmen berücksichtigt.
+
+         Der aufgrund der verbindlich festgesetzten Maßnahmen abgestimmte Planungsfaktor beträgt
+         20 %.
+
+         Die interne Ausgleichs äche A1 wird mit einer Größe von 843 m² beibehalten und zu
+         artenreichem Extensivgrünland entwickelt.
+
+         Der verbleibende Kompensationsbedarf wird auf einer externen Ausgleichs äche entlang eines
+         Grabens III. Ordnung erbracht.
+         Die Maßnahmen umfassen die Entwicklung einer mesophilen Hecke zwischen zwei
+         bestehenden Gehölzstrukturen, eines feuchten Saums sowie artenreichen Extensivgrünlands.
+         Die externe Ausgleichskonzeption ermöglicht eine ökologische Aufwertung des vorhandenen
+         Grünlands bei gleichzeitigem Erhalt einer extensiven landwirtschaftlichen Nutzung auf
+         wesentlichen Teil ächen.
+                                                                                     Seite 34 von 40
+    fl
+            fl
+                 fl
+                      fl
+                                                     fl
+                                                             fl
+               UMWELTBERICHT
+               GEMEINDE ALDERSBACH
+               „SCHWAIG X“
+               Bebauungsplan m. Int. GOP
+
+
+
+                  8.3.Maßnahmen zur Überwachung - Monitoring
+
+                       Gemäß § 4c BauGB überwacht die Gemeinde Aldersbach die erheblichen
+                       Umweltauswirkungen, die sich aus der Durchführung des Bebauungsplans ergeben können.
+                       Ziel der Überwachung ist es, insbesondere unvorhergesehene nachteilige Auswirkungen
+                       frühzeitig festzustellen und erforderlichenfalls geeignete Maßnahmen zur Abhilfe einzuleiten.
+                       Die Überwachung umfasst insbesondere die Umsetzung der festgesetzten Vermeidungs- und
+                       Minderungsmaßnahmen sowie die Herstellung und Entwicklung der zugeordneten
+                       Ausgleichs ächen.
+
+                       Überwachung innerhalb des Bebauungsplangebiets
+                       Innerhalb des Geltungsbereichs sind insbesondere folgende Maßnahmen zu überprüfen:
+                   •     Fachgerechte Herstellung und dauerhafte Entwicklung der internen Ausgleichs äche A1 mit
+                         843 m².
+                   •     Umsetzung der festgesetzten Baum- und Gehölzp anzungen sowie der öffentlichen
+                         Grün ächen.
+                   •     Einhaltung der festgesetzten Maßnahmen zur Begrenzung der Bodenversiegelung.
+                   •     Herstellung und dauerhafte Funktionsfähigkeit der Regenrückhalte- und
+                         Versickerungsmulde.
+                   •     Umsetzung der vorgesehenen artenschutzrechtlichen Vermeidungsmaßnahmen.
+                   •     Herstellung der vorgesehenen Lärmschutzanlage entsprechend den maßgeblichen
+                         Festsetzungen.
+
+                       Die wasserwirtschaftliche Funktionsfähigkeit der Rückhalte- und Versickerungsmulde ist
+                       unabhängig von ihrer grünordnerischen Gestaltung sicherzustellen.
+
+                       Überwachung der externen Ausgleichsmaßnahmen
+                       Die externe Ausgleichs äche umfasst 2.864 m² und wird entsprechend den Entwicklungs-
+                       und P egezielen der Anlage 1 zum Umweltbericht hergestellt.
+                       Die Erfolgskontrolle umfasst insbesondere:
+
+                       B112 – Mesophile Hecke (673 m²)
+                       Kontrolle der fachgerechten P anzung, der Vitalität und Entwicklung der Gehölze sowie der
+                       dauerhaften Verbindung der vorhandenen Gehölzstrukturen.
+                       Ausgefallene Gehölze sind entsprechend dem Entwicklungsziel zu ersetzen.
+
+                       K123 – Feuchter Saum (191 m²)
+                       Kontrolle der Entwicklung einer standortgerechten, artenreichen Saumvegetation feuchter bis
+                       nasser Standorte.
+                       Die erforderliche Gewässerunterhaltung und die Funktionsfähigkeit des Grabens bleiben
+                       gewährleistet.
+
+
+
+                                                                                                     Seite 35 von 40
+fl
+     fl
+          fl
+                          fl
+                                 fl
+                                                          fl
+                                                                                 fl
+          UMWELTBERICHT
+          GEMEINDE ALDERSBACH
+          „SCHWAIG X“
+          Bebauungsplan m. Int. GOP
+
+                       G212 – Artenreiches Extensivgrünland (2.000 m²)
+                       Kontrolle der Entwicklung des angestrebten Arteninventars sowie der Wirksamkeit der
+                       durchgeführten Mahdgutübertragung beziehungsweise Ansaat.
+
+                       Die Einhaltung der vorgesehenen extensiven P ege, insbesondere regelmäßige Mahd mit
+                       Mähgutabfuhr und Verzicht auf Düngung und P anzenschutzmittel, ist zu überprüfen.
+                       Zeitlicher Ablauf der Erfolgskontrolle
+
+                       Nach Abschluss der Herstellungsmaßnahmen erfolgt eine fachliche Abnahme der
+                       Ausgleichs äche.
+
+                       Anschließend werden Funktions- und Entwicklungskontrollen nach der ersten, dritten und
+                       fünften Vegetationsperiode durchgeführt.
+
+                       Weitere Kontrollen erfolgen entsprechend der längerfristigen Entwicklung beziehungsweise bei
+                       festgestellten Abweichungen vom angestrebten Entwicklungszustand.
+
+                       We rd e n d i e f e s t g e l e g t e n E n t w i c k l u n g s z i e l e n i c h t e r re i c h t , s i n d g e e i g n e t e
+                       Nachbesserungsmaßnahmen vorzusehen. Hierzu zählen insbesondere Nachp anzungen,
+                       P egeanpassungen und zusätzliche Maßnahmen zur Artenanreicherung.
+
+                       Die erforderlichen Nachbesserungen sind mit der Unteren Naturschutzbehörde abzustimmen.
+
+                       Dokumentation und Sicherung
+                       Die Herstellung, P ege und Entwicklung der Ausgleichsmaßnahmen sind nachvollziehbar zu
+                       dokumentieren.
+                       Hierzu gehören insbesondere die Bestätigung des Ausgangszustands, die Herkunft des
+                       verwendeten P anz- und Saatguts sowie die Ergebnisse der durchgeführten Erfolgskontrollen.
+                       Die Ausgleichs ächen sind entsprechend den gesetzlichen Anforderungen dauerhaft rechtlich
+                       zu sichern und dem Bayerischen Öko ächenkataster zu melden.
+
+                       Die Gemeinde Aldersbach stellt die Durchführung der Umweltüberwachung im Rahmen ihrer
+                       Zuständigkeit sicher. Die Einzelheiten zur Herstellung, P ege und Erfolgskontrolle der externen
+                       Ausgleichs äche sind in Anlage 1 zum Umweltbericht festgelegt.
+
+
+
+
+                                                                                                                                 Seite 36 von 40
+fl
+     fl
+     fl
+            fl
+             fl
+                  fl
+                                              fl
+                                                           fl
+                                                                fl
+                                                                       fl
+                                                                                                           fl
+     UMWELTBERICHT
+     GEMEINDE ALDERSBACH
+     „SCHWAIG X“
+     Bebauungsplan m. Int. GOP
+
+
+
+
+     9.   ZUSAMMENFASSUNG UND METHODIK
+
+          9.1. Beschreibung der Methodik und Hinweise auf Schwierigkeiten und Kenntnislücken
+
+     Die Erfassung und Bewertung der Umweltbelange erfolgt auf Grundlage der vorhandenen Fach- und
+     Planungsunterlagen, amtlicher Umweltinformationen sowie eigener örtlicher Bestandsaufnahmen.
+
+     Berücksichtigt werden insbesondere der Flächennutzungsplan mit integriertem Landschaftsplan der
+     Gemeinde Aldersbach, das Landesentwicklungsprogramm Bayern, der Regionalplan Donau-Wald, die
+     Biotopkartierung Bayern, die Angaben des UmweltAtlas Bayern sowie die im Rahmen der
+     Bauleitplanung erstellten Fachuntersuchungen.
+
+     Die Beschreibung und Bewertung der Umweltauswirkungen erfolgt schutzgutbezogen und
+     überwiegend verbal-argumentativ. Dabei werden die bestehenden Nutzungs- und
+     Standortverhältnisse sowie die voraussichtlichen bau-, anlage- und betriebsbedingten Auswirkungen
+     berücksichtigt.
+
+     Der Untersuchungsraum umfasst den 34.654 m² großen Geltungsbereich des Bebauungsplans, die
+     für die Bewertung relevanten angrenzenden Bereiche sowie die räumlich getrennte externe
+     Ausgleichs äche mit 2.864 m².
+
+     Die Ermittlung des naturschutzrechtlichen Kompensationsbedarfs erfolgt entsprechend dem
+     bayerischen Leitfaden „Bauen im Einklang mit Natur und Landschaft – Eingriffsregelung in der
+     Bauleitplanung“.
+
+     Die Bewertung des Ausgangszustands und der vorgesehenen Ausgleichsmaßnahmen erfolgt anhand
+     der Biotop- und Nutzungstypen und ihrer jeweiligen Wertpunkte.
+
+     Für die artenschutzfachliche Beurteilung wurden die vorhandenen Habitatstrukturen und die
+     Ergebnisse örtlicher Begehungen herangezogen. Die bisher dokumentierten vier Begehungen
+     zwischen Ende April und Ende Mai ergaben keine Nachweise der Feldlerche innerhalb des
+     untersuchten Bereichs. Die konkreten Termine und Witterungsverhältnisse sind anhand der zugrunde
+     liegenden Erfassungsunterlagen zu ergänzen.
+
+     Kenntnislücken und Prognoseunsicherheiten
+     Für die externe Ausgleichs äche wird der Ausgangszustand vorläu g als intensiv genutztes Grünland
+     des Biotop- und Nutzungstyps G11 bewertet. Die abschließende Bestätigung dieser Einstufung ist
+     insbesondere für den gewässernahen Bereich erforderlich.
+
+     Prognoseunsicherheiten bestehen hinsichtlich der Entwicklung der artenreichen Wiesen ächen G212,
+     der langfristigen Gehölzentwicklung B112 sowie der standörtlichen Eignung für den feuchten Saum
+     K123.
+
+                                                                                        Seite 37 von 40
+fl
+                   fl
+                                                         fi
+                                                                             fl
+          UMWELTBERICHT
+          GEMEINDE ALDERSBACH
+          „SCHWAIG X“
+          Bebauungsplan m. Int. GOP
+
+          Die Entwicklung der Maßnahmen wird entsprechend Anlage 1 zum Umweltbericht überwacht.
+          Werden die angestrebten Entwicklungsziele nicht erreicht, sind geeignete Nachbesserungen
+          vorzusehen.
+
+
+
+
+             9.2. Allgemein verständliche Zusammenfassung
+
+          Mit dem Bebauungsplan „Schwaig X“ sollen in der Gemeinde Aldersbach die planungsrechtlichen
+          Voraussetzungen für die Entwicklung eines neuen Allgemeinen Wohngebiets geschaffen werden.
+
+          Das Plangebiet liegt am westlichen Ortsrand von Aldersbach und schließt unmittelbar an bestehende
+          Siedlungs- und Erschließungsstrukturen an. Der räumliche Geltungsbereich umfasst 34.654 m².
+
+          Die bisher überwiegend intensiv landwirtschaftlich genutzten Acker ächen werden künftig teilweise
+          durch Wohngebäude, Erschließungsanlagen und sonstige bauliche Einrichtungen in Anspruch
+          genommen.
+
+          Hierdurch entstehen insbesondere Beeinträchtigungen der Schutzgüter Boden, Fläche, Wasser, Arten
+          und Lebensräume sowie Landschaftsbild.
+
+          Die erheblichsten Auswirkungen ergeben sich aus der dauerhaften Überbauung und Versiegelung
+          bisher unbebauter Flächen und dem damit verbundenen Verlust natürlicher Bodenfunktionen.
+          Zur Vermeidung und Verringerung dieser Auswirkungen sieht der Bebauungsplan eine kompakte
+          Erschließungs- und Bebauungsstruktur, wasserdurchlässige Beläge, öffentliche und private
+          Grün ächen sowie verbindliche Baump anzungen vor.
+
+          Das anfallende Niederschlagswasser wird über eine begrünte Rückhalte- und Versickerungsmulde
+          bewirtschaftet. Die Mulde und die öffentlichen Grün ächen bleiben Bestandteil des grünordnerischen
+          Gesamtkonzepts, werden jedoch nicht als eigenständige naturschutzrechtliche Ausgleichs ächen
+          angerechnet.
+
+          Die aktualisierte Eingriffs äche beträgt insgesamt 30.665,96 m². Unter Berücksichtigung des mit der
+          Unteren Naturschutzbehörde abgestimmten Planungsfaktors von 20 % ergibt sich ein
+          naturschutzrechtlicher Kompensationsbedarf von 19.626,22 Wertpunkten.
+
+          Ein Teil des erforderlichen Ausgleichs wird innerhalb des Baugebiets auf der 843 m² großen
+          Ausgleichs äche A1 erbracht. Hier wird bisherige Acker äche zu artenreichem Extensivgrünland
+          entwickelt.
+
+          Der verbleibende Kompensationsbedarf wird durch eine externe Ausgleichs äche entlang eines
+          Grabens III. Ordnung gedeckt.
+
+
+
+
+                                                                                               Seite 38 von 40
+fl
+     fl
+                      fl
+                                      fl
+                                                fl
+                                                        fl
+                                                                 fl
+                                                                            fl
+                                                                                          fl
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+Die externe Maßnahmen äche umfasst insgesamt 2.864 m² und be ndet sich außerhalb des
+Geltungsbereichs des Bebauungsplans.
+
+Vorgesehen sind die Entwicklung einer mesophilen Hecke auf 673 m², eines feuchten Saums auf 191
+m² sowie artenreichen Extensivgrünlands auf 2.000 m².
+
+Durch die Verbindung zweier vorhandener Gehölzstrukturen und die Extensivierung des angrenzenden
+Grünlands sollen zusätzliche Lebensräume geschaffen und der örtliche Biotopverbund verbessert
+werden.
+
+Die vorgesehene externe Ausgleichsmaßnahme erbringt auf Grundlage der angesetzten Ausgangs-
+und Zielbiotoptypen rechnerisch 15.475 Wertpunkte. Zusammen mit dem internen Ausgleich ergibt
+sich eine rechnerische Überdeckung des Kompensationsbedarfs um 906,78 Wertpunkte.
+
+Die abschließende Anerkennung setzt die Bestätigung des Ausgangszustands, die Erreichbarkeit der
+Entwicklungsziele sowie die dauerhafte rechtliche Sicherung der Maßnahmen voraus.
+
+Die vorgesehenen Maßnahmen zur Vermeidung und Verringerung begrenzen die
+Umweltauswirkungen der geplanten Wohnbebauung. Der dauerhafte Verlust natürlicher
+Bodenfunktionen und landwirtschaftlich genutzter Flächen kann dadurch jedoch nicht vollständig
+vermieden werden.
+
+Nach den bisher vorliegenden artenschutzfachlichen Erkenntnissen sind bei Beachtung der
+erforderlichen Vermeidungsmaßnahmen keine artenschutzrechtlichen Verbotstatbestände zu
+erwarten. Die abschließende Bewertung setzt eine vollständige Dokumentation der zugrunde
+liegenden Erfassungen voraus.
+
+Insgesamt können die unvermeidbaren Eingriffe in Natur und Landschaft bei fachgerechter
+Umsetzung, abschließender Anerkennung und dauerhafter Sicherung der vorgesehenen
+Ausgleichsmaßnahmen naturschutzrechtlich kompensiert werden.
+
+Die verbleibenden Umweltauswirkungen sind im Rahmen der bauleitplanerischen Abwägung zu
+berücksichtigen.
+
+
+
+
+                                                                                  Seite 39 von 40
+             fl
+                                                          fi
+UMWELTBERICHT
+GEMEINDE ALDERSBACH
+„SCHWAIG X“
+Bebauungsplan m. Int. GOP
+
+
+
+
+Erstellt:
+Eichendorf, 23.11.2026
+
+
+
+
+Achim Ruhland
+Landschaftsarchitekt, Stadtplaner
+Joseph-von-Eichendorff Str. 37
+94428 Eichendorf
+Tel.: 0151 / 124 087 13
+e-mail: info@ar-land.de
+
+
+
+
+                                    Seite 40 von 40
+

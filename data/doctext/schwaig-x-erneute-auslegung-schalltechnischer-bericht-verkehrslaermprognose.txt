@@ -1,0 +1,1253 @@
+                      Schalltechnischer Bericht
+                                  Nr. S2608090
+Verkehrslärmprognose an der Abt-Zanker-Straße in Aldersbach
+
+
+                                  Osterhofen, den 22.10.2026
+                                           Schalltechnischer Bericht
+                                                 Nr. S2608090
+
+
+
+
+    Auftraggeber:                    Gemeinde Aldersbach
+                                     Klosterplatz 1
+                                     94501 Aldersbach
+
+
+
+
+                                 Name:                                                      Unterschrift:
+
+
+      Ersteller:                 Alexandra Kreuzer
+                                 B. Eng. Ressourcen- und Umweltmanagement
+
+
+
+
+    Dieser Bericht umfasst 9 Textseiten und 4 Anlagen.
+    Die Veröffentlichung, auch auszugsweise, ist ohne unsere Zustimmung nicht zulässig.
+
+
+
+
+GEOPLAN GmbH                       VR-Bank Ostbayern-Mitte eG, DE55 7429 0000 0006 1075 40, GENODEF1SR1       Geschäftsführer: Rainer Gebel,
+Donau-Gewerbepark 5                     VR-Bank Vilshofen, DE64 7406 2490 0007 7436 45, GENODEF1VIR            Uli Weidinger, Tobias Kufner
+94486 Osterhofen
+Tel. 0 9932 / 95 44 0                 Gerichtsstand Deggendorf HRB Nr.: 1471 | USt-IdNr.: DE 162 493 294                  Weitere Standorte:
+info@geoplan-online.de                Zerti ziert nach DIN EN ISO 14001:2015 und DIN EN ISO 9001:2015       Burgkirchen a.d. Alz, Regensburg
+Schalltechnischer Bericht Nr. S2608090
+Verkehrslärmprognose an der Abt-Zanker-Straße in Aldersbach
+
+
+
+
+Inhaltsverzeichnis
+
+
+Abbildungsverzeichnis .................................................................................................. II
+Tabellenverzeichnis ...................................................................................................... II
+Änderungshistorie ......................................................................................................... II
+Anlagen ........................................................................................................................ II
+1.     Vorgang ................................................................................................................. 1
+     1.1     Allgemein ........................................................................................................ 1
+     1.2     Örtliche Situation ............................................................................................ 1
+2.     Grundlagen für die Ermittlung und Beurteilung der Immissionen ............................ 1
+     2.1     Zugrunde gelegte Normen und Richtlinien ...................................................... 1
+     2.2     Planunterlagen und Ausgangsdaten ............................................................... 2
+     2.3     Maßgebliche Immissionsorte .......................................................................... 2
+     2.4     Immissionsrichtwerte ...................................................................................... 4
+     2.5     Beurteilungszeitraum ...................................................................................... 5
+     2.6     Hindernisse und Höhen .................................................................................. 5
+3.     Berechnungsgrundlagen ........................................................................................ 5
+     3.1     Verkehrslärm Bestandssituation ..................................................................... 6
+     3.2     Verkehrslärm Prognose .................................................................................. 6
+4.     Ergebnisse............................................................................................................. 7
+     4.1     Verkehrslärm Bestandssituation ..................................................................... 7
+     4.2     Verkehrslärm Prognose .................................................................................. 8
+5.     Fazit Ergebnisse .................................................................................................... 8
+6.     Zusammenfassung ................................................................................................ 9
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -I-                                   94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Abbildungsverzeichnis
+Abbildung 2-1: Lageplan mit Kennzeichnung der Immissionsorte - Verkehrslärm                                             3
+
+
+Tabellenverzeichnis
+Tabelle 2-1 Planunterlagen, Dokumente ....................................................................... 2
+Tabelle 2-2: Übersicht über die Einstufung der Schutzbedürftigkeit der Immissionsorte 3
+Tabelle 2-3: Orientierungswerte DIN 18005 /13/ - Öffentlicher Verkehrslärm ................ 4
+Tabelle 2-4: Immissionsgrenzwerte 16. BImSchV /66/ .................................................. 4
+Tabelle 3-1: Verkehrszahlen Abt-Zanker-Straße (Stand 2026) ...................................... 6
+Tabelle 3-2: Verkehrszahlen Abt-Zanker-Straße (Prognose)......................................... 6
+Tabelle 4-1: Beurteilungspegel Lr,A je Immissionsorte – Verkehrslärm
+    Bestandssituation .................................................................................................. 7
+Tabelle 4-2: Beurteilungspegel Lr,A je Immissionsorte – Verkehrslärm Prognose ......... 8
+
+
+Änderungshistorie
+ Bezeichnung                             Beschreibung                              Datum
+ Nr. S2608090                            Initiale Erstellung                       22.10.2026
+
+
+Anlagen
+Anlage 1:           Übersichtslageplan
+Anlage 2:           Lagepläne
+Anlage 3:           Ergebnistabelle
+Anlage 4:           Eingabedaten
+Schalltechnischer Bericht Nr. S2608090
+Verkehrslärmprognose an der Abt-Zanker-Straße in Aldersbach
+
+
+
+
+1.           Vorgang
+
+1.1      Allgemein
+Die Gemeinde Aldersbach beabsichtig die Ausweisung des Bebauungsplanes „Schwaig
+X“ im Westen von Aldersbach, Landkreis Passau, Regierungsbezirk Niederbayern.
+
+Die Zufahrt zum geplanten Wohngebiet soll dabei über die Abt-Zanker-Straße, welche
+sich im Osten der Planfläche befindet, erfolgen. Aufgrund von Bedenken einer möglichen
+Erhöhung des Straßenlärms durch die zukünftigen Anlieger und deren Fahrbewegungen
+wurde das Ingenieurbüro GEOPLAN GmbH mit einer schalltechnischen Berechnung
+beauftragt.
+
+Im vorliegenden Bericht werden sowohl die derzeitige Lärmsituation aufgrund des
+Straßenverkehrs als auch die zu erwartende Lärmsituation aufgrund des höheren
+Verkehrsaufkommens durch die zukünftigen Anwohner aufgezeigt und beurteilt.
+
+
+1.2      Örtliche Situation
+Die Planfläche befindet sich im Westen von Aldersbach. Die Abt-Zanker-Straße verläuft
+östlich davon.
+
+
+
+2.           Grundlagen für die Ermittlung und Beurteilung der
+              Immissionen
+
+2.1      Zugrunde gelegte Normen und Richtlinien
+Bei der Ausarbeitung des schalltechnischen Berichts wurden die folgenden Unterlagen
+verwendet:
+
+/0/        Gesetz zum Schutz vor schädlichen Umwelteinwirkungen durch
+           Luftverunreinigungen, Geräusche, Erschütterungen und ähnliche Vorgänge
+           (Bundes-Immissionsschutzgesetz – BImSchG) in der Fassung der
+           Bekanntmachung vom 17. Mai 2013 (BGB1. I S. 1274), zuletzt geändert durch
+           Art. 3 G vom 18. Juli 2017 (BGB1. I S. 2771, 2773)
+
+/2/        DIN 4109-1: Schallschutz im Hochbau – Teil 1: Mindestanforderungen, Stand
+           Januar 2018
+
+/9/        DIN ISO 9613-2: Akustik – Dämpfung des Schalls bei der Ausbreitung im Freien,
+           Teil 2: Allgemeines Berechnungsverfahren, Stand Oktober 1999
+
+/13/       DIN 18005-1: Schallschutz im Städtebau, Teil 1: Grundlagen und Hinweise für
+           die Planung, Stand Juli 2002
+
+/26/       RLS-19: Richtlinien für den Lärmschutz an Straßen, Forschungsgesellschaft für
+           Straßen- und Verkehrswesen, Stand 2019
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -1-                                   94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2608090
+Verkehrslärmprognose an der Abt-Zanker-Straße in Aldersbach
+
+
+
+
+/66/       16. BImSchV: Sechzehnte Verordnung zur Durchführung des Bundes-
+           Immissionsschutzgesetzes, Verkehrslärmschutzverordnung, Stand 04.
+           November 2020
+
+
+2.2      Planunterlagen und Ausgangsdaten
+Für die Erstellung des vorliegenden Berichts wurden folgende Daten und Unterlagen zur
+Verfügung gestellt:
+
+Tabelle 2-1 Planunterlagen, Dokumente
+              Bezeichnung                                       Ersteller                    Maßstab               Datum
+           Ausschnitt
+                                                      Gemeinde Aldersbach                    1:10.000                   -
+      Flächennutzungsplan
+   Bebauungsplan „Schwaig X“                            Arc Architekten
+                                                                                              1:1.000           02.09.2026
+      Aldersbach – Entwurf                             Partnerschaft mbB
+                                                     Stelzenberger, Scholz
+                                                           & Partner
+         Lageplan Straßenbau                                                                   1:500            23.09.2026
+                                                     Partnerschaftsgesellsc
+                                                            haft mbB
+    Verkehrsuntersuchung zum                            GEO.VER.S.UM
+  Bebauungsplan „Schwaig X“ in                       Planungsgemeinschaft                          -            31.08.2026
+    der Gemeinde Aldersbach                             Pressler&Geiler
+        IMMI Datei (*.IPR):
+  „Verkehrslärmprognose an der                           GEOPLAN GmbH                              -            22.10.2026
+     Abt-Zanker-Straße_001“
+
+
+2.3      Maßgebliche Immissionsorte
+Maßgebliche     Immissionsorte      liegen                                 gemäß             der          16.          BImSchV
+(Verkehrslärmschutzverordnung) /66/
+
+           in Höhe der Geschossdecke (0,2 m über der Fensteroberkante) auf der Fassade
+           der zu schützenden Räume
+
+           bei Außenwohnbereichen 2 m über der Mitte der als Außenwohnbereich
+           genutzten Fläche.
+
+Als schutzbedürftige Räume im Sinne der DIN 4109-1 /2/ zählen
+    · Wohnräume, einschließlich Wohndielen, Wohnküchen;
+    · Schlafräume, einschließlich Übernachtungsräumen in Beherbergungsstätten;
+    · Bettenräume in Krankenhäuser und Sanatorien;
+    · Unterrichtsräume in Schulen, Hochschulen und ähnlichen Einrichtungen;
+    · Büroräume;
+    · Praxisräume, Sitzungsräume und ähnliche Arbeitsräume.
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -2-                                   94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2608090
+Verkehrslärmprognose an der Abt-Zanker-Straße in Aldersbach
+
+
+
+
+Für die schalltechnische Berechnung sind die folgenden Immissionsorte als maßgeblich
+zu betrachten:
+
+
+
+
+           Abbildung 2-1: Lageplan mit Kennzeichnung der Immissionsorte - Verkehrslärm
+
+Gemäß den vorliegenden Unterlagen kann die Schutzwürdigkeit der Immissionsorte wie
+folgt eingestuft werden:
+
+Tabelle 2-2: Übersicht über die Einstufung der Schutzbedürftigkeit der Immissionsorte
+  Immissionsort                 rechtl. Grundlage                    Grundstück                          Einstufung
+                                                                    Fl.-Nr. 312/2,                       Kern-, Dorf-,
+          IO 1               Flächennutzungsplan
+                                                                   Gmkg. Aldersbach                    Mischgebiet (MI)
+                                                                    Fl.-Nr. 312/6,                       Kern-, Dorf-,
+          IO 2               Flächennutzungsplan
+                                                                   Gmkg. Aldersbach                    Mischgebiet (MI)
+                                                                    Fl.-Nr. 312/1,                       Kern-, Dorf-,
+          IO 3               Flächennutzungsplan
+                                                                   Gmkg. Aldersbach                    Mischgebiet (MI)
+                                                                     Fl.-Nr. 299,                        Kern-, Dorf-,
+          IO 4               Flächennutzungsplan
+                                                                   Gmkg. Aldersbach                    Mischgebiet (MI)
+                                                                     Fl.-Nr. 301,                        Kern-, Dorf-,
+          IO 5               Flächennutzungsplan
+                                                                   Gmkg. Aldersbach                    Mischgebiet (MI)
+                                                                     Fl.-Nr. 305,                        Kern-, Dorf-,
+          IO 6               Flächennutzungsplan
+                                                                   Gmkg. Aldersbach                    Mischgebiet (MI)
+                                                                     Fl.-Nr. 307,                        Kern-, Dorf-,
+          IO 7               Flächennutzungsplan
+                                                                   Gmkg. Aldersbach                    Mischgebiet (MI)
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -3-                                   94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2608090
+Verkehrslärmprognose an der Abt-Zanker-Straße in Aldersbach
+
+
+
+
+2.4      Immissionsrichtwerte
+Im Beiblatt 1 zu Teil 1 der DIN 18005 /13/ werden die in der nachfolgenden Tabelle
+aufgeführten Orientierungswerte genannt, welche nach geltendem und praktizierendem
+Bauplanungsrecht an den maßgeblichen Immissionsorten im Freien eingehalten, bzw.
+unterschritten werden sollen. Somit können schädliche Umwelteinwirkungen durch Lärm
+vorgebeugt und die mit der Eigenart des Baugebietes verbundenen Erwartungen auf
+angemessenen Schutz vor Lärmbelästigungen erfüllt werden.
+
+Tabelle 2-3: Orientierungswerte DIN 18005 /13/ - Öffentlicher Verkehrslärm
+   Orientierungswerte OW der DIN 18005 /13/– öffentlicher Verkehrslärm [dB(A)]
+         Zeitraum            WR            WA             MI           GE
+   Tag (6.00 – 22.00 Uhr)    50            55             60            65
+    Nacht (22.00 – 6.00
+                             40            45             50            55
+            Uhr)
+WR:        reines Wohngebiet                                      MI:        Kern-, Dorf-, Mischgebiet
+WA:        allgemeines Wohngebiet                                 GE:        Gewerbegebiet
+
+Beim Bau und bei der wesentlichen Änderung von Verkehrswegen ist die
+Verkehrslärmschutzverordnung (16. BImSchV) /66/ mit den darin festgelegten
+Immissionsgrenzwerten (IGW) als rechtsverbindlich zu beachten. Diese Grenzwerte
+liegen in der Regel um 4 dB(A) höher als die für die jeweilige Nutzungsart
+anzustrebenden Orientierungswerte (OW) für öffentlichen Verkehrslärm des Beiblattes 1
+zu Teil 1 der DIN 18005 /13/.
+
+Sind im Falle eines Heranrückens schutzbedürftiger Nutzungen an bestehende
+Verkehrswege in der Bauleitplanung Überschreitungen der anzustrebenden
+Orientierungswerte nicht zu vermeiden, so werden die Immissionsgrenzwerte der
+16. BImSchV /66/ oftmals als Abwägungsspielraum interpretiert und verwendet.
+Innerhalb dessen kann ein Planungsträger nach Ausschöpfung sinnvoll möglicher und
+verhältnismäßiger aktiver und/oder passiver Lärmschutzmaßnahmen die vorgesehene
+Nutzung realisieren, ohne die Rechtssicherheit der Planung infrage zu stellen.
+
+Tabelle 2-4: Immissionsgrenzwerte 16. BImSchV /66/
+              Immissionsgrenzwerte IGW der 16. BImSchV /66/ [dB(A)]
+         Zeitraum            WR            WA           MI                                                            GE
+   Tag (6.00 – 22.00 Uhr)     54           59           64                                                            69
+    Nacht (22.00 – 6.00
+                              44           49           54                                                             59
+            Uhr)
+WR:        reines Wohngebiet                                      MI:        Kern-, Dorf-, Mischgebiet
+WA:        allgemeines Wohngebiet                                 GE:        Gewerbegebiet
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -4-                                   94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2608090
+Verkehrslärmprognose an der Abt-Zanker-Straße in Aldersbach
+
+
+
+
+2.5      Beurteilungszeitraum
+Tag
+Der Beurteilungszeitraum Tag erstreckt sich nach DIN 18005 /13/ von 6.00 Uhr bis 22.00
+Uhr.
+
+Nacht
+Der Beurteilungszeitraum Nacht erstreckt sich nach DIN 18005 /13/ von 22.00 Uhr bis
+6.00 Uhr.
+
+
+2.6      Hindernisse und Höhen
+Die auf dem Ausbreitungsweg des Schalls vorhandenen Hindernisse (Lärmschutzwall/-
+wand, Gebäude) sowie Geländehöhen (DGM-Daten des Bayer. Vermessungsamtes)
+wurden rechnerisch berücksichtigt. Bestehende Gebäude wurden, falls relevant, mit in
+die Berechnung aufgenommen. Reflexionen erster Ordnung an Baukörpern wurden bei
+der Berechnung mit einem Absorptionsverlust von 1 dB(A) berücksichtigt (glatte,
+unstrukturierte Wand).
+
+Gemäß 16. BImSchV (Verkehrslärmschutzverordnung) werden für Immissionsorte an
+Gebäuden die Reflexionen an der zugehörigen Fassade nicht berücksichtigt.
+
+
+3.             Berechnungsgrundlagen
+
+Die Durchführung der Schallausbreitungsberechnung erfolgt EDV-gestützt durch die
+Lärm-Software IMMI (Version 2025, Release 20260518) der Firma Wölfel nach dem A-
+bewerteten Prognoseverfahren der DIN ISO 9613-2 /9/.
+
+Die Parameter zur Bestimmung der Luftabsorption Aatm wurden auf eine Temperatur von
+10°C und eine relative Luftfeuchte von 70 % abgestimmt.
+
+Zur Berechnung der meteorologischen Korrektur Cmet wurde ein Faktor von C0 = 2 dB
+berücksichtigt.
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -5-                                   94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2608090
+Verkehrslärmprognose an der Abt-Zanker-Straße in Aldersbach
+
+
+
+
+3.1      Verkehrslärm Bestandssituation
+Zur Berechnung der Bestandsituation wurden die zu verwendenden Verkehrszahlen der
+Verkehrsuntersuchung zum Bebauungsplan „Schwaig X“ entnommen.
+
+Tabelle 3-1: Verkehrszahlen Abt-Zanker-Straße (Stand 2026)
+                Bezeichnung                                     DTV                           SV                         v
+      Abt-Zanker-Straße südlich
+                                                                1736                          2,2                       50
+          Pörndorfer Straße
+      Abt-Zanker-Straße nördlich
+                                                                1690                          2,2                       50
+        Schwaighofer Straße
+      Abt-Zanker-Straße südlich
+                                                                 843                          2,2                       50
+        Schwaighofer Straße
+DTV: Durchschnittliche tägliche Verkehrsrate in Kfz/24h
+SV: Schwerverkehrsanteil in %
+v: Geschwindigkeit in km/h
+
+Die Abt-Zanker-Straße ist verkehrsrechtlich derzeit im Bereich der Planfläche als
+Gemeindestraße eingestuft. Zudem befindet sich auf höhe der zukünftigen
+Erschließungsstraße zum Wohngebiet eine Bodenschwelle, welche gemäß RLS-19
+rechnerisch jedoch nicht zu berücksichtigen ist.
+Als Deckschicht kann von „nicht geriffelten Gussasphalt“ ausgegangen werden.
+
+
+3.2      Verkehrslärm Prognose
+Für die Berechnung des Verkehrslärms unter Berücksichtigung der zukünftigen
+Bewohner des Wohngebietes „Schwaig X“ wurden die Verkehrszahlen ebenfalls der
+Verkehrsuntersuchung zum Bebauungsplan „Schwaig X“ entnommen.
+
+Tabelle 3-2: Verkehrszahlen Abt-Zanker-Straße (Prognose)
+                Bezeichnung                                     DTV                           SV                         v
+      Abt-Zanker-Straße südlich
+                                                                1862                          2,2                       30
+          Pörndorfer Straße
+      Abt-Zanker-Straße nördlich
+                                                                1575                          2,2                       30
+        Schwaighofer Straße
+      Abt-Zanker-Straße südlich
+                                                                 800                          2,2                       30
+        Schwaighofer Straße
+DTV: Durchschnittliche tägliche Verkehrsrate in Kfz/24h
+SV: Schwerverkehrsanteil in %
+v: Geschwindigkeit in km/h
+
+Verkehrsplanerisch wird die Abt-Zanker-Straße gem. Verkehrsuntersuchung als
+Dörfliche Hauptstraße eingestuft. Die Bodenschwelle soll entfernt, sowie für den
+relevanten Bereich eine Tempo-30-Zone ausgewiesen werden. Als Deckschicht sind
+„Asphaltbetone“ vorgesehen.
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -6-                                   94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2608090
+Verkehrslärmprognose an der Abt-Zanker-Straße in Aldersbach
+
+
+
+
+4.           Ergebnisse
+
+4.1      Verkehrslärm Bestandssituation
+An den Immissionsorten IO ergeben sich aufgrund der Bestandssituation folgende
+Beurteilungspegel Lr,A:
+
+Tabelle 4-1: Beurteilungspegel Lr,A je Immissionsorte – Verkehrslärm Bestandssituation
+                                          Tag (6h – 22h)                                 Nacht (22h – 6h)
+                                OW             IGW                   Lr,A            OW        IGW        Lr,A
+                                DIN             16.                                  DIN        16.
+ Immissionsort
+                               18005        BImSchV                                 18005   BImSchV
+
+                              /dB(A)             /dB(A)            /dB(A)           /dB(A)            /dB(A)            /dB(A)
+       IO 1 EG                  60                 64               58,0              50                54               50,4*
+      IO 1 OG 1                 60                 64               58,2              50                54               50,6*
+       IO 2 EG                  60                 64               58,6              50                54               51,0*
+      IO 2 OG 1                 60                 64               59,0              50                54               51,4*
+      IO 3 OG 1                 60                 64               55,9              50                54               48,3
+       IO 4 EG                  60                 64               60,3*             50                54               52,7*
+      IO 4 OG 1                 60                 64               60,4*             50                54               52,8*
+       IO 5 EG                  60                 64               61,1*             50                54               53,5*
+       IO 6 EG                  60                 64               61,5*             50                54               53,9*
+      IO 6 OG 1                 60                 64               61,1*             50                54               53,5*
+      IO 7 OG 1                 60                 64               63,1*             50                54              55,5**
+ *Überschreitung der Orientierungswerte für Verkehrslärm gem. DIN 18005
+ **Überschreitungen der Grenzwerte nach der 16. BImSchV
+
+Zur Tagzeit wird der Orientierungswert gem. DIN 18005 an den Immissionsorten IO 4
+bis IO 7 um bis zu 3,1 dB überschritten. An allen anderen Immissionsorten kann der
+Orientierungswert zur Tagzeit eingehalten werden. Der Grenzwert der 16. BImSchV
+wird an allen Immissionsorten tags unterschritten.
+
+Nachts wird der Orientierungswert an allen Immissionsorten um bis zu 5,5 dB
+überschritten. Lediglich am Immissionsort IO 3 OG 1 kann der Orientierungswert
+eingehalten werden. Der Grenzwert der 16. BImSchV kann an allen Immissionsorten
+zur Nachtzeit eingehalten werden. Lediglich am Immissionsort IO 7 OG 1 wird der
+Grenzwert um 1,5 dB überschritten.
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -7-                                   94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2608090
+Verkehrslärmprognose an der Abt-Zanker-Straße in Aldersbach
+
+
+
+
+4.2      Verkehrslärm Prognose
+An den Immissionsorten IO ergeben sich aufgrund der Prognose folgende
+Beurteilungspegel Lr,A:
+
+Tabelle 4-2: Beurteilungspegel Lr,A je Immissionsorte – Verkehrslärm Prognose
+                                          Tag (6h – 22h)                                 Nacht (22h – 6h)
+                                OW             IGW                   Lr,A            OW        IGW        Lr,A
+                                DIN             16.                                  DIN        16.
+ Immissionsort
+                               18005        BImSchV                                 18005   BImSchV
+
+                              /dB(A)             /dB(A)            /dB(A)           /dB(A)            /dB(A)            /dB(A)
+       IO 1 EG                  60                 64               52,7              50                54               45,1
+      IO 1 OG 1                 60                 64               52,9              50                54               45,3
+       IO 2 EG                  60                 64               53,3              50                54               45,7
+      IO 2 OG 1                 60                 64               53,7              50                54               46,1
+      IO 3 OG 1                 60                 64               50,5              50                54               42,9
+       IO 4 EG                  60                 64               55,0              50                54               47,5
+      IO 4 OG 1                 60                 64               55,2              50                54               47,6
+       IO 5 EG                  60                 64               55,3              50                54               47,7
+       IO 6 EG                  60                 64               55,7              50                54               48,1
+      IO 6 OG 1                 60                 64               55,3              50                54               47,7
+      IO 7 OG 1                 60                 64               57,2              50                54               49,6
+ *Überschreitung der Orientierungswerte für Verkehrslärm gem. DIN 18005
+ **Überschreitungen der Grenzwerte nach der 16. BImSchV
+
+An allen Immissionsorten werden sowohl die Orientierungswerte gem. DIN 18005 als
+auch die Grenzwerte der 16. BImSchV zur Tag- und Nachtzeit eingehalten, bzw.
+unterschritten.
+
+
+
+5.           Fazit Ergebnisse
+Trotz der geringfügigen Erhöhung des Verkehrsaufkommens durch das geplante
+Wohngebiet sinkt die Lärmbelastung für die bestehenden Anwohner. Ausschlaggebend
+hierfür ist zum einen die neue Deckschicht der Straße und zum anderen die Reduzierung
+der Höchstgeschwindigkeit auf 30 km/h.
+
+Aus schalltechnischer Sicht kann somit eine Verschlechterung für die Anwohner
+ausgeschlossen werden.
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -8-                                   94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2608090
+Verkehrslärmprognose an der Abt-Zanker-Straße in Aldersbach
+
+
+
+
+6.           Zusammenfassung
+Die Gemeinde Aldersbach beabsichtig die Ausweisung des Bebauungsplanes „Schwaig
+X“ im Westen von Aldersbach, Landkreis Passau, Regierungsbezirk Niederbayern.
+
+Die Zufahrt zum geplanten Wohngebiet soll dabei über die Abt-Zanker-Straße, welche
+sich im Osten der Planfläche befindet, erfolgen. Aufgrund von Bedenken einer möglichen
+Erhöhung des Straßenlärms durch die zukünftigen Anlieger und deren Fahrbewegungen
+wurde das Ingenieurbüro GEOPLAN GmbH mit einer schalltechnischen Berechnung
+beauftragt.
+
+Dieses schalltechnische Gutachten basiert auf den derzeit vorhandenen Unterlagen und
+Informationen. Bei Änderungen ist der Berichtersteller hinzuzuziehen, da sich aufgrund
+von Abweichungen andere Resultate ergeben können.
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -9-                                   94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Anlage 1
+                                            #_
+
+
+
+
+                                            Lage des Untersuchungsgebiets
+
+
+                      Verkehrslärmprognose an der Abt-Zanker-Straße in Aldersbach
+Auftraggeber:
+
+
+
+
+                                          Übersichtsplan
+  Gemeinde Aldersbach
+
+Bearbeitung:
+
+                 AK
+Datum:                                                                             Anlage:
+
+         22.10.2026                                    Donau-Gewerbepark 5                        1
+Maßstab:                                                                           Blatt :
+                                                       94486 Osterhofen
+           1 : 25.000                                  Tel.: +49 (0)9932 9544-0                   1
+Kartenvorlage:                                         Fax.: +49 (0)9932 9544-77   Projekt-Nr.:
+
+         BayernAtlas                                                                         S2608090
+Anlage 2
+               Verkehrslärmprognose an der Abt-Zanker-Straße in
+                                 Aldersbach
+                         800650         800700      800750     800800                800850                           800900
+                                                                                    312/2
+           Lageplan [ Variante 0 ]
+                                                                                                             306
+                                                                                                                                                GEOPLAN GmbH
+                                                                                           IO 1                                               Donau-Gewerbepark 5
+
+
+
+
+                                                                                            2
+                                                                                                                                                94486 Osterhofen
+                                                                          312/6
+
+
+
+
+                                                                                                                                    5389850
+ 5389850
+
+
+
+
+                                                                                  IO 2
+                                                                                                              IO 4
+
+
+
+
+                                                                                   4
+                                                                                                                                              Legende
+
+
+
+
+                                                                                                         3
+
+
+
+
+                                                                                                                               3a
+                                                                                                                                                  Hilfslinie
+                                                                                   312/1                             299       299/1              Höhenpunkt
+                                                                                                                                                  Immissionspunkt
+                                                                             IO 3                                                                 Gebäude
+
+
+
+
+                                                                                  6
+                                                                                                                                                  Straße /RLS-19
+
+
+
+
+                                                                                                                                    5389800
+ 5389800
+
+
+
+
+                                                                                                   IO 5
+
+
+
+
+                                                                                                7
+                                                                                                              301
+
+
+
+
+                                                                                                                                    5389750
+ 5389750
+
+
+
+
+                                                                                                  IO 6        305
+
+
+
+
+                                                                                            9
+
+
+                                                                                                         9a
+                                                                                            305/5
+
+                                                                                            IO 7
+
+
+
+
+                                                                                           11
+                                                                                               307
+
+
+
+
+                                                                                                                                    5389700
+ 5389700
+
+
+
+
+                                                             311/37
+
+                                                                      2
+
+
+           0                 M 1:1500       100 m
+
+                         800650         800700      800750     800800                  800850                         800900
+
+
+IMMI 2025/2c
+Anlage 3
+Firma         GEOPLAN GmbH
+Bearbeiter    Alexandra Kreuzer
+Projekt       S2608090
+
+
+Kurze Liste                               Punktberechnung
+Immissionsberechnung                      Beurteilung nach 16. BImSchV (2021)
+Bestandssituation                         Einstellung: Kopie von "Referenzeinstellung"
+                                               Tag (6h-22h)             Nacht (22h-6h)
+                                                 IRW          L r,A       IRW            L r,A
+                                                  /dB          /dB         /dB            /dB
+IPkt001       IO 1 EG                            64.0         58.0        54.0           50.4
+IPkt002       IO 1 OG 1                          64.0         58.2        54.0           50.6
+IPkt003       IO 2 EG                            64.0         58.6        54.0           51.0
+IPkt004       IO 2 OG 1                          64.0         59.0        54.0           51.4
+IPkt005       IO 3 OG 1                          64.0         55.9        54.0           48.3
+IPkt006       IO 4 EG                            64.0         60.3        54.0           52.7
+IPkt007       IO 4 OG 1                          64.0         60.4        54.0           52.8
+IPkt008       IO 5 EG                            64.0         61.1        54.0           53.5
+IPkt009       IO 6 EG                            64.0         61.5        54.0           53.9
+IPkt010       IO 6 OG 1                          64.0         61.1        54.0           53.5
+IPkt011       IO 7 OG 1                          64.0         63.1        54.0           55.5
+
+
+
+
+IMMI 2025 M:\IMMI_Daten\2026\S2608090\Verkehrslärmprognose an der Abt-Zanker-Straße_001.IPR      Seite   1
+Firma         GEOPLAN GmbH
+Bearbeiter    Alexandra Kreuzer
+Projekt       S2608090
+
+
+Kurze Liste                               Punktberechnung
+Immissionsberechnung                      Beurteilung nach 16. BImSchV (2021)
+Prognose                                  Einstellung: Kopie von "Referenzeinstellung"
+                                               Tag (6h-22h)             Nacht (22h-6h)
+                                                 IRW          L r,A       IRW            L r,A
+                                                  /dB          /dB         /dB            /dB
+IPkt001       IO 1 EG                            64.0         52.7        54.0           45.1
+IPkt002       IO 1 OG 1                          64.0         52.9        54.0           45.3
+IPkt003       IO 2 EG                            64.0         53.3        54.0           45.7
+IPkt004       IO 2 OG 1                          64.0         53.7        54.0           46.1
+IPkt005       IO 3 OG 1                          64.0         50.5        54.0           42.9
+IPkt006       IO 4 EG                            64.0         55.0        54.0           47.5
+IPkt007       IO 4 OG 1                          64.0         55.2        54.0           47.6
+IPkt008       IO 5 EG                            64.0         55.3        54.0           47.7
+IPkt009       IO 6 EG                            64.0         55.7        54.0           48.1
+IPkt010       IO 6 OG 1                          64.0         55.3        54.0           47.7
+IPkt011       IO 7 OG 1                          64.0         57.2        54.0           49.6
+
+
+
+
+IMMI 2025 M:\IMMI_Daten\2026\S2608090\Verkehrslärmprognose an der Abt-Zanker-Straße_001.IPR      Seite   1
+Anlage 4
+Firma                 GEOPLAN GmbH
+Bearbeiter            Alexandra Kreuzer
+Projekt               S2608090
+
+
+Projekt | Eigenschaften
+Prognosetyp:                             Lärm
+Prognoseart:                             Lärm (nationale Normen)
+Beurteilung nach:                        16. BImSchV (2021)
+Projekt-Notizen
+
+
+Arbeitsbereich
+Koordinatensystem:                       UTM (Streifenbreite 6°), nördliche Hemisphäre
+Koordinatendatum:                        WGS84 (Weltweit GPS), geozentrisch
+Meridianstreifen:                        32
+                                                                      von ...                                   bis ...                       Ausdehnung                             Fläche
+                                 x /m                            800520.00                                801280.00                               760.00                         0.30 km²
+                                 y /m                          5389560.00                                5389950.00                               390.00
+                                 z /m                                 -20.00                                 340.00                               360.00
+Geländehöhen in den Eckpunkten
+                    xmin / ymax (z4)                                 326.21                         xmax / ymax (z3)                              324.94
+                      xmin / ymin (z1)                               325.41                         xmax / ymin (z2)                              325.22
+
+
+Zuordnung von Elementgruppen zu den Varianten
+                    Elementgruppen                                 Variante 0              Bestandssituation                 Prognose
+Gruppe 0                                                               +                             +                          +
+GEBAEUDE_UMRING                                                        +                             +                          +
+BAUWERKE_UMRING                                                        +                             +                          +
+BAUTEIL                                                                +                             +                          +
+GRENZPUNKT_GENAU                                                       +                             +                          +
+GRENZPUNKT_SONSTIGER                                                   +                             +                          +
+BESONDERERGEBAEUDEPUNKT_SONSTIGER                                      +                             +                          +
+BESONDERERGEBAEUDEPUNKT_GENAU                                          +                             +                          +
+SONSTIGERVERMESSUNGSPUNKT                                              +                             +                          +
+KATASTERFESTPUNKT                                                      +                             +                          +
+FLURSTUECK                                                             +                             +                          +
+FIRSTLINIE                                                             +                             +                          +
+FLURSTUECKSNUMMER                                                      +                             +                          +
+HAUSNUMMER                                                             +                             +                          +
+LAGEBEZEICHNUNG                                                        +                             +                          +
+Bestandssituation                                                      +                             +
+Prognose                                                               +                                                        +
+
+
+Verfügbare Raster
+           Name                    x min             x max              y min               y max          dx           dy     nx       ny       Bezug        Höhe /m         Bereich
+                                     /m                /m                 /m                  /m           /m           /m
+Raster 0                           800520.00         801280.00        5389560.00           5389950.00     20.00      20.00       39      20         relativ         4.00   Arbeitsbereich
+
+
+Berechnungseinstellung                                                          Kopie von "Referenzeinstellung"
+Rechenmodell                                                                    Punktberechnung              Rasterberechnung
+Gleitende Anpassung des Erhebungsgebietes an die Lage des IPKT
+L /m
+Gelände-Triangulations-Kanten sind Hindernisse                                  Ja                           Ja
+negativer Umweg bei Gelände-Triangulations-Kanten berücksichtigen               Ja                           Ja
+Verbesserte Interpolation in den Randbereichen                                  Ja                           Ja
+Freifeld vor Reflexionsflächen /m
+ für Quellen                                                                         1.0                          1.0
+ für Immissionspunkte                                                                1.0                          1.0
+Haus: weißer Rand bei Raster                                                    Nein                         Nein
+Zwischenausgaben                                                                Keine                        Keine
+
+
+Art der Einstellung                                                             Referenzeinstellung          Referenzeinstellung
+Reichweite von Quellen begrenzen:
+ * Suchradius /m (Abstand Quelle-IP) begrenzen:                                 Nein                         Nein
+ * Mindest-Pegelabstand /dB:                                                    Nein                         Nein
+Projektion von Linienquellen                                                    Ja                           Ja
+Projektion von Flächenquellen                                                   Ja                           Ja
+Beschränkung der Projektion                                                     Nein                         Nein
+ * Radius /m um Quelle herum:
+ * Radius /m um IP herum:
+Mindestlänge für Teilstücke /m                                                       1.0                          1.0
+Variable Min.-Länge für Teilstücke:
+ * in Prozent des Abstandes IP-Quelle                                           Nein                         Nein
+Zus. Faktor für Abstandskriterium                                                    1.0                          1.0
+Einfügungsdämpfung abweichend von Regelwerk:                                    Nein                         Nein
+ * Einfügungsdämpfung begrenzen:
+
+
+
+IMMI 2025 M:\IMMI_Daten\2026\S2608090\Verkehrslärmprognose an der Abt-Zanker-Straße_001.IPR                                                                                  Seite       1
+Firma              GEOPLAN GmbH
+Bearbeiter         Alexandra Kreuzer
+Projekt            S2608090
+
+
+Berechnungseinstellung                                           Kopie von "Referenzeinstellung"
+Rechenmodell                                                     Punktberechnung           Rasterberechnung
+ * Grenzwert /dB für Einfachbeugung:
+ * Grenzwert /dB für Mehrfachbeugung:
+Berechnung der Abschirmung bei VDI 2720, ISO9613
+ * Seitlicher Umweg                                              Ja                        Ja
+ * Seitlicher Umweg bei Spiegelquellen                           Nein                      Nein
+
+
+Reflexion
+Reflexion (max. Ordnung)                                         1                         1
+Suchradius /m (Abstand Quelle-IP) begrenzen:                     Nein                      Nein
+ * Suchradius /m
+Reichweite von Refl.Flächen begrenzen:
+ * Radius um Quelle oder IP /m:                                  Nein                      Nein
+ * Mindest-Pegelabstand /dB:                                     Nein                      Nein
+Spiegelquellen durch Projektion                                  Ja                        Ja
+Keine Refl. bei vollständiger Abschirmung                        Ja                        Ja
+Strahlen als Hilfslinien sichern                                 Nein                      Nein
+
+
+
+Teilstück-Kontrolle
+Teilstück-Kontrolle nach Schall 03:                              Ja                        Ja
+Teilstück-Kontrolle auch für andere Regelwerke:                  Nein                      Nein
+Beschleunigte Iteration (Näherung):                              Nein                      Nein
+Geforderte Genauigkeit /dB:                                           0.1                       0.1
+Zwischenergebnisse anzeigen:                                     Nein                      Nein
+
+
+Globale Parameter                                                                  Kopie von "Referenzeinstellung"
+Voreinstellung von G außerhalb von DBOD-Elementen                                                                   0.00
+Temperatur /°                                                                                                        10
+relative Feuchte /%                                                                                                  70
+Wohnfläche pro Einw. /m² (=0.8*Brutto)                                                                             40.00
+Mittlere Stockwerkshöhe in m                                                                                        2.80
+Pauschale Meteorologie (Directive 2002/49/EC):                              Tag            Abend                   Nacht
+Pauschale Meteorologie (Directive 2002/49/EC):                              2.00                1.00                0.00
+
+
+Parameter der Bibliothek: RLS-19                                                   Kopie von "Referenzeinstellung"
+Berücksichtigt Bewuchs-Elemente                                                                                     Nein
+Berücksichtigt Bebauungs-Elemente                                                                                   Nein
+Berücksichtigt Boden-Elemente                                                                                       Nein
+
+
+Beurteilungszeiträume
+T1                 Tag (6h-22h)
+T2                 Nacht (22h-6h)
+
+
+Immissionspunkt (11)                                                                                                                                          Variante 0
+                   Bezeichnung                       Gruppe                                 Richtwerte /dB(A)                Nutzung      T1          T2
+                                                                                                Geometrie: x /m                  y /m           z(abs) /m       z(rel) /m
+
+
+IPkt001            IO 1 EG                           Gruppe 0                               Richtwerte /dB(A)         Kern/Dorf/Misch   64.00      54.00
+                   Geometrie                                                       Nr                       x/m                  y/m            z(abs) /m     ! z(rel) /m
+                                                                             Geometrie:                800861.51           5389881.98             327.76            2.00
+IPkt002            IO 1 OG 1                         Gruppe 0                               Richtwerte /dB(A)         Kern/Dorf/Misch   64.00      54.00
+                   Geometrie                                                       Nr                       x/m                  y/m            z(abs) /m     ! z(rel) /m
+                                                                             Geometrie:                800861.51           5389881.98             330.56            4.80
+IPkt003            IO 2 EG                           Gruppe 0                               Richtwerte /dB(A)         Kern/Dorf/Misch   64.00      54.00
+                   Geometrie                                                       Nr                       x/m                  y/m            z(abs) /m     ! z(rel) /m
+                                                                             Geometrie:                800843.43           5389844.39             328.13            2.00
+IPkt004            IO 2 OG 1                         Gruppe 0                               Richtwerte /dB(A)         Kern/Dorf/Misch   64.00      54.00
+                   Geometrie                                                       Nr                       x/m                  y/m            z(abs) /m     ! z(rel) /m
+                                                                             Geometrie:                800843.43           5389844.39             330.93            4.80
+IPkt005            IO 3 OG 1                         Gruppe 0                               Richtwerte /dB(A)         Kern/Dorf/Misch   64.00      54.00
+                   Geometrie                                                       Nr                       x/m                  y/m            z(abs) /m     ! z(rel) /m
+                                                                             Geometrie:                800840.81           5389813.57             330.61            4.80
+IPkt006            IO 4 EG                           Gruppe 0                               Richtwerte /dB(A)         Kern/Dorf/Misch   64.00      54.00
+                   Geometrie                                                       Nr                       x/m                  y/m            z(abs) /m     ! z(rel) /m
+                                                                             Geometrie:                800867.24           5389843.24             327.37            2.00
+IPkt007            IO 4 OG 1                         Gruppe 0                               Richtwerte /dB(A)         Kern/Dorf/Misch   64.00      54.00
+                   Geometrie                                                       Nr                       x/m                  y/m            z(abs) /m     ! z(rel) /m
+                                                                             Geometrie:                800867.24           5389843.24             330.17            4.80
+
+
+
+IMMI 2025 M:\IMMI_Daten\2026\S2608090\Verkehrslärmprognose an der Abt-Zanker-Straße_001.IPR                                                                 Seite      2
+Firma            GEOPLAN GmbH
+Bearbeiter       Alexandra Kreuzer
+Projekt          S2608090
+
+
+Immissionspunkt (11)                                                                                                                                                                   Variante 0
+IPkt008          IO 5 EG                                 Gruppe 0                                       Richtwerte /dB(A)        Kern/Dorf/Misch       64.00         54.00
+                 Geometrie                                                                  Nr                          x/m                    y/m             z(abs) /m               ! z(rel) /m
+                                                                                        Geometrie:              800856.44              5389772.09                   327.37                    2.00
+IPkt009          IO 6 EG                                 Gruppe 0                                       Richtwerte /dB(A)        Kern/Dorf/Misch       64.00         54.00
+                 Geometrie                                                                  Nr                          x/m                    y/m             z(abs) /m               ! z(rel) /m
+                                                                                        Geometrie:              800851.99              5389741.84                   327.53                    2.00
+IPkt010          IO 6 OG 1                               Gruppe 0                                       Richtwerte /dB(A)        Kern/Dorf/Misch       64.00         54.00
+                 Geometrie                                                                  Nr                          x/m                    y/m             z(abs) /m               ! z(rel) /m
+                                                                                        Geometrie:              800851.99              5389741.84                   330.33                    4.80
+IPkt011          IO 7 OG 1                               Gruppe 0                                       Richtwerte /dB(A)        Kern/Dorf/Misch       64.00         54.00
+                 Geometrie                                                                  Nr                          x/m                    y/m             z(abs) /m               ! z(rel) /m
+                                                                                        Geometrie:              800843.25              5389715.21                   330.54                    4.80
+
+
+Straße /RLS-19 (6)                                                                                                                                                                     Variante 0
+SR19002          Bezeichnung                             Abt-Zanker-Straße s Pörndorfer Straße          Wirkradius /m                                                                   99999.00
+                 Gruppe                                  Bestandssituation                              Emi.Variante     Emission       Dämmung        Zuschlag                Lw              Lw'
+                 Knotenzahl                              5                                                                    dB(A)            dB              dB            dB(A)           dB(A)
+                 Länge /m                                107.87                                         Tag                   74.12              -              -            94.45           74.12
+                 Länge /m (2D)                           107.87                                         Nacht                 66.53              -              -            86.85           66.53
+                 Fläche /m²                              ---                                            Steigung max. % (aus z-Koord.)                                                        0.70
+                                                                                                        Fahrtrichtung                                                  2 Richt. /Rechtsverkehr
+                                                                                                        Abst. Fahrb.mitte/Straßenmitte /m                                                     1.38
+                                                                                                        DTV in Kfz/Tag                                                                   1736.00
+                                                                                                        Verkehr                                                                Gemeindestraße
+                                                                                                        DRefl (pauschal) /dB                                                                  0.00
+                                                                                                        d/m(Emissionslinie)                                                                   1.38
+                     Emiss.-Variante        Zeitraum            M PKW /Kfz/h                 p1 /%                  p2 /%               p Krad /%
+                                Tag                Tag                 99.82                     2.20                  2.20                   0.00
+                                                                DSD PKW /dB       DSD LKW (1) /dB       DSD LKW (2) /dB           DSD Krad /dB
+                                                                           0.00                  0.00                  0.00                   0.00
+                                                                DLN PKW /dB       DLN LKW (1) /dB       DLN LKW (2) /dB           DLN Krad /dB
+                                                                           0.00                  0.00                  0.00                   0.00
+                                                                 v PKW /km/h       v LKW (1) /km/h       v LKW (2) /km/h              v Krad /km/h
+                                                   Tag                 50.00                 50.00                  50.00                   50.00
+                     Emiss.-Variante        Zeitraum            M PKW /Kfz/h                 p1 /%                  p2 /%               p Krad /%
+                              Nacht            Nacht                   17.36                     2.20                  2.20                   0.00
+                                                                DSD PKW /dB       DSD LKW (1) /dB       DSD LKW (2) /dB           DSD Krad /dB
+                                                                           0.00                  0.00                  0.00                   0.00
+                                                                DLN PKW /dB       DLN LKW (1) /dB       DLN LKW (2) /dB           DLN Krad /dB
+                                                                           0.00                  0.00                  0.00                   0.00
+                                                                 v PKW /km/h       v LKW (1) /km/h       v LKW (2) /km/h              v Krad /km/h
+                                               Nacht                   50.00                 50.00                  50.00                   50.00
+                 Beurteilungsvorschrift                  Spitzenpegel             Impuls-Zuschlag       Ton-Zuschlag          Info.-Zuschlag                                 Extra-Zuschlag
+                 16. BImSchV (2021)                                           -                   0.0                   0.0                    0.0                       -                     0.0
+                 Beurteilungszeitraum / Zeitzone         Dauer /h Emi.-Var. Lw' /dB(A)                  n-mal                 Einwirkzeit /h         dLi /dB                 Lw'r /dB(A)
+                 Tag (6h-22h)                                  16.00 Tag                         74.1                  1.00              16.00000                     0.00                    74.1
+                 Nacht (22h-6h)                                8.00 Nacht                        66.5                  1.00               8.00000                     0.00                    66.5
+                 Straßenoberfläche                       Nicht geriffelter Gußasphalt
+
+
+SR19004          Bezeichnung                             Abt-Zanker-Straße n Schwaighofer StraßeWirkradius /m                                                                           99999.00
+                 Gruppe                                  Bestandssituation                              Emi.Variante     Emission       Dämmung        Zuschlag                Lw              Lw'
+                 Knotenzahl                              5                                                                    dB(A)            dB              dB            dB(A)           dB(A)
+                 Länge /m                                116.10                                         Tag                   74.01              -              -            94.65           74.01
+                 Länge /m (2D)                           116.10                                         Nacht                 66.41              -              -            87.06           66.41
+                 Fläche /m²                              ---                                            Steigung max. % (aus z-Koord.)                                                        0.49
+                                                                                                        Fahrtrichtung                                                  2 Richt. /Rechtsverkehr
+                                                                                                        Abst. Fahrb.mitte/Straßenmitte /m                                                     1.38
+                                                                                                        DTV in Kfz/Tag                                                                   1690.00
+                                                                                                        Verkehr                                                                Gemeindestraße
+                                                                                                        DRefl (pauschal) /dB                                                                  0.00
+                                                                                                        d/m(Emissionslinie)                                                                   1.38
+                     Emiss.-Variante        Zeitraum            M PKW /Kfz/h                 p1 /%                  p2 /%               p Krad /%
+                                Tag                Tag                 97.17                     2.20                  2.20                   0.00
+                                                                DSD PKW /dB       DSD LKW (1) /dB       DSD LKW (2) /dB           DSD Krad /dB
+                                                                           0.00                  0.00                  0.00                   0.00
+                                                                DLN PKW /dB       DLN LKW (1) /dB       DLN LKW (2) /dB           DLN Krad /dB
+                                                                           0.00                  0.00                  0.00                   0.00
+                                                                 v PKW /km/h       v LKW (1) /km/h       v LKW (2) /km/h              v Krad /km/h
+
+
+
+
+IMMI 2025 M:\IMMI_Daten\2026\S2608090\Verkehrslärmprognose an der Abt-Zanker-Straße_001.IPR                                                                                          Seite      3
+Firma            GEOPLAN GmbH
+Bearbeiter       Alexandra Kreuzer
+Projekt          S2608090
+
+
+Straße /RLS-19 (6)                                                                                                                                                                 Variante 0
+                                                   Tag                 50.00                 50.00              50.00                     50.00
+                     Emiss.-Variante        Zeitraum            M PKW /Kfz/h                p1 /%               p2 /%                 p Krad /%
+                              Nacht            Nacht                   16.90                  2.20                  2.20                    0.00
+                                                                DSD PKW /dB       DSD LKW (1) /dB    DSD LKW (2) /dB            DSD Krad /dB
+                                                                           0.00               0.00                  0.00                    0.00
+                                                                DLN PKW /dB       DLN LKW (1) /dB    DLN LKW (2) /dB            DLN Krad /dB
+                                                                           0.00               0.00                  0.00                    0.00
+                                                                 v PKW /km/h       v LKW (1) /km/h    v LKW (2) /km/h               v Krad /km/h
+                                               Nacht                   50.00                 50.00              50.00                     50.00
+                 Beurteilungsvorschrift                  Spitzenpegel             Impuls-Zuschlag    Ton-Zuschlag           Info.-Zuschlag                               Extra-Zuschlag
+                 16. BImSchV (2021)                                           -                0.0                   0.0                     0.0                     -                      0.0
+                 Beurteilungszeitraum / Zeitzone         Dauer /h Emi.-Var. Lw' /dB(A)               n-mal                  Einwirkzeit /h         dLi /dB               Lw'r /dB(A)
+                 Tag (6h-22h)                                  16.00 Tag                      74.0                  1.00               16.00000                   0.00                     74.0
+                 Nacht (22h-6h)                                8.00 Nacht                     66.4                  1.00                8.00000                   0.00                     66.4
+                 Straßenoberfläche                       Nicht geriffelter Gußasphalt
+
+
+SR19005          Bezeichnung                             Abt-Zanker-Straße s Schwaighofer StraßeWirkradius /m                                                                       99999.00
+                 Gruppe                                  Bestandssituation                           Emi.Variante     Emission        Dämmung        Zuschlag              Lw               Lw'
+                 Knotenzahl                              4                                                                  dB(A)            dB              dB          dB(A)            dB(A)
+                 Länge /m                                57.04                                       Tag                    70.99              -              -          88.55            70.99
+                 Länge /m (2D)                           57.04                                       Nacht                  63.39              -              -          80.95            63.39
+                 Fläche /m²                              ---                                         Steigung max. % (aus z-Koord.)                                                        0.64
+                                                                                                     Fahrtrichtung                                                 2 Richt. /Rechtsverkehr
+                                                                                                     Abst. Fahrb.mitte/Straßenmitte /m                                                     1.38
+                                                                                                     DTV in Kfz/Tag                                                                      843.00
+                                                                                                     Verkehr                                                               Gemeindestraße
+                                                                                                     DRefl (pauschal) /dB                                                                  0.00
+                                                                                                     d/m(Emissionslinie)                                                                   1.38
+                     Emiss.-Variante        Zeitraum            M PKW /Kfz/h                p1 /%               p2 /%                 p Krad /%
+                                Tag                Tag                 48.47                  2.20                  2.20                    0.00
+                                                                DSD PKW /dB       DSD LKW (1) /dB    DSD LKW (2) /dB            DSD Krad /dB
+                                                                           0.00               0.00                  0.00                    0.00
+                                                                DLN PKW /dB       DLN LKW (1) /dB    DLN LKW (2) /dB            DLN Krad /dB
+                                                                           0.00               0.00                  0.00                    0.00
+                                                                 v PKW /km/h       v LKW (1) /km/h    v LKW (2) /km/h               v Krad /km/h
+                                                   Tag                 50.00                 50.00              50.00                     50.00
+                     Emiss.-Variante        Zeitraum            M PKW /Kfz/h                p1 /%               p2 /%                 p Krad /%
+                              Nacht            Nacht                       8.43               2.20                  2.20                    0.00
+                                                                DSD PKW /dB       DSD LKW (1) /dB    DSD LKW (2) /dB            DSD Krad /dB
+                                                                           0.00               0.00                  0.00                    0.00
+                                                                DLN PKW /dB       DLN LKW (1) /dB    DLN LKW (2) /dB            DLN Krad /dB
+                                                                           0.00               0.00                  0.00                    0.00
+                                                                 v PKW /km/h       v LKW (1) /km/h    v LKW (2) /km/h               v Krad /km/h
+                                               Nacht                   50.00                 50.00              50.00                     50.00
+                 Beurteilungsvorschrift                  Spitzenpegel             Impuls-Zuschlag    Ton-Zuschlag           Info.-Zuschlag                               Extra-Zuschlag
+                 16. BImSchV (2021)                                           -                0.0                   0.0                     0.0                     -                      0.0
+                 Beurteilungszeitraum / Zeitzone         Dauer /h Emi.-Var. Lw' /dB(A)               n-mal                  Einwirkzeit /h         dLi /dB               Lw'r /dB(A)
+                 Tag (6h-22h)                                  16.00 Tag                      71.0                  1.00               16.00000                   0.00                     71.0
+                 Nacht (22h-6h)                                8.00 Nacht                     63.4                  1.00                8.00000                   0.00                     63.4
+                 Straßenoberfläche                       Nicht geriffelter Gußasphalt
+
+
+SR19006          Bezeichnung                             Abt-Zanker-Straße s Pörndorfer Straße* Wirkradius /m                                                                       99999.00
+                 Gruppe                                  Prognose                                    Emi.Variante     Emission        Dämmung        Zuschlag              Lw               Lw'
+                 Knotenzahl                              5                                                                  dB(A)            dB              dB          dB(A)            dB(A)
+                 Länge /m                                107.87                                      Tag                    74.12              -              -          89.23            68.90
+                 Länge /m (2D)                           107.87                                      Nacht                  66.53              -              -          81.63            61.30
+                 Fläche /m²                              ---                                         Steigung max. % (aus z-Koord.)                                                        0.70
+                                                                                                     Fahrtrichtung                                                 2 Richt. /Rechtsverkehr
+                                                                                                     Abst. Fahrb.mitte/Straßenmitte /m                                                     1.38
+                                                                                                     DTV in Kfz/Tag                                                                  1862.00
+                                                                                                     Verkehr                                                               Gemeindestraße
+                                                                                                     DRefl (pauschal) /dB                                                                  0.00
+                                                                                                     d/m(Emissionslinie)                                                                   1.38
+                     Emiss.-Variante        Zeitraum            M PKW /Kfz/h                p1 /%               p2 /%                 p Krad /%
+                                Tag                Tag                107.06                  2.20                  2.20                    0.00
+                                                                DSD PKW /dB       DSD LKW (1) /dB    DSD LKW (2) /dB            DSD Krad /dB
+                                                                       -2.70                 -1.90                  -1.90                   0.00
+                                                                DLN PKW /dB       DLN LKW (1) /dB    DLN LKW (2) /dB            DLN Krad /dB
+
+
+
+
+IMMI 2025 M:\IMMI_Daten\2026\S2608090\Verkehrslärmprognose an der Abt-Zanker-Straße_001.IPR                                                                                      Seite       4
+Firma            GEOPLAN GmbH
+Bearbeiter       Alexandra Kreuzer
+Projekt          S2608090
+
+
+Straße /RLS-19 (6)                                                                                                                                                                 Variante 0
+                                                                           0.00               0.00                  0.00                    0.00
+                                                                 v PKW /km/h       v LKW (1) /km/h    v LKW (2) /km/h               v Krad /km/h
+                                                   Tag                 30.00                 30.00              30.00                     30.00
+                     Emiss.-Variante        Zeitraum            M PKW /Kfz/h                p1 /%               p2 /%                 p Krad /%
+                              Nacht            Nacht                   18.62                  2.20                  2.20                    0.00
+                                                                DSD PKW /dB       DSD LKW (1) /dB    DSD LKW (2) /dB            DSD Krad /dB
+                                                                       -2.70                 -1.90                  -1.90                   0.00
+                                                                DLN PKW /dB       DLN LKW (1) /dB    DLN LKW (2) /dB            DLN Krad /dB
+                                                                           0.00               0.00                  0.00                    0.00
+                                                                 v PKW /km/h       v LKW (1) /km/h    v LKW (2) /km/h               v Krad /km/h
+                                               Nacht                   30.00                 30.00              30.00                     30.00
+                 Beurteilungsvorschrift                  Spitzenpegel             Impuls-Zuschlag    Ton-Zuschlag           Info.-Zuschlag                               Extra-Zuschlag
+                 16. BImSchV (2021)                                           -                0.0                   0.0                     0.0                     -                      0.0
+                 Beurteilungszeitraum / Zeitzone         Dauer /h Emi.-Var. Lw' /dB(A)               n-mal                  Einwirkzeit /h         dLi /dB               Lw'r /dB(A)
+                 Tag (6h-22h)                                  16.00 Tag                      68.9                  1.00               16.00000                   0.00                     68.9
+                 Nacht (22h-6h)                                8.00 Nacht                     61.3                  1.00                8.00000                   0.00                     61.3
+                 Straßenoberfläche                       Asphaltbetone <= AC 11
+
+
+SR19007          Bezeichnung                             Abt-Zanker-Straße n Schwaighofer Straße*
+                                                                                                Wirkradius /m                                                                       99999.00
+                 Gruppe                                  Prognose                                    Emi.Variante     Emission        Dämmung        Zuschlag              Lw               Lw'
+                 Knotenzahl                              5                                                                  dB(A)            dB              dB          dB(A)            dB(A)
+                 Länge /m                                116.10                                      Tag                    74.01              -              -          88.82            68.17
+                 Länge /m (2D)                           116.10                                      Nacht                  66.41              -              -          81.22            60.57
+                 Fläche /m²                              ---                                         Steigung max. % (aus z-Koord.)                                                        0.49
+                                                                                                     Fahrtrichtung                                                 2 Richt. /Rechtsverkehr
+                                                                                                     Abst. Fahrb.mitte/Straßenmitte /m                                                     1.38
+                                                                                                     DTV in Kfz/Tag                                                                  1575.00
+                                                                                                     Verkehr                                                               Gemeindestraße
+                                                                                                     DRefl (pauschal) /dB                                                                  0.00
+                                                                                                     d/m(Emissionslinie)                                                                   1.38
+                     Emiss.-Variante        Zeitraum            M PKW /Kfz/h                p1 /%               p2 /%                 p Krad /%
+                                Tag                Tag                 90.56                  2.20                  2.20                    0.00
+                                                                DSD PKW /dB       DSD LKW (1) /dB    DSD LKW (2) /dB            DSD Krad /dB
+                                                                       -2.70                 -1.90                  -1.90                   0.00
+                                                                DLN PKW /dB       DLN LKW (1) /dB    DLN LKW (2) /dB            DLN Krad /dB
+                                                                           0.00               0.00                  0.00                    0.00
+                                                                 v PKW /km/h       v LKW (1) /km/h    v LKW (2) /km/h               v Krad /km/h
+                                                   Tag                 30.00                 30.00              30.00                     30.00
+                     Emiss.-Variante        Zeitraum            M PKW /Kfz/h                p1 /%               p2 /%                 p Krad /%
+                              Nacht            Nacht                   15.75                  2.20                  2.20                    0.00
+                                                                DSD PKW /dB       DSD LKW (1) /dB    DSD LKW (2) /dB            DSD Krad /dB
+                                                                       -2.70                 -1.90                  -1.90                   0.00
+                                                                DLN PKW /dB       DLN LKW (1) /dB    DLN LKW (2) /dB            DLN Krad /dB
+                                                                           0.00               0.00                  0.00                    0.00
+                                                                 v PKW /km/h       v LKW (1) /km/h    v LKW (2) /km/h               v Krad /km/h
+                                               Nacht                   30.00                 30.00              30.00                     30.00
+                 Beurteilungsvorschrift                  Spitzenpegel             Impuls-Zuschlag    Ton-Zuschlag           Info.-Zuschlag                               Extra-Zuschlag
+                 16. BImSchV (2021)                                           -                0.0                   0.0                     0.0                     -                      0.0
+                 Beurteilungszeitraum / Zeitzone         Dauer /h Emi.-Var. Lw' /dB(A)               n-mal                  Einwirkzeit /h         dLi /dB               Lw'r /dB(A)
+                 Tag (6h-22h)                                  16.00 Tag                      68.2                  1.00               16.00000                   0.00                     68.2
+                 Nacht (22h-6h)                                8.00 Nacht                     60.6                  1.00                8.00000                   0.00                     60.6
+                 Straßenoberfläche                       Asphaltbetone <= AC 11
+
+
+SR19008          Bezeichnung                             Abt-Zanker-Straße s Schwaighofer Straße*
+                                                                                                Wirkradius /m                                                                       99999.00
+                 Gruppe                                  Prognose                                    Emi.Variante     Emission        Dämmung        Zuschlag              Lw               Lw'
+                 Knotenzahl                              4                                                                  dB(A)            dB              dB          dB(A)            dB(A)
+                 Länge /m                                57.04                                       Tag                    70.99              -              -          82.79            65.23
+                 Länge /m (2D)                           57.04                                       Nacht                  63.39              -              -          75.19            57.63
+                 Fläche /m²                              ---                                         Steigung max. % (aus z-Koord.)                                                        0.64
+                                                                                                     Fahrtrichtung                                                 2 Richt. /Rechtsverkehr
+                                                                                                     Abst. Fahrb.mitte/Straßenmitte /m                                                     1.38
+                                                                                                     DTV in Kfz/Tag                                                                      800.00
+                                                                                                     Verkehr                                                               Gemeindestraße
+                                                                                                     DRefl (pauschal) /dB                                                                  0.00
+                                                                                                     d/m(Emissionslinie)                                                                   1.38
+                     Emiss.-Variante        Zeitraum            M PKW /Kfz/h                p1 /%               p2 /%                 p Krad /%
+                                Tag                Tag                 46.00                  2.20                  2.20                    0.00
+                                                                DSD PKW /dB       DSD LKW (1) /dB    DSD LKW (2) /dB            DSD Krad /dB
+
+
+
+
+IMMI 2025 M:\IMMI_Daten\2026\S2608090\Verkehrslärmprognose an der Abt-Zanker-Straße_001.IPR                                                                                      Seite       5
+Firma             GEOPLAN GmbH
+Bearbeiter        Alexandra Kreuzer
+Projekt           S2608090
+
+
+Straße /RLS-19 (6)                                                                                                                                                              Variante 0
+                                                                          -2.70               -1.90                   -1.90                   0.00
+                                                               DLN PKW /dB         DLN LKW (1) /dB    DLN LKW (2) /dB             DLN Krad /dB
+                                                                           0.00                0.00                    0.00                   0.00
+                                                                v PKW /km/h         v LKW (1) /km/h    v LKW (2) /km/h                v Krad /km/h
+                                                    Tag                   30.00              30.00                    30.00                 30.00
+                     Emiss.-Variante           Zeitraum        M PKW /Kfz/h                  p1 /%                    p2 /%             p Krad /%
+                              Nacht               Nacht                    8.00                2.20                    2.20                   0.00
+                                                               DSD PKW /dB         DSD LKW (1) /dB    DSD LKW (2) /dB             DSD Krad /dB
+                                                                          -2.70               -1.90                   -1.90                   0.00
+                                                               DLN PKW /dB         DLN LKW (1) /dB    DLN LKW (2) /dB             DLN Krad /dB
+                                                                           0.00                0.00                    0.00                   0.00
+                                                                v PKW /km/h         v LKW (1) /km/h    v LKW (2) /km/h                v Krad /km/h
+                                                  Nacht                   30.00              30.00                    30.00                 30.00
+                  Beurteilungsvorschrift                   Spitzenpegel           Impuls-Zuschlag     Ton-Zuschlag            Info.-Zuschlag                             Extra-Zuschlag
+                  16. BImSchV (2021)                                          -                 0.0                     0.0                    0.0                   -                  0.0
+                  Beurteilungszeitraum / Zeitzone          Dauer /h Emi.-Var. Lw' /dB(A)              n-mal                   Einwirkzeit /h         dLi /dB             Lw'r /dB(A)
+                  Tag (6h-22h)                                16.00 Tag                        65.2                    1.00              16.00000                 0.00                 65.2
+                  Nacht (22h-6h)                               8.00 Nacht                      57.6                    1.00               8.00000                 0.00                 57.6
+                  Straßenoberfläche                        Asphaltbetone <= AC 11
+
+
+
+Steigungen und Steigungszuschläge für Straßen
+Element           Bezeichnung                                Abschnitt             s /m      ds /m Steigung /% Steigung /% Zuschlag/dB Zuschlag/dB Zuschlag/dB                    Hinweis
+                                                                                     m           m aus Koord. für Rechng.                      Tag        Nacht
+SR19002           Abt-Zanker-Straße s Pörndorfer Straße              1             0.00      27.09            -0.24           -0.24           0.00         0.00                        Max.
+                                                                     2            27.09      23.02            0.70            0.70            0.00         0.00
+                                                                     3            50.11      20.61            -0.05           -0.05           0.00         0.00
+                                                                     4            70.72      37.14            -0.39           -0.39           0.00         0.00
+SR19004           Abt-Zanker-Straße n Schwaighofer Straße            1             0.00      38.87            0.23            0.23            0.00         0.00                        Max.
+                                                                     2            38.87      37.37            -0.48           -0.48           0.00         0.00
+                                                                     3            76.24      20.75            0.19            0.19            0.00         0.00
+                                                                     4            96.99      19.11            0.49            0.49            0.00         0.00
+SR19005           Abt-Zanker-Straße s Schwaighofer Straße            1             0.00      21.55            0.64            0.64            0.00         0.00                        Max.
+                                                                     2            21.55      17.86            0.39            0.39            0.00         0.00
+                                                                     3            39.41      17.63            0.46            0.46            0.00         0.00
+SR19006           Abt-Zanker-Straße s Pörndorfer Straße*             1             0.00      27.09            -0.24           -0.24           0.00         0.00                        Max.
+                                                                     2            27.09      23.02            0.70            0.70            0.00         0.00
+                                                                     3            50.11      20.61            -0.05           -0.05           0.00         0.00
+                                                                     4            70.72      37.14            -0.39           -0.39           0.00         0.00
+SR19007           Abt-Zanker-Straße n Schwaighofer Straße*           1             0.00      38.87            0.23            0.23            0.00         0.00                        Max.
+                                                                     2            38.87      37.37            -0.48           -0.48           0.00         0.00
+                                                                     3            76.24      20.75            0.19            0.19            0.00         0.00
+                                                                     4            96.99      19.11            0.49            0.49            0.00         0.00
+SR19008           Abt-Zanker-Straße s Schwaighofer Straße*           1             0.00      21.55            0.64            0.64            0.00         0.00                        Max.
+                                                                     2            21.55      17.86            0.39            0.39            0.00         0.00
+                                                                     3            39.41      17.63            0.46            0.46            0.00         0.00
+
+
+*1): Die für die Berechnung relevante Steigung wurde direkt eingegeben.
+
+
+
+
+IMMI 2025 M:\IMMI_Daten\2026\S2608090\Verkehrslärmprognose an der Abt-Zanker-Straße_001.IPR                                                                                   Seite       6
+
