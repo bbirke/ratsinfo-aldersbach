@@ -114,6 +114,8 @@ def main() -> None:
     print(f"{len(pdfs)} issue PDFs")
     total = 0
     for pdf in pdfs:
+        if "--new" in sys.argv and (OUT_DIR / pdf.name).exists():
+            continue
         blocks_path = BLOCKS_DIR / f"{pdf.stem}.blocks.json"
         if not blocks_path.exists():
             print(f"{pdf.name}: no blocks.json, skipped")

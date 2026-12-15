@@ -99,6 +99,17 @@ def issue_label(issue: str) -> str:
     return f"Klosterkurier {n}/{y} ({months[(n - 1) * 3 + 2]} {y})"
 
 
+# Maintained by tools/update.py, merged over the hand-written tables in this file:
+#   docs       {doc id: {title, title_de, group, date, dossier}}
+#   dossiers   {slug: {status_note, intro, intro_de}}
+#   next_issue {"n": "1/2027", "date": "11.03.2027"} or null
+#   gaps       [{"date": meeting date, "tops": "03, 04"}]
+AUTO_PATH = ROOT / "data/auto.json"
+AUTO = json.loads(AUTO_PATH.read_text(encoding="utf-8")) if AUTO_PATH.exists() else {}
+i18n.DE.update({d["title"]: d["title_de"] for d in AUTO.get("docs", {}).values()})
+i18n.DE.update({d["intro"]: d["intro_de"] for d in AUTO.get("dossiers", {}).values() if d.get("intro")})
+
+
 # ---- small helpers -------------------------------------------------------------
 def esc(s) -> str:
     return (str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
@@ -168,7 +179,7 @@ def load():
 
 # ---- content per language --------------------------------------------------------
 _SRC_HEAD = re.compile(
-    r"^Infos aus der Gemeinderatssitzung vom \d{2}\.\d{2}\.\d{4}\s+TOP\s*[\d/\-]+\s*")
+    r"^Infos aus der Gemeinderatssitzung vom \d{2}\.\d{2}\.\d{4}\s+TOP\s*[\d/\-,]+\s*")
 
 
 def de_body(it: dict) -> str:
@@ -284,7 +295,7 @@ def decision_kind(it: dict) -> str:
 
 
 def decision_slug(it: dict) -> str:
-    return f"{it['meeting_date'].replace('.', '-')}-top{str(it['top']).lower()}"
+    return f"{it['meeting_date'].replace('.', '-')}-top{str(it['top']).lower().replace(',', '_')}"
 
 
 def decision_path(it: dict, root: str = "") -> str:
@@ -312,6 +323,8 @@ def doc_href_rel(d: dict) -> str:
 
 
 def doc_href(d: dict, root: str) -> str:
+    if d.get("external"):  # too large to mirror, see MAX_MIRROR in tools/update.py
+        return esc(d["url"])
     return site(root) + doc_href_rel(d)
 
 
@@ -323,6 +336,8 @@ def copy_pdfs(items: list, docs: list) -> tuple[int, int]:
         if (HIGHLIGHTS / name).exists():
             jobs.append((HIGHLIGHTS / name, ARCHIVE / "files/highlights" / name))
     for d in docs:
+        if d.get("external"):
+            continue
         jobs.append((ROOT / d["file"], ARCHIVE / "files/documents" / d["file"].split("/")[-1]))
     copied = 0
     for src, dst in jobs:
@@ -671,6 +686,11 @@ TIMELINES = [
     },
 ]
 
+for _tl in TIMELINES:
+    _tl.update(AUTO.get("dossiers", {}).get(_tl["slug"], {}))
+    _tl["docs"] += [(i, d["date"], d["title"]) for i, d in AUTO.get("docs", {}).items()
+                    if d.get("dossier") == _tl["slug"]]
+
 # ---- documents library -------------------------------------------------------------
 DOC_TITLES = {
     "geschaeftsordnung-2026-2032": T("Geschäftsordnung des Gemeinderats 2026-2032 (rules of procedure)"),
@@ -709,7 +729,12 @@ DOC_GROUPS = [
 ]
 
 
+DOC_TITLES.update({i: d["title"] for i, d in AUTO.get("docs", {}).items()})
+
+
 def doc_group(doc_id: str) -> str:
+    if doc_id in AUTO.get("docs", {}):
+        return AUTO["docs"][doc_id]["group"]
     if doc_id.startswith(("bplan-", "bbp-", "so-energie", "zusammenfassende", "bek-aufstellung")):
         return "plans"
     if "niederschrift" in doc_id or "beschlussauszug" in doc_id:
@@ -730,6 +755,13 @@ def doc_title(doc_id: str, roles: dict) -> str:
     if m:
         return T("Auszug aus der Niederschrift (minutes extract) no. {n}").format(n=m.group(1))
     return doc_id.replace("-", " ").capitalize()
+
+
+def auto_gaps() -> str:
+    out = [T("The report on {date} does not mention TOP {tops}.").format(**g) for g in AUTO.get("gaps", [])]
+    if AUTO.get("next_issue"):
+        out.append(T("Klosterkurier {n} is announced for {date} and not yet included.").format(**AUTO["next_issue"]))
+    return "".join(f"<li>{esc(x)}</li>" for x in out)
 
 
 # ---- glossary ----------------------------------------------------------------------
@@ -1217,7 +1249,7 @@ def build_lang(lang: str, items: list, docs: list, *, first: bool = False):
 <li>{T("The newsletter prints summaries, not minutes. Votes appear only when the text names them; vote counts are never given.")}</li>
 <li>{T("Meetings before 12.12.2024 are not covered.")}</li>
 <li>{T("Some TOP numbers are missing in print (29.01.2025 jumps from TOP 14 to 16; 25.03.2026 reports only TOP 01 to 06).")}</li>
-<li>{T("Klosterkurier 4/2026 is announced for 10.12.2026 and not yet included.")}</li>
+{auto_gaps()}
 </ul>
 <h2>{T("Official council information system")}</h2>
 <p>{T("On 29.07.2026 the council decided to introduce the AKDB {name} council information system. It was not online when this archive was built. Once it is, this archive can switch to the official agendas and minutes.").format(name='&quot;Session.Net&quot;')}</p>

@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 import sys
 import time
 import urllib.parse
@@ -227,7 +228,39 @@ A: dict[str, list] = {
     "Schöfbachstraße": [{"ba_loc": "Schöfbachstraße Aldersbach", "local": True, "precision": "exact"}],
     "Schartnergasse": [{"ba_loc": "Schartnergasse Aldersbach", "local": True, "precision": "exact"}],
     "Landkreis Passau": [],
+    "Niederbayern": [],
+    "Oberbayern": [],
+    "Bayern": [],
+    "St 2109": [{"query": "Aldersbach", "bounded": False, "local": True, "precision": "approximate - Staatsstraße 2109 im Gemeindegebiet"}],
+    "St2109": [{"query": "Aldersbach", "bounded": False, "local": True, "precision": "approximate - Staatsstraße 2109 im Gemeindegebiet"}],
+    "Staatsstraße 2109": [{"query": "Aldersbach", "bounded": False, "local": True, "precision": "approximate - Staatsstraße 2109 im Gemeindegebiet"}],
+    "Festplatz": [{"query": "Aldersbach", "bounded": False, "local": True, "precision": "approximate - Festplatz in Aldersbach"}],
+    "Heft": [{"query": "Heft, Aidenbach", "bounded": False, "local": False, "precision": "approximate - Ortsteil Heft (Markt Aidenbach)"}],
+    "Brauereigelände": [{"query": "Brauerei Aldersbach", "bounded": False, "local": True, "precision": "approximate - Brauereigelände"}],
 }
+
+
+MAX_KM = 60.0
+SETTLEMENTS = {"administrative", "city", "town", "village", "hamlet", "suburb", "isolated_dwelling", "farm"}
+
+
+def km_from_aldersbach(lat: float, lon: float) -> float:
+    dy = (lat - 48.587) * 111.2
+    dx = (lon - 13.087) * 111.2 * math.cos(math.radians(48.587))
+    return math.hypot(dx, dy)
+
+
+def plausible(name: str, hit: dict, bounded: bool) -> bool:
+    """Guard for names without a curated entry: the hit must carry the name itself
+    ("Egglham, Aldersbach" also finds a stream called Aldersbach), and outside the
+    municipality only nearby settlements count (any town has a "Sportanlage")."""
+    def key(s: str) -> str:
+        return re.sub(r"[^a-z0-9äöüß]", "", s.lower().replace("straße", "str").replace("str.", "str"))
+
+    first, want = key((hit.get("display") or "").split(",")[0]), key(norm(name))
+    if not first or not (want in first or first in want):
+        return False
+    return bounded or (hit.get("type") in SETTLEMENTS and km_from_aldersbach(hit["lat"], hit["lon"]) <= MAX_KM)
 
 
 def norm(s: str) -> str:
@@ -290,6 +323,8 @@ def main():
                 # bounded attempts must land inside the Aldersbach viewbox, else
                 # reject the hit (guards against fuzzy matches far away)
                 if hit and att["bounded"] and not (13.00 <= hit["lon"] <= 13.20 and 48.52 <= hit["lat"] <= 48.63):
+                    hit = None
+                if hit and norm(name) not in A and not plausible(name, hit, att["bounded"]):
                     hit = None
             if hit:
                 local = att["local"] or ("Aldersbach" in (hit.get("display") or ""))
