@@ -1210,5 +1210,108 @@
   "in_aldersbach": true,
   "precision": "approximate — B-Plan umfasst die Flurstücke 23/17, 23/7 und 25/1",
   "query": "Haidenburg 23 17"
- }
+ },
+ "Bräustüberl": {
+  "display": "Bräustüberl, 1, Freiherr-von-Aretin-Platz, Sankt Peter, Aldersbach, Landkreis Passau, Bayern, 94501, Deutschland",
+  "lat": 48.5875724,
+  "lon": 13.0858464,
+  "class": null,
+  "type": "restaurant",
+  "in_aldersbach": true,
+  "precision": "exact",
+  "query": "Bräustüberl, Aldersbach"
+ },
+ "Wolfgang-Marius-Grundschule": {
+  "display": "Wolfgang-Marius-Grundschule, Josef-Deutschmann-Straße, Wifling, Aldersbach, Landkreis Passau, Bayern, 94501, Deutschland",
+  "lat": 48.5874362,
+  "lon": 13.0900529,
+  "class": null,
+  "type": "school",
+  "in_aldersbach": true,
+  "precision": "exact",
+  "query": "Wolfgang-Marius-Grundschule, Aldersbach"
+ },
+ "Pfarrkirchen": {
+  "display": "Pfarrkirchen, Landkreis Rottal-Inn, Bayern, 84347, Deutschland",
+  "lat": 48.438569,
+  "lon": 12.960861,
+  "class": null,
+  "type": "administrative",
+  "in_aldersbach": false,
+  "precision": "exact",
+  "query": "Pfarrkirchen"
+ },
+ "Johanniskirchen": {
+  "display": "Johanniskirchen, Landkreis Rottal-Inn, Bayern, 84381, Deutschland",
+  "lat": 48.5331378,
+  "lon": 12.9484841,
+  "class": null,
+  "type": "administrative",
+  "in_aldersbach": false,
+  "precision": "exact",
+  "query": "Johanniskirchen"
+ },
+ "Künzing": {
+  "display": "Künzing, Landkreis Deggendorf, Bayern, 94550, Deutschland",
+  "lat": 48.6685443,
+  "lon": 13.0789891,
+  "class": null,
+  "type": "administrative",
+  "in_aldersbach": false,
+  "precision": "exact",
+  "query": "Künzing"
+ },
+ "Niederbayern": null,
+ "Ritter-Ortolf-Straße": {
+  "display": "Ritter-Ortolf-Straße, Sankt Peter, Aldersbach, Landkreis Passau, Bayern, 94501, Deutschland",
+  "lat": 48.5881415,
+  "lon": 13.0843371,
+  "class": null,
+  "type": "secondary",
+  "in_aldersbach": true,
+  "precision": "exact",
+  "query": "Ritter-Ortolf-Straße, Aldersbach"
+ },
+ "Festplatz": {
+  "display": "Aldersbach, Landkreis Passau, Bayern, 94501, Deutschland",
+  "lat": 48.5881793,
+  "lon": 13.0846579,
+  "class": null,
+  "type": "administrative",
+  "in_aldersbach": true,
+  "precision": "approximate - Festplatz in Aldersbach",
+  "query": "Aldersbach"
+ },
+ "Heft": {
+  "display": "Heft, Aidenbach, Landkreis Passau, Bayern, 94501, Deutschland",
+  "lat": 48.5615963,
+  "lon": 13.0797035,
+  "class": null,
+  "type": "hamlet",
+  "in_aldersbach": false,
+  "precision": "approximate - Ortsteil Heft (Markt Aidenbach)",
+  "query": "Heft, Aidenbach"
+ },
+ "Egglham": {
+  "display": "Egglham, Landkreis Rottal-Inn, Bayern, 84385, Deutschland",
+  "lat": 48.5196588,
+  "lon": 13.0575561,
+  "class": null,
+  "type": "administrative",
+  "in_aldersbach": false,
+  "precision": "exact",
+  "query": "Egglham"
+ },
+ "Schulstraße": {
+  "display": "Schulstraße, Sankt Peter, Aldersbach, Landkreis Passau, Bayern, 94501, Deutschland",
+  "lat": 48.5870222,
+  "lon": 13.0896293,
+  "class": null,
+  "type": "residential",
+  "in_aldersbach": true,
+  "precision": "exact",
+  "query": "Schulstraße, Aldersbach"
+ },
+ "Sportanlage": null,
+ "Brauereigelände": null
 }

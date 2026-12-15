@@ -1,5 +1,5 @@
 {
- "items": 215,
+ "items": 242,
  "line_fail": [],
  "quote_fail": [],
  "fact_fail": [],
@@ -26,15 +26,16 @@
   "sources/klosterkurier/klosterkurier-2026-02.pdf#21.05.2026#TOP10-11",
   "sources/klosterkurier/klosterkurier-2026-03.pdf#24.06.2026#TOP10-11",
   "sources/klosterkurier/klosterkurier-2026-03.pdf#24.06.2026#TOP14",
-  "sources/klosterkurier/klosterkurier-2026-03.pdf#29.07.2026#TOP07-08"
+  "sources/klosterkurier/klosterkurier-2026-03.pdf#29.07.2026#TOP07-08",
+  "sources/klosterkurier/klosterkurier-2026-04.pdf#30.09.2026#TOP05,07-09"
  ],
  "summary": {
-  "items": 215,
-  "all_lines_verbatim": 215,
-  "quotes_ok": 215,
-  "facts_ok": 215,
-  "topics_ok": 215,
-  "fully_ok": 215,
-  "open_end": 21
+  "items": 242,
+  "all_lines_verbatim": 242,
+  "quotes_ok": 242,
+  "facts_ok": 242,
+  "topics_ok": 242,
+  "fully_ok": 242,
+  "open_end": 22
  }
 }

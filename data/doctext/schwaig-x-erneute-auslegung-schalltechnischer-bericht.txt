@@ -1,0 +1,1871 @@
+  Schalltechnischer Bericht
+           Nr.2205056 rev. 1
+
+
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+                 Osterhofen, 19.11.2026
+                                           Schalltechnischer Bericht
+
+                                                   Nr. S2205056 rev.1
+
+
+
+
+    Auftraggeber:                    Gemeinde Aldersbach
+                                     Klosterplatz 1
+                                     94501 Aldersbach
+
+
+
+
+                                 Name:                                                      Unterschrift:
+
+
+      Ersteller:                 Sarah Weiß
+                                 M. Sc. Nachwachsende Rohstoffe
+
+
+
+
+    Dieser Bericht umfasst 16 Textseiten und 6 Anlagen.
+    Die Veröffentlichung, auch auszugsweise, ist ohne unsere Zustimmung nicht zulässig.
+
+
+
+
+GEOPLAN GmbH                       VR-Bank Ostbayern-Mitte eG, DE55 7429 0000 0006 1075 40, GENODEF1SR1       Geschäftsführer: Rainer Gebel,
+Donau-Gewerbepark 5                    VR-Bank Vilshofen, DE64 7406 2490 0007 7436 45, GENODEF1VIR             Uli Weidinger, Tobias Kufner
+94486 Osterhofen
+Tel. 0 9932 / 95 44 0                 Gerichtsstand Deggendorf HRB Nr.: 1471 | USt-IdNr.: DE 162 493 294                  Weitere Standorte:
+info@geoplan-online.de                Zerti ziert nach DIN EN ISO 14001:2015 und DIN EN ISO 9001:2015       Burgkirchen a.d. Alz, Regensburg
+Schalltechnischer Bericht Nr. S2205056 rev. 1
+Bebauungsplan „Schwaig X“, Aldersbach
+
+
+
+
+Inhaltsverzeichnis
+
+
+Abbildungsverzeichnis .................................................................................................... II
+Tabellenverzeichnis ........................................................................................................ II
+Änderungshistorie ........................................................................................................... II
+1.      Vorgang ................................................................................................................... 1
+     1.1      Allgemein .......................................................................................................... 1
+     1.2      Örtliche Situation .............................................................................................. 1
+2.      Grundlagen für die Ermittlung und Beurteilung der Immissionen und Emissionen .... 2
+     2.2      Planunterlagen und Ausgangsdaten ................................................................. 3
+3.      Berechnung des einwirkenden Verkehrslärms ......................................................... 4
+     3.1      Maßgebliche Immissionsorte ............................................................................ 4
+     3.2      Immissionsrichtwerte ........................................................................................ 5
+     3.3      Beurteilungszeitraum ........................................................................................ 5
+     3.4      Hindernisse und Höhen .................................................................................... 6
+     3.5      Berechnungsgrundlagen ................................................................................... 6
+     3.6      Emissionsquellen Verkehrslärm ........................................................................ 6
+     3.7    Ergebnisse Verkehrslärm .................................................................................. 7
+       3.7.1    Ergebnisse Verkehr Punktberechnung ....................................................... 7
+       3.7.2    Ergebnisse Verkehr Rasterberechnung ..................................................... 8
+4.      Lösungsvorschlag .................................................................................................. 10
+5.      Vorschläge textliche Festsetzungen ....................................................................... 13
+6.      Zusammenfassung ................................................................................................ 16
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -I-                                    94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Abbildungsverzeichnis
+Abbildung 3.1: Lageplan mit Kennzeichnung Immissionsorte IO1 – IO8 ......................... 4
+
+
+
+
+Tabellenverzeichnis
+Tabelle 2.1: Planunterlagen ............................................................................................ 3
+Tabelle 3.1: Orientierungswerte DIN 18005 /13/ - Öffentlicher Verkehrslärm .................. 5
+Tabelle 3.2: Immissionsgrenzwerte 16. BImSchV /66/ .................................................... 5
+Tabelle 3.3: Verkehrszahlen (BAYSIS 2024)................................................................... 6
+Tabelle 3.4: Verkehrszahlen (Prognose 2035) ................................................................ 6
+Tabelle 3.5: Ergebnisse Verkehrslärm ............................................................................ 7
+Tabelle 4.1: Ergebnisse Verkehrslärm .......................................................................... 10
+
+
+
+
+Änderungshistorie
+ Bezeichnung                     Beschreibung                                              Datum
+ Nr. S2205056                    Initiale Erstellung                                       15.10.2024
+ Nr. S2205056 rev. 1             Überarbeitung des Gutachtens aufgrund der                 19.11.2026
+                                 zwischenzeitlich erfolgten Änderungen des
+                                 Bebauungsplans.
+
+
+Anlagen
+
+
+Anlage 1:           Übersichtslageplan
+Anlage 2:           Lageplan
+Anlage 3:           Ergebnisse
+Anlage 4:           Eingangsdaten
+Anlage 5:           Isophonenkarten Verkehrslärm
+Anlage 6:           Verkehrsdaten
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+1.           Vorgang
+
+1.1      Allgemein
+Die Gemeinde Aldersbach beabsichtigt die Aufstellung des Bebauungsplanes „Schwaig
+X“ in Aldersbach, Landkreis Passau, Regierungsbezirk Niederbayern.
+
+Im Umgriff der Planfläche befindet sich die Pörndorfer Straße. Aufgrund der zu
+erwartenden Lärmimmissionen, wurde um eine schalltechnische Beurteilung gebeten.
+
+Im vorliegenden Bericht werden die von den einzelnen Lärmquellen ausgehenden
+Emissionen ermittelt und beurteilt. Im Falle von Überschreitungen der
+Orientierungswerte bzw. Grenzwerte, werden mögliche Lärmschutzmaßnahmen
+aufgezeigt.
+
+
+1.2      Örtliche Situation
+Die Planfläche befindet sich im Westen der Gemeinde Aldersbach.
+
+Auf der geplanten Fläche befinden sich nordöstlich bereits vereinzelte Häuser, die an
+zwei Straßen anbinden und die geplante Fläche dort umgeben. Weiterhin sind bereits
+im Norden und Süden Wohngebiete vorhanden. Westlich grenzt eine Wiesenfläche an.
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -1-                                    94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+2.           Grundlagen für die Ermittlung und Beurteilung der
+              Immissionen und Emissionen
+
+2.1      Zugrunde gelegte Normen und Richtlinien
+Bei der Ausarbeitung des schalltechnischen Berichts wurden die folgenden Unterlagen
+verwendet:
+
+/0/        Gesetz     zum    Schutz     vor  schädlichen    Umwelteinwirkungen durch
+           Luftverunreinigungen, Geräusche, Erschütterungen und ähnliche Vorgänge
+           (Bundes-Immissionsschutzgesetz – BImSchG) in der Fassung der
+           Bekanntmachung vom 17. Mai 2013 (BGB1. I S. 1274), zuletzt geändert durch
+           Art. 3 G vom 18. Juli 2017 (BGB1. I S. 2771, 2773)
+
+/2/        DIN 4109-1: Schallschutz im Hochbau – Teil 1: Mindestanforderungen, Stand
+           Januar 2018
+
+/9/        DIN ISO 9613-2: Akustik – Dämpfung des Schalls bei der Ausbreitung im Freien,
+           Teil 2: Allgemeines Berechnungsverfahren, Stand Oktober 1999
+
+/13/       DIN     18005:    Schallschutz   im     Städtebau;   Beiblatt    1 zu    Teil
+           1: Berechnungsverfahren; Schalltechnische Orientierungswerte für die
+           städtebauliche Planung, Mai 1987; bzw. DIN 18005: Schallschutz im Städtebau;
+           Teil 1: Grundlagen und Hinweise für die Planung; Stand Juli 2023
+
+/21/       TA Lärm: Allgemeine Verwaltungsvorschrift zur Änderung der Sechsten
+           Allgemeinen Verwaltungsvorschrift zum Bundes-Immissionsschutzgesetz
+           (Technische Anleitung zum Schutz gegen Lärm – TA Lärm), Stand Januar 2017
+
+/26/       RLS-19: Richtlinien für den Lärmschutz an Straßen, Forschungsgesellschaft für
+           Straßen- und Verkehrswesen, Stand 2019
+
+/66/       16. BImSchV: Sechzehnte Verordnung zur Durchführung des Bundes-
+           Immissionsschutzgesetzes, Verkehrslärmschutzverordnung, Stand 04.
+           November 2020
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -2-                                    94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+2.2      Planunterlagen und Ausgangsdaten
+Für die Erstellung des vorliegenden Berichts wurden folgende Daten und Unterlagen zur
+Verfügung gestellt:
+
+Tabelle 2.1: Planunterlagen
+        Bezeichnung                                Ersteller                       Maßstab                      Datum
+   Flächennutzungsplan                  Gemeinde Aldersbach                        1:10.000                          -
+   und Landschaftsplan
+      Verkehrsdaten                                BAYSIS                                -                   18.11.2026
+    IMMI Datei (*IPR):“
+     Voruntersuchung                         GeoPlan GmbH                                -                   19.11.2026
+     Verkehrslärm_15“
+        Vorentwurf                          Arc Architekten
+                                                                                    1:1.000                  02.09.2026
+      Bebauungsplan                        Partnerschaft mbB
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -3-                                    94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+3.           Berechnung des einwirkenden Verkehrslärms
+
+3.1      Maßgebliche Immissionsorte
+Maßgebliche     Immissionsorte      liegen                                 gemäß             der          16.          BImSchV
+(Verkehrslärmschutzverordnung) /66/
+
+           in Höhe der Geschossdecke (0,2 m über der Fensteroberkante) auf der Fassade
+           der zu schützenden Räume
+
+           bei Außenwohnbereichen 2 m über der Mitte der als Außenwohnbereich
+           genutzten Fläche.
+
+Als schutzbedürftige Räume im Sinne der DIN 4109-1 /2/ zählen
+    · Wohnräume, einschließlich Wohndielen, Wohnküchen;
+    · Schlafräume, einschließlich Übernachtungsräumen in Beherbergungsstätten;
+    · Bettenräume in Krankenhäuser und Sanatorien;
+    · Unterrichtsräume in Schulen, Hochschulen und ähnlichen Einrichtungen;
+    · Büroräume;
+    · Praxisräume, Sitzungsräume und ähnliche Arbeitsräume.
+
+
+Für die schalltechnische Berechnung des einwirkenden Verkehrslärms sind die
+folgenden Immissionsorte als maßgeblich zu betrachten:
+
+
+
+
+                 Abbildung 3.1: Lageplan mit Kennzeichnung Immissionsorte IO1 – IO8
+
+Gemäß den vorliegenden Unterlagen ist die Planflächen mit der Schutzwürdigkeit eines
+allgemeinen Wohngebietes (WA) einzustufen.
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -4-                                    94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+3.2 Immissionsrichtwerte
+Im Beiblatt 1 zu Teil 1 der DIN 18005 /13/ werden die in der nachfolgenden Tabelle
+aufgeführten Orientierungswerte genannt, welche nach geltendem und praktizierendem
+Bauplanungsrecht an den maßgeblichen Immissionsorten im Freien eingehalten, bzw.
+unterschritten werden sollen. Somit können schädliche Umwelteinwirkungen durch Lärm
+vorgebeugt und die mit der Eigenart des Baugebietes verbundenen Erwartungen auf
+angemessenen Schutz vor Lärmbelästigungen erfüllt werden.
+
+Tabelle 3.1: Orientierungswerte DIN 18005 /13/ - Öffentlicher Verkehrslärm
+   Orientierungswerte OW der DIN 18005 /13/– öffentlicher Verkehrslärm [dB(A)]
+         Zeitraum            WR            WA             MI           GE
+   Tag (6.00 – 22.00 Uhr)    50            55             60            65
+    Nacht (22.00 – 6.00
+                             40            45             50            55
+            Uhr)
+WR:        reines Wohngebiet                                      MI:        Kern-, Dorf-, Mischgebiet
+WA:        allgemeines Wohngebiet                                 GE:        Gewerbegebiet
+
+Beim Bau und bei der wesentlichen Änderung von Verkehrswegen ist die
+Verkehrslärmschutzverordnung (16. BImSchV) /66/ mit den darin festgelegten
+Immissionsgrenzwerten (IGW) als rechtsverbindlich zu beachten. Diese Grenzwerte
+liegen in der Regel um 4 dB(A) höher als die für die jeweilige Nutzungsart
+anzustrebenden Orientierungswerte (OW) für öffentlichen Verkehrslärm des Beiblattes 1
+zu Teil 1 der DIN 18005 /13/.
+
+Sind im Falle eines Heranrückens schutzbedürftiger Nutzungen an bestehende
+Verkehrswege in der Bauleitplanung Überschreitungen der anzustrebenden
+Orientierungswerte nicht zu vermeiden, so werden die Immissionsgrenzwerte der
+16. BImSchV /66/ oftmals als Abwägungsspielraum interpretiert und verwendet.
+Innerhalb dessen kann ein Planungsträger nach Ausschöpfung sinnvoll möglicher und
+verhältnismäßiger aktiver und/oder passiver Lärmschutzmaßnahmen die vorgesehene
+Nutzung realisieren, ohne die Rechtssicherheit der Planung infrage zu stellen.
+
+Tabelle 3.2: Immissionsgrenzwerte 16. BImSchV /66/
+              Immissionsgrenzwerte IGW der 16. BImSchV /66/ [dB(A)]
+         Zeitraum            WR            WA           MI                                                            GE
+   Tag (6.00 – 22.00 Uhr)     54           59           64                                                            69
+    Nacht (22.00 – 6.00
+                              44           49           54                                                             59
+            Uhr)
+WR:        reines Wohngebiet                                      MI:        Kern-, Dorf-, Mischgebiet, Urbane Gebiete
+WA:        allgemeines Wohngebiet                                 GE:        Gewerbegebiet
+
+
+
+3.3      Beurteilungszeitraum
+Tag
+Der Beurteilungszeitraum Tag erstreckt sich nach DIN 18005 von 6.00 Uhr bis 22.00
+Uhr.
+
+Nacht
+Der Beurteilungszeitraum Nacht erstreckt sich nach DIN 18005 von 22.00 Uhr bis 6.00
+Uhr.
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -5-                                    94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+3.4      Hindernisse und Höhen
+Die auf dem Ausbreitungsweg des Schalls vorhandenen Hindernisse sowie
+Geländehöhen (DGM-Daten des Bayer. Vermessungsamtes) wurden rechnerisch
+berücksichtigt. Bestehende Gebäude wurden, falls relevant, mit in die Berechnung
+aufgenommen. Reflexionen erster Ordnung an Baukörpern wurden bei der Berechnung
+mit einem Absorptionsverlust von 1 dB(A) berücksichtigt (glatte, unstrukturierte Wand).
+
+
+3.5      Berechnungsgrundlagen
+Die Durchführung der Schallausbreitungsberechnung erfolgt EDV-gestützt durch die
+Lärm-Software IMMI (Version 2025, Release 20260518) der Firma Wölfel nach dem A-
+bewerteten Prognoseverfahren der DIN ISO 9613-2 /9/.
+
+Die Parameter zur Bestimmung der Luftabsorption Aatm wurden auf eine Temperatur von
+10°C und eine relative Luftfeuchte von 70 % abgestimmt.
+
+Zur Berechnung der meteorologischen Korrektur Cmet wurde ein Faktor von C0 = 2 dB
+berücksichtigt.
+
+
+3.6 Emissionsquellen Verkehrslärm
+Dem Bayrischen Straßeninformationssystem (BAYSIS) können für die umliegenden
+Straßen folgende Verkehrszahlen (Stand 2024) entnommen werden:
+
+Tabelle 3.3: Verkehrszahlen (BAYSIS 2024)
+       Bezeichnung                           MT           MN                 pT                   PN                    v
+      Pörndorfer Straße
+                                            327          42                 4,9                  7,3           100/50 km/h
+          (St 2083)
+
+Zur Berücksichtigung eines Zuwachses bis zum Jahr 2035 wurde von einem Zuschlag
+von 10 % ausgegangen:
+
+Tabelle 3.4: Verkehrszahlen (Prognose 2035)
+      Bezeichnung                                                   pT                        PN                        v
+                                 MT            MN
+                                                              pt1          pt2         pn1          pn2
+     Pörndorfer
+                                 359           46             2,8         2,1          3,6         3,7         100/50 km/h
+  Straße (St 2083)
+
+MT:       Maßgebende Verkehrsstärke M in Kfz/h nach RLS-19, Tagesbereich 6 – 22 Uhr
+MN:       Maßgebende Verkehrsstärke M in Kfz/h nach RLS-19, Nachtbereich 22 – 6 Uhr
+pT:       Maßgebender Lkw-Anteil p im Tagesbereich nach RLS-90 am Gesamtverkehr M in %
+pN:       Maßgebender Lkw-Anteil p im Nachtbereich nach RLS-90 am Gesamtverkehr M in %
+p1:       Anteil Lastkraftwagen ohne Anhänger mit einer zulässigen Gesamtmasse über 3,5 t und
+          Busse in %
+p2:       Anteil Lastkraftwagen mit Anhänger bzw. Sattelkraftfahrzeuge (Zugmaschinen mit
+          Auflieger) mit einer zulässigen Gesamtmasse über 3,5 t
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -6-                                    94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+3.7 Ergebnisse Verkehrslärm
+
+3.7.1 Ergebnisse Verkehr Punktberechnung
+An den Immissionsorten IO1 – IO8 errechnen sich in den angegebenen Zeiträumen,
+verursacht durch die umliegenden Verkehrswege, folgende Beurteilungspegel:
+
+Tabelle 3.5: Ergebnisse Verkehrslärm
+                                     TAG (6-22h)                                          NACHT (22-6h)
+   Immissions-                          IGW                                                   IGW
+                              IRW                                                    IRW
+     punkt                               16.                         L r,A                     16.       L r,A
+                           DIN 18005                                              DIN 18005
+                                      BImSchV                                               BImSchV
+                             /dB(A)    /dB(A)                       /dB(A)          /dB(A)   /dB(A)     /dB(A)
+       IO1 EG                  55        59                          62,0             45       49        53,8
+       IO1 OG                  55        59                          64,1             45       49        55,9
+       IO2 EG                  55        59                          42,6             45       49        34,3
+       IO2 OG                  55        59                          58,1             45       49        49,9
+       IO3 EG                  55        59                          39,6             45       49        31,3
+       IO3 OG                  55        59                          55,7             45       49        47,4
+       IO4 EG                  55        59                          54,8             45       49        46,6
+       IO5 EG                  55        59                          55,4             45       49        47,2
+       IO5 OG                  55        59                          51,7             45       49        43,5
+       IO6 EG                  55        59                          53,2             45       49        45,0
+       IO6 OG                  55        59                          47,2             45       49        38,9
+       IO7 EG                  55        59                          50,2             45       49        41,9
+       IO7 OG                  55        59                          39,1             45       49        30,5
+       IO8 EG                  55        59                          44,9             45       49        36,5
+       IO8 OG                  55        59                          52,2             45       49        44,1
+*Überschreitung der Orientierungswerte nach DIN 18005 (Verkehrslärm)
+**Überschreitung der Grenzwerte nach 16. BImSchV
+
+
+Die Berechnungsergebnisse zeigen, dass die Orientierungswerte der DIN 18005 für
+Verkehrslärm im Tagzeitraum an den Immissionsorten IO1 EG, IO1 OG, IO2 OG,
+IO3 OG und IO 5 EG überschritten werden. Im Nachtzeitraum treten Überschreitungen
+der Orientierungswerte an den Immissionsorten IO1 EG, IO1 OG, IO2 OG, IO3 OG, IO4
+EG und IO5 EG auf.
+
+Die Immissionsgrenzwerte der 16. BImSchV werden tagsüber an den Immissionsorten
+IO1 EG und IO1 OG überschritten. Während der Nachtzeit treten Überschreitungen der
+Immissionsgrenzwerte bei den Immissionsorten IO1 EG, IO1 OG und IO2 OG auf.
+
+An allen übrigen Immissionsorten werden die jeweiligen Orientierungs- und Grenzwerte
+eingehalten.
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -7-                                    94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+3.7.2 Ergebnisse Verkehr Rasterberechnung
+Aufgrund der geplanten Bebauung auf der Planfläche sowie deren Eigenabschirmung,
+wurden zusätzlich Rasterberechnungen inkl. der Baukörper durchgeführt:
+
+Erdgeschoss (Berechnungshöhe 3,0 m ü. GOK)
+
+Tag
+
+
+
+
+Nacht
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -8-                                    94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+Obergeschoss (Berechnungshöhe 6,0 m ü. GOK)
+
+Tag
+
+
+
+
+Nacht
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                      -9-                                    94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+4.          Lösungsvorschlag
+Um eine Reduzierung der Pegel zu erreichen wurde im Norden der Fläche eine
+Kombination aus Lärmschutzwall (Oberkante 327,10 ü. N. N.) und Lärmschutzwand
+(Oberkante 329,10 ü. N. N.) in die Berechnungen mit einbezogen.
+
+Tabelle 4.1: Ergebnisse Verkehrslärm
+                                     TAG (6-22h)                                          NACHT (22-6h)
+   Immissions-                          IGW                                                   IGW
+                              IRW                                                    IRW
+     punkt                               16.                         L r,A                     16.       L r,A
+                           DIN 18005                                              DIN 18005
+                                      BImSchV                                               BImSchV
+                             /dB(A)    /dB(A)                       /dB(A)          /dB(A)   /dB(A)     /dB(A)
+       IO1 EG                  55        59                          54.7             45       49        46,4
+       IO1 OG                  55        59                          63.8             45       49        55.6
+       IO2 EG                  55        59                          41.3             45       49        33.1
+       IO2 OG                  55        59                          57.8             45       49        49.6
+       IO3 EG                  55        59                          39.5             45       49        31.3
+       IO3 OG                  55        59                          55.2             45       49        46.9
+       IO4 EG                  55        59                          54.4             45       49        46.2
+       IO5 EG                  55        59                          55.0             45       49        46.8
+       IO5 OG                  55        59                          50.0             45       49        41.8
+       IO6 EG                  55        59                          52.2             45       49        43.9
+       IO6 OG                  55        59                          46.7             45       49        38.5
+       IO7 EG                  55        59                          49.8             45       49        41.6
+       IO7 OG                  55        59                          39.1             45       49        30.5
+       IO8 EG                  55        59                          44.8             45       49        36.4
+       IO8 OG                  55        59                          52.0             45       49        43.8
+*Überschreitung der Orientierungswerte nach DIN 18005 (Verkehrslärm)
+**Überschreitung der Grenzwerte nach 16. BImSchV
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                     - 10 -                                  94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+Erdgeschoss (Berechnungshöhe 3,0 m ü. GOK)
+
+Tag
+
+
+
+
+Nacht
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                     - 11 -                                  94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+Obergeschoss (Berechnungshöhe 6,0 m ü. GOK)
+
+Tag
+
+
+
+
+Nacht
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                     - 12 -                                  94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+5.           Vorschläge textliche Festsetzungen
+Trotz der aktiven Lärmschutzmaßnahmen (Kombination Larmschutzwand/-wall) werden
+die Orientierungswerte nach DIN 18005 Schallschutz im Städtebau; Beiblatt 1 sowie die
+Grenzwerte der 16. BImSchV durch den Verkehrslärm teilweise überschritten. Aufgrund
+dessen, werden zum Schutz der zukünftigen Anwohner in den nachfolgenden Absätzen
+Vorschläge für textliche Festsetzungen erarbeitet.
+
+     1. Im Norden der Fläche sollte eine Kombination aus Lärmschutzwall (Oberkante
+        327,10 ü. N. N.) und Lärmschutzwand (Oberkante 329,10 ü. N. N.) vor der
+        Aufnahme der Wohnnutzung errichtet werden.
+     2. Schutzbedürftige Räume gemäß DIN 4109 (Schallschutz im Hochbau – Teil 1:
+        Mindestanforderungen, Stand Januar 2018) dürfen nur innerhalb des grünen
+        (≤ 49 dB) Bereiches ohne weitere Vorkehrungen errichtet werden. Innerhalb des
+        roten Bereiches (≤ 49 dB) müssen ausreichend lärmmindernde Maßnahmen
+        (z.B. Laubengang, Glaselemente, Hafencity-Fenster) vorgebaut werden. Ist dies
+        aus baulicher oder planerischer Sicht nicht möglich, müssen Fenster von
+        schutzbedürftigen Räumen, insbesondere Fenster von Schlaf- und
+        Kinderzimmern, mit einer fensterunabhängigen Lüftungseinrichtung ausgestattet
+        werden, sodass ein Öffnen der Fenster für Belüftungszwecke nicht zwingend
+        notwendig ist.
+
+           EG
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                     - 13 -                                  94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+           OG
+
+
+
+
+     3. Aufenthaltsbereiche im Freien (Balkon, Terrasse) sind im roten Bereich auf der
+        Fassadenseite, ohne direkte Sichtverbindung zur Straße anzuordnen. Alternativ
+        können diese mit ausreichend lärmabschirmenden Maßnahmen (geschlossenen
+        Brüstungen, Glaselemente, etc.) errichtet werden.
+
+           EG
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                     - 14 -                                  94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+           OG
+
+
+
+
+     4. Bei der Errichtung von schutzbedürftigen Räumen im Sinne der DIN 4109
+        (Büroräume, Aufenthaltsräume etc.) ist durch den Bauherrn ein Nachweis der
+        Anforderungen der DIN 4109 zu erbringen. Der Nachweis ist nach der jeweils
+        bauaufsichtlich eingeführten Fassung der DIN 4109 zu führen und im Zuge des
+        Baugenehmigungsverfahrens der Genehmigungsbehörde vorzulegen.
+
+
+Hinweis: Die den schalltechnischen Festsetzungen zu Grunde liegenden
+Vorschriften, insbesondere DIN-Vorschriften, können bei der Gemeinde zu den
+regulären Öffnungszeiten (telefonische Terminvereinbarung wird empfohlen)
+eingesehen werden.
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                     - 15 -                                  94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Schalltechnischer Bericht Nr. S2205056 rev.1
+Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+
+
+6.           Zusammenfassung
+Die Gemeinde Aldersbach beabsichtigt die Aufstellung des Bebauungsplanes „Schwaig
+X“ in Aldersbach, Landkreis Passau, Regierungsbezirk Niederbayern.
+
+Im Umgriff der Planfläche befindet sich die Pörndorfer Straße. Aufgrund der zu
+erwartenden Lärmimmissionen, wurde um eine schalltechnische Beurteilung gebeten.
+
+Unter den im vorliegenden Untersuchungsbericht behandelten Voraussetzungen
+(textliche Festsetzungen im BP, Eingangsdaten) ist ein ausreichender Lärmschutz für
+die zukünftigen Bewohner gesichert.
+
+Dieser schalltechnische Bericht basiert auf den derzeit aktuellen Planungen und
+Angaben. Bei Änderungen ist der Berichtersteller hinzuzuziehen, da sich aufgrund von
+Abweichungen andere Resultate ergeben können.
+
+
+
+
+______________________________________________________________________________________________________________________________
+                                                                                                             Donau-Gewerbepark 5
+                                                                     - 16 -                                  94486 OSTERHOFEN
+                                                                                                            Tel.: 0 99 32 / 95 44 - 0
+Anlage 1
+                                   #_
+
+
+
+
+                                   Lage des Untersuchungsgebiets
+
+
+                        Bebauungsplan Schwaig X, Aldersbach
+Auftraggeber:
+
+
+         Gemeinde
+         Aldersbach
+Bearbeitung:
+                                Übersichtsplan
+         Sarah Weiß
+Datum:                                                                    Anlage:
+
+         19.11.2026                           Donau-Gewerbepark 5                        1
+Maßstab:                                                                  Blatt :
+                                              94486 Osterhofen
+           1 : 25.000                         Tel.: +49 (0)9932 9544-0                   1
+Kartenvorlage:                                                            Projekt-Nr.:
+                                              Fax.: +49 (0)9932 9544-77
+         BayernAtlas                                                          S2205056 rev.1
+Anlage 2
+                           Bebauungsplan ,,Schwaig X“, Aldersbach
+
+
+                      800600               800650             800700               800750    800800         800850
+
+           Lageplan [ Immissionsorte ohne Lärmschutzwand ]                                                                        Geoplan GmbH
+                        1843                             P÷rndorfer Stra e                                                     Donau-Gewerbepark 5
+                                                                                                                                 94486 Osterhofen
+                                     IO1
+
+
+
+
+                                                                                                                     5389900
+ 5389900
+
+
+
+
+                                                               IO2                                                             Legende
+
+                                                                                       IO3                                         Hilfslinie
+                                                                                                                                   Höhenpunkt
+                                                                                                                                   Immissionspunkt
+
+
+
+
+                                                                                                                     5389850
+ 5389850
+
+
+
+
+                                                                                                                                   Gebäude
+                                                                                                                                   Straße /RLS-19
+
+
+
+                                  IO4
+                                                              IO5
+                                                                             IO6
+
+
+
+
+                                                                                                                     5389800
+ 5389800
+
+
+
+
+                        IO8
+                                                                                                      IO7
+
+
+
+
+                                                                               312/8
+
+
+
+
+                                                                                                                     5389750
+ 5389750
+
+
+
+
+           0              M 1:1600              100 m
+
+                      800600               800650             800700               800750    800800         800850
+
+
+
+IMMI 2025/2c
+                            Bebauungsplan ,,Schwaig X“, Aldersbach
+                                       mit Lärmschutz
+                      800600                800650               800700               800750    800800         800850
+
+           Lageplan [ Immissionsorte mit Lärmschutzwand ]                                                                            Geoplan GmbH
+                        1843                                P÷rndorfer Stra e                                                     Donau-Gewerbepark 5
+                                                                                                                                    94486 Osterhofen
+                                      IO1
+
+
+
+
+                                                                                                                        5389900
+ 5389900
+
+
+
+
+                                                                  IO2                                                             Legende
+
+                                                                                          IO3                                         Hilfslinie
+                                                                                                                                      Höhenpunkt
+                                                                                                                                      Erdwall (HOEL)
+
+
+
+
+                                                                                                                        5389850
+ 5389850
+
+
+
+
+                                                                                                                                      Immissionspunkt
+                                                                                                                                      Wandelement
+                                                                                                                                      Gebäude
+                                                                                                                                      Straße /RLS-19
+                                  IO4
+                                                                 IO5
+                                                                                IO6
+
+
+
+
+                                                                                                                        5389800
+ 5389800
+
+
+
+
+                        IO8
+                                                                                                         IO7
+
+
+
+
+                                                                                  312/8
+
+
+
+
+                                                                                                                        5389750
+ 5389750
+
+
+
+
+           0               M 1:1600             100 m
+
+                      800600                800650               800700               800750    800800         800850
+
+
+
+IMMI 2025/2c
+Anlage 3
+Firma:        GeoPlan GmbH
+Bearbeiter:   Sarah Weiß
+Projekt:      S2205056 rev. 1
+
+
+Kurze Liste                                Punktberechnung
+Immissionsberechnung                       Beurteilung nach 16. BImSchV (2021)
+Immissionsorte ohne Lärmschutzwand         Einstellung: Kopie von "Referenzeinstellung"
+                                                Tag (6h-22h)             Nacht (22h-6h)
+                                                  IRW          L r,A       IRW            L r,A
+                                                   /dB          /dB         /dB            /dB
+IPkt001       IO 1 EG                             59.0         62.0        49.0           53.8
+IPkt002       IO 1 OG                             59.0         64.1        49.0           55.9
+IPkt003       IO 2 EG                             59.0         42.6        49.0           34.3
+IPkt004       IO 2 OG                             59.0         58.1        49.0           49.9
+IPkt005       IO 3 EG                             59.0         39.6        49.0           31.3
+IPkt006       IO 3 OG                             59.0         55.7        49.0           47.4
+IPkt007       IO 4 EG                             59.0         54.8        49.0           46.6
+IPkt008       IO 4 OG                             59.0         55.4        49.0           47.2
+IPkt009       IO 5 EG                             59.0         51.7        49.0           43.5
+IPkt010       IO 5 OG                             59.0         53.2        49.0           45.0
+IPkt011       IO 6 EG                             59.0         47.2        49.0           38.9
+IPkt012       IO 6 OG                             59.0         50.2        49.0           41.9
+IPkt013       IO 7 EG                             59.0         39.1        49.0           30.5
+IPkt014       IO 7 OG                             59.0         44.9        49.0           36.5
+IPkt015       IO 8 EG                             59.0         52.2        49.0           44.1
+IPkt016       IO 8 OG                             59.0         53.4        49.0           45.2
+
+
+
+
+IMMI 2025 S:\Dokumente\Arbeit\GeoPlan\Projekte\S2205056\Voruntersuchung Verkehrslärm_14\Voruntersuchung Verkehrslärm_15.IPR   Seite   1
+Firma:        GeoPlan GmbH
+Bearbeiter:   Sarah Weiß
+Projekt:      S2205056 rev. 1
+
+
+Kurze Liste                                Punktberechnung
+Immissionsberechnung                       Beurteilung nach 16. BImSchV (2021)
+Immissionsorte mit Lärmschutzwand          Einstellung: Kopie von "Referenzeinstellung"
+                                                Tag (6h-22h)             Nacht (22h-6h)
+                                                  IRW          L r,A       IRW            L r,A
+                                                   /dB          /dB         /dB            /dB
+IPkt001       IO 1 EG                             59.0         54.7        49.0           46.4
+IPkt002       IO 1 OG                             59.0         63.8        49.0           55.6
+IPkt003       IO 2 EG                             59.0         41.3        49.0           33.1
+IPkt004       IO 2 OG                             59.0         57.8        49.0           49.6
+IPkt005       IO 3 EG                             59.0         39.5        49.0           31.3
+IPkt006       IO 3 OG                             59.0         55.2        49.0           46.9
+IPkt007       IO 4 EG                             59.0         54.4        49.0           46.2
+IPkt008       IO 4 OG                             59.0         55.0        49.0           46.8
+IPkt009       IO 5 EG                             59.0         50.0        49.0           41.8
+IPkt010       IO 5 OG                             59.0         52.2        49.0           43.9
+IPkt011       IO 6 EG                             59.0         46.7        49.0           38.5
+IPkt012       IO 6 OG                             59.0         49.8        49.0           41.6
+IPkt013       IO 7 EG                             59.0         39.1        49.0           30.5
+IPkt014       IO 7 OG                             59.0         44.8        49.0           36.4
+IPkt015       IO 8 EG                             59.0         52.0        49.0           43.8
+IPkt016       IO 8 OG                             59.0         53.1        49.0           44.9
+
+
+
+
+IMMI 2025 S:\Dokumente\Arbeit\GeoPlan\Projekte\S2205056\Voruntersuchung Verkehrslärm_14\Voruntersuchung Verkehrslärm_15.IPR   Seite   1
+Anlage 4
+Firma:                GeoPlan GmbH
+Bearbeiter:           Sarah Weiß
+Projekt:              S2205056                                                                                                                               Eingabedaten
+
+
+Projekt | Eigenschaften
+Prognosetyp:                              Lärm
+Prognoseart:                              Lärm (nationale Normen)
+Beurteilung nach:                         16. BImSchV (2021)
+Projekt-Notizen
+
+
+Arbeitsbereich
+Koordinatensystem:                        UTM (Streifenbreite 6°), nördliche Hemisphäre
+Koordinatendatum:                         WGS84 (Weltweit GPS), geozentrisch
+Meridianstreifen:                         32
+                                                                       von ...                                    bis ...                              Ausdehnung                              Fläche
+                                   x /m                           799620.00                                 801240.00                                     1620.00                          1.28 km²
+                                   y /m                         5389410.00                                 5390200.00                                      790.00
+                                   z /m                                -50.00                                   380.00                                     430.00
+Geländehöhen in den Eckpunkten
+                    xmin / ymax (z4)                                     0.00                         xmax / ymax (z3)                                       0.00
+                      xmin / ymin (z1)                                   0.00                         xmax / ymin (z2)                                       0.00
+
+
+Zuordnung von Elementgruppen zu den Varianten
+                    Elementgruppen                                  Variante 0                 Immissionsorte                   Immissionsorte           Raster ohne LSW         Raster mit LSW
+                                                                                            ohne Lärmschutzwand             mit Lärmschutzwand
+Gruppe 0                                                                +                              +                              +                           +                    +
+GEBAEUDE_UMRING                                                         +                              +                              +                           +                    +
+GRENZPUNKT_GENAU                                                        +                              +                              +                           +                    +
+GRENZPUNKT_SONSTIGER                                                    +                              +                              +                           +                    +
+BESONDERERGEBAEUDEPUNKT_GENAU                                           +                              +                              +                           +                    +
+BESONDERERGEBAEUDEPUNKT_SONSTIGER                                       +                              +                              +                           +                    +
+SONSTIGERVERMESSUNGSPUNKT                                               +                              +                              +                           +                    +
+KATASTERFESTPUNKT                                                       +                              +                              +                           +                    +
+FLURSTUECK                                                              +                              +                              +                           +                    +
+FIRSTLINIE                                                              +                              +                              +                           +                    +
+FLURSTUECKSNUMMER                                                       +                              +                              +                           +                    +
+LAGEBEZEICHNUNG                                                         +                              +                              +                           +                    +
+Lärmschutzwand 1                                                        +
+Lärmschutzwand 0,5 m                                                    +                                                             +                                                +
+Immissionsorte                                                          +                              +                              +
+
+
+Verfügbare Raster
+           Name                     x min             x max              y min                y max          dx            dy        nx      ny           Bezug        Höhe /m          Bereich
+                                      /m                /m                 /m                   /m           /m            /m
+Raster 0                            799620.00         801240.00        5389410.00            5390200.00     20.00      20.00           82         40         relativ         4.00    Arbeitsbereich
+Erdgeschoss                         800540.00         800940.00        5389700.00            5389970.00      2.00          2.00      201         136         relativ         3.00      Rechteck
+1. Obergeschoss                     800540.00         800940.00        5389700.00            5389970.00      2.00          2.00      201         136         relativ         6.00      Rechteck
+2. Obergeschoss                     800540.00         800940.00        5389700.00            5389970.00      1.00          1.00      401         271         relativ         9.00      Rechteck
+
+
+Berechnungseinstellung                                                           Kopie von "Referenzeinstellung"
+Rechenmodell                                                                     Punktberechnung                Rasterberechnung
+Gleitende Anpassung des Erhebungsgebietes an die Lage des IPKT
+L /m
+Gelände-Triangulations-Kanten sind Hindernisse                                   Ja                             Ja
+negativer Umweg bei Gelände-Triangulations-Kanten berücksichtigen                Ja                             Ja
+Verbesserte Interpolation in den Randbereichen                                   Ja                             Ja
+Freifeld vor Reflexionsflächen /m
+ für Quellen                                                                          1.0                            1.0
+ für Immissionspunkte                                                                 1.0                            1.0
+Haus: weißer Rand bei Raster                                                     Nein                           Nein
+Zwischenausgaben                                                                 Keine                          Keine
+
+
+Art der Einstellung                                                              Referenzeinstellung            Referenzeinstellung
+Reichweite von Quellen begrenzen:
+ * Suchradius /m (Abstand Quelle-IP) begrenzen:                                  Nein                           Nein
+ * Mindest-Pegelabstand /dB:                                                     Nein                           Nein
+Projektion von Linienquellen                                                     Ja                             Ja
+Projektion von Flächenquellen                                                    Ja                             Ja
+Beschränkung der Projektion                                                      Nein                           Nein
+ * Radius /m um Quelle herum:
+ * Radius /m um IP herum:
+Mindestlänge für Teilstücke /m                                                        1.0                            1.0
+Variable Min.-Länge für Teilstücke:
+ * in Prozent des Abstandes IP-Quelle                                            Nein                           Nein
+Zus. Faktor für Abstandskriterium                                                     1.0                            1.0
+
+
+
+IMMI 2025 S:\Dokumente\Arbeit\GeoPlan\Projekte\S2205056\Voruntersuchung Verkehrslärm_14\Voruntersuchung Verkehrslärm_15.IPR                                                            Seite       1
+Firma:             GeoPlan GmbH
+Bearbeiter:        Sarah Weiß
+Projekt:           S2205056                                                                                                                         Eingabedaten
+
+
+Berechnungseinstellung                                            Kopie von "Referenzeinstellung"
+Rechenmodell                                                      Punktberechnung                   Rasterberechnung
+Einfügungsdämpfung abweichend von Regelwerk:                      Nein                              Nein
+ * Einfügungsdämpfung begrenzen:
+ * Grenzwert /dB für Einfachbeugung:
+ * Grenzwert /dB für Mehrfachbeugung:
+Berechnung der Abschirmung bei VDI 2720, ISO9613
+ * Seitlicher Umweg                                               Ja                                Ja
+ * Seitlicher Umweg bei Spiegelquellen                            Nein                              Nein
+
+
+Reflexion
+Reflexion (max. Ordnung)                                          1                                 1
+Suchradius /m (Abstand Quelle-IP) begrenzen:                      Nein                              Nein
+ * Suchradius /m
+Reichweite von Refl.Flächen begrenzen:
+ * Radius um Quelle oder IP /m:                                   Nein                              Nein
+ * Mindest-Pegelabstand /dB:                                      Nein                              Nein
+Spiegelquellen durch Projektion                                   Ja                                Ja
+Keine Refl. bei vollständiger Abschirmung                         Ja                                Ja
+Strahlen als Hilfslinien sichern                                  Nein                              Nein
+
+
+
+Teilstück-Kontrolle
+Teilstück-Kontrolle nach Schall 03:                               Ja                                Ja
+Teilstück-Kontrolle auch für andere Regelwerke:                   Nein                              Nein
+Beschleunigte Iteration (Näherung):                               Nein                              Nein
+Geforderte Genauigkeit /dB:                                            0.1                               0.1
+Zwischenergebnisse anzeigen:                                      Nein                              Nein
+
+
+Globale Parameter                                                                         Kopie von "Referenzeinstellung"
+Voreinstellung von G außerhalb von DBOD-Elementen                                                                            0.00
+Temperatur /°                                                                                                                 10
+relative Feuchte /%                                                                                                           70
+Wohnfläche pro Einw. /m² (=0.8*Brutto)                                                                                      40.00
+Mittlere Stockwerkshöhe in m                                                                                                 2.80
+Pauschale Meteorologie (Directive 2002/49/EC):                                     Tag              Abend                   Nacht
+Pauschale Meteorologie (Directive 2002/49/EC):                                     2.00                  1.00                0.00
+
+
+Parameter der Bibliothek: RLS-19                                                          Kopie von "Referenzeinstellung"
+Berücksichtigt Bewuchs-Elemente                                                                                              Nein
+Berücksichtigt Bebauungs-Elemente                                                                                            Nein
+Berücksichtigt Boden-Elemente                                                                                                Nein
+
+
+Dämmspektren (Interne Datenbank)
+Name                                                                   S     Typ                    16          32     63       125       250         500   1000     2000      4000      8000
+                                                                dB(A)                               Hz          Hz     Hz           Hz     Hz         Hz      Hz          Hz    Hz          Hz
+LSW                                                              30.0                     dB
+
+
+Beurteilungszeiträume
+T1                 Tag (6h-22h)
+T2                 Nacht (22h-6h)
+
+
+Höhenlinie (2)                                                                                                                                                                   Variante 0
+Element            Bezeichnung                       Gruppe                           Darstellung                                    Knotenzahl              Länge /m            Fläche /m²
+                   Geometrie                                                              Nr                         x/m                   y/m               z(abs) /m            ! z(rel) /m
+Element            Bezeichnung                       Gruppe                           Darstellung                                    Knotenzahl              Länge /m            Fläche /m²
+HOEL010            Erdwall                           Lärmschutzwand 1                 Erdwall                                                   5               161.09                      ---
+                   Geometrie                                                              Nr                         x/m                   y/m              ! z(abs) /m               z(rel) /m
+                                                                             Knoten:            1               800630.41            5389903.07                 327.10                    0.00
+                                                                                                2               800630.21            5389899.42                 327.10                    0.00
+                                                                                                3               800706.27            5389899.96                 327.10                    0.00
+                                                                                                4               800707.65            5389903.87                 327.10                    0.00
+                                                                                                5               800630.41            5389903.07                 327.10                    0.00
+
+
+Element            Bezeichnung                       Gruppe                           Darstellung                                    Knotenzahl              Länge /m            Fläche /m²
+HOEL011            Erdwall                           Lärmschutzwand 0,5 m             Erdwall                                                   5               161.09                      ---
+                   Geometrie                                                              Nr                         x/m                   y/m              ! z(abs) /m               z(rel) /m
+                                                                             Knoten:            1               800630.41            5389903.07                 327.10                    0.00
+                                                                                                2               800630.21            5389899.42                 327.10                    0.00
+                                                                                                3               800706.27            5389899.96                 327.10                    0.00
+
+
+
+IMMI 2025 S:\Dokumente\Arbeit\GeoPlan\Projekte\S2205056\Voruntersuchung Verkehrslärm_14\Voruntersuchung Verkehrslärm_15.IPR                                                    Seite         2
+Firma:            GeoPlan GmbH
+Bearbeiter:       Sarah Weiß
+Projekt:          S2205056                                                                                                            Eingabedaten
+
+
+Höhenlinie (2)                                                                                                                                                 Variante 0
+Element           Bezeichnung                        Gruppe                    Darstellung                             Knotenzahl                Länge /m     Fläche /m²
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                                        4          800707.65           5389903.87                  327.10            0.00
+                                                                                        5          800630.41           5389903.07                  327.10            0.00
+
+
+Immissionspunkt (16)                                                                                                                                           Variante 0
+                  Bezeichnung                        Gruppe                                  Richtwerte /dB(A)            Nutzung           T1         T2
+                                                                                              Geometrie: x /m                 y /m               z(abs) /m       z(rel) /m
+
+
+IPkt001           IO 1 EG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800651.48           5389891.43                  328.11            3.00
+IPkt002           IO 1 OG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800651.48           5389891.43                  331.11            6.00
+IPkt003           IO 2 EG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800704.03           5389879.18                  328.24            3.00
+IPkt004           IO 2 OG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800704.03           5389879.18                  331.24            6.00
+IPkt005           IO 3 EG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800759.47           5389865.57                  328.25            3.00
+IPkt006           IO 3 OG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800759.47           5389865.57                  331.25            6.00
+IPkt007           IO 4 EG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800620.23           5389822.39                  328.44            3.00
+IPkt008           IO 4 OG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800620.23           5389822.39                  331.44            6.00
+IPkt009           IO 5 EG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800684.95           5389808.72                  328.64            3.00
+IPkt010           IO 5 OG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800684.95           5389808.72                  331.64            6.00
+IPkt011           IO 6 EG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800734.50           5389793.94                  328.86            3.00
+IPkt012           IO 6 OG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800734.50           5389793.94                  331.86            6.00
+IPkt013           IO 7 EG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800838.76           5389774.26                  327.84            3.00
+IPkt014           IO 7 OG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800838.76           5389774.26                  330.84            6.00
+IPkt015           IO 8 EG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800615.53           5389796.74                  328.53            3.00
+IPkt016           IO 8 OG                            Immissionsorte                          Richtwerte /dB(A) Allg./rein. Wohngeb.      59.00       49.00
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+                                                                              Geometrie:           800615.53           5389796.74                  331.53            6.00
+
+
+Wandelement (2)                                                                                                                                                Variante 0
+Element           Bezeichnung                        Gruppe                    Darstellung                             Knotenzahl                Länge /m     Fläche /m²
+                  Geometrie                                                        Nr                     x/m                  y/m               z(abs) /m     ! z(rel) /m
+Element           Bezeichnung                        Gruppe                    Darstellung                             Knotenzahl                Länge /m     Fläche /m²
+WAND015           Lärmschutzwand                     Lärmschutzwand 1          WAND                                              3                 198.85              ---
+                  Geometrie                                                        Nr                     x/m                  y/m           ! z(abs) /m        z(rel) /m
+                                                                         Knoten:        1          800630.89           5389901.35                  328.60            1.50
+                                                                                        2          800719.64           5389902.18                  328.60            3.37
+                                                                                        3          800823.97           5389867.02                  328.60            2.91
+
+
+Element           Bezeichnung                        Gruppe                    Darstellung                             Knotenzahl                Länge /m     Fläche /m²
+
+
+
+IMMI 2025 S:\Dokumente\Arbeit\GeoPlan\Projekte\S2205056\Voruntersuchung Verkehrslärm_14\Voruntersuchung Verkehrslärm_15.IPR                                  Seite      3
+Firma:            GeoPlan GmbH
+Bearbeiter:       Sarah Weiß
+Projekt:          S2205056                                                                                                        Eingabedaten
+
+
+Wandelement (2)                                                                                                                                          Variante 0
+Element           Bezeichnung                        Gruppe                    Darstellung                         Knotenzahl             Länge /m      Fläche /m²
+                  Geometrie                                                        Nr                   x/m               y/m              z(abs) /m     ! z(rel) /m
+WAND016           Lärmschutzwand erhöht 0,5 m        Lärmschutzwand 0,5 m      WAND                                           3              198.85              ---
+                  Geometrie                                                        Nr                   x/m               y/m            ! z(abs) /m      z(rel) /m
+                                                                         Knoten:        1         800630.89        5389901.35                329.10            2.00
+                                                                                        2         800719.64        5389902.18                329.10            3.87
+                                                                                        3         800823.97        5389867.02                329.10            3.41
+
+
+Straße /RLS-19 (2)                                                                                                                                       Variante 0
+Element           Bezeichnung                        Gruppe                    Darstellung                         Knotenzahl             Länge /m      Fläche /m²
+SR19002           Pörndorfer Straße*                 Gruppe 0                  SR19                                           2              269.42              ---
+SR19001           Pörndorfer Straße                  Gruppe 0                  SR19                                           5              198.49              ---
+
+
+
+
+IMMI 2025 S:\Dokumente\Arbeit\GeoPlan\Projekte\S2205056\Voruntersuchung Verkehrslärm_14\Voruntersuchung Verkehrslärm_15.IPR                            Seite      4
+Anlage 5
+                           Bebauungsplan ,,Schwaig X“, Aldersbach
+                              Raster EG Tag - ohne Lärmschutz
+                      800600               800650              800700         800750   800800   800850
+
+           Raster Tag (6h-22h) [ Raster ohne LSW, Rel. Höhe 3.00m ]                                                    Geoplan GmbH
+                        1843                              P÷rndorfer Stra e                                         Donau-Gewerbepark 5
+                                                                                                                      94486 Osterhofen
+
+
+
+
+                                                                                                         5389900
+ 5389900
+
+
+
+
+                                                                                                                   Legende
+
+                                                                                                                        Hilfslinie
+                                                                                                                        Höhenpunkt
+                                                                                                                        Erdwall (HOEL)
+
+
+
+
+                                                                                                         5389850
+ 5389850
+
+
+
+
+                                                                                                                        Immissionspunkt
+                                                                                                                        Wandelement
+                                                                                                                        Gebäude
+                                                                                                                        Straße /RLS-19
+
+
+
+
+                                                                                                         5389800
+ 5389800
+
+
+
+
+                                                                                                                   Tag (6h-22h)
+                                                                                                                   Pegel
+                                                                                                                   dB(A)
+                                                                                                                        >..-55
+                                                                                                                       >55-56
+                                                                                                                       >56-57
+                                                                                                                       >57-58
+                                                                              312/8
+
+
+
+
+                                                                                                         5389750
+ 5389750
+
+
+
+
+                                                                                                                       >58-59
+                                                                                                                       >59-60
+                                                                                                                       >60-61
+                                                                                                                       >61-62
+                                                                                                                       >62-63
+           0              M 1:1600              100 m
+                                                                                                                       >63-64
+                      800600               800650              800700         800750   800800   800850                 >64-..
+
+
+
+IMMI 2025/2c
+                           Bebauungsplan ,,Schwaig X“, Aldersbach
+                             Raster EG Nacht - ohne Lärmschutz
+                      800600               800650              800700         800750   800800   800850
+
+           Raster Nacht (22h-6h) [ Raster ohne LSW, Rel. Höhe 3.00m ]                                                  Geoplan GmbH
+                        1843                              P÷rndorfer Stra e                                         Donau-Gewerbepark 5
+                                                                                                                      94486 Osterhofen
+
+
+
+
+                                                                                                         5389900
+ 5389900
+
+
+
+
+                                                                                                                   Legende
+
+                                                                                                                        Hilfslinie
+                                                                                                                        Höhenpunkt
+                                                                                                                        Erdwall (HOEL)
+
+
+
+
+                                                                                                         5389850
+ 5389850
+
+
+
+
+                                                                                                                        Immissionspunkt
+                                                                                                                        Wandelement
+                                                                                                                        Gebäude
+                                                                                                                        Straße /RLS-19
+
+
+
+
+                                                                                                         5389800
+ 5389800
+
+
+
+
+                                                                                                                   Nacht (22h-6h)
+                                                                                                                   Pegel
+                                                                                                                   dB(A)
+                                                                                                                       >..-45
+                                                                                                                       >45-46
+                                                                                                                       >46-47
+                                                                                                                       >47-48
+                                                                              312/8
+
+
+
+
+                                                                                                         5389750
+ 5389750
+
+
+
+
+                                                                                                                       >48-49
+                                                                                                                       >49-50
+                                                                                                                       >50-51
+                                                                                                                       >51-52
+                                                                                                                       >52-53
+           0              M 1:1600              100 m
+                                                                                                                       >53-54
+                      800600               800650              800700         800750   800800   800850                 >54-..
+
+
+
+IMMI 2025/2c
+                           Bebauungsplan ,,Schwaig X“, Aldersbach
+                              Raster OG Tag - ohne Lärmschutz
+                      800600               800650              800700         800750   800800   800850
+
+           Raster Tag (6h-22h) [ Raster ohne LSW, Rel. Höhe 6.00m ]                                                    Geoplan GmbH
+                        1843                              P÷rndorfer Stra e                                         Donau-Gewerbepark 5
+                                                                                                                      94486 Osterhofen
+
+
+
+
+                                                                                                         5389900
+ 5389900
+
+
+
+
+                                                                                                                   Legende
+
+                                                                                                                        Hilfslinie
+                                                                                                                        Höhenpunkt
+                                                                                                                        Erdwall (HOEL)
+
+
+
+
+                                                                                                         5389850
+ 5389850
+
+
+
+
+                                                                                                                        Immissionspunkt
+                                                                                                                        Wandelement
+                                                                                                                        Gebäude
+                                                                                                                        Straße /RLS-19
+
+
+
+
+                                                                                                         5389800
+ 5389800
+
+
+
+
+                                                                                                                   Tag (6h-22h)
+                                                                                                                   Pegel
+                                                                                                                   dB(A)
+                                                                                                                        >..-55
+                                                                                                                       >55-56
+                                                                                                                       >56-57
+                                                                                                                       >57-58
+                                                                              312/8
+
+
+
+
+                                                                                                         5389750
+ 5389750
+
+
+
+
+                                                                                                                       >58-59
+                                                                                                                       >59-60
+                                                                                                                       >60-61
+                                                                                                                       >61-62
+                                                                                                                       >62-63
+           0              M 1:1600              100 m
+                                                                                                                       >63-64
+                      800600               800650              800700         800750   800800   800850                 >64-..
+
+
+
+IMMI 2025/2c
+                           Bebauungsplan ,,Schwaig X“, Aldersbach
+                             Raster OG Nacht - ohne Lärmschutz
+                      800600               800650              800700         800750   800800   800850
+
+           Raster Nacht (22h-6h) [ Raster ohne LSW, Rel. Höhe 6.00m ]                                                  Geoplan GmbH
+                        1843                              P÷rndorfer Stra e                                         Donau-Gewerbepark 5
+                                                                                                                      94486 Osterhofen
+
+
+
+
+                                                                                                         5389900
+ 5389900
+
+
+
+
+                                                                                                                   Legende
+
+                                                                                                                        Hilfslinie
+                                                                                                                        Höhenpunkt
+                                                                                                                        Erdwall (HOEL)
+
+
+
+
+                                                                                                         5389850
+ 5389850
+
+
+
+
+                                                                                                                        Immissionspunkt
+                                                                                                                        Wandelement
+                                                                                                                        Gebäude
+                                                                                                                        Straße /RLS-19
+
+
+
+
+                                                                                                         5389800
+ 5389800
+
+
+
+
+                                                                                                                   Nacht (22h-6h)
+                                                                                                                   Pegel
+                                                                                                                   dB(A)
+                                                                                                                       >..-45
+                                                                                                                       >45-46
+                                                                                                                       >46-47
+                                                                                                                       >47-48
+                                                                              312/8
+
+
+
+
+                                                                                                         5389750
+ 5389750
+
+
+
+
+                                                                                                                       >48-49
+                                                                                                                       >49-50
+                                                                                                                       >50-51
+                                                                                                                       >51-52
+                                                                                                                       >52-53
+           0              M 1:1600              100 m
+                                                                                                                       >53-54
+                      800600               800650              800700         800750   800800   800850                 >54-..
+
+
+
+IMMI 2025/2c
+                            Bebauungsplan ,,Schwaig X“, Aldersbach
+                                Raster EG Tag - mit Lärmschutz
+                      800600               800650               800700         800750   800800   800850
+
+           Raster Tag (6h-22h) [ Raster mit LSW, Rel. Höhe 3.00m ]                                                      Geoplan GmbH
+                        1843                               P÷rndorfer Stra e                                         Donau-Gewerbepark 5
+                                                                                                                       94486 Osterhofen
+
+
+
+
+                                                                                                          5389900
+ 5389900
+
+
+
+
+                                                                                                                    Legende
+
+                                                                                                                         Hilfslinie
+                                                                                                                         Höhenpunkt
+                                                                                                                         Erdwall (HOEL)
+
+
+
+
+                                                                                                          5389850
+ 5389850
+
+
+
+
+                                                                                                                         Immissionspunkt
+                                                                                                                         Wandelement
+                                                                                                                         Gebäude
+                                                                                                                         Straße /RLS-19
+
+
+
+
+                                                                                                          5389800
+ 5389800
+
+
+
+
+                                                                                                                    Tag (6h-22h)
+                                                                                                                    Pegel
+                                                                                                                    dB(A)
+                                                                                                                         >..-55
+                                                                                                                        >55-56
+                                                                                                                        >56-57
+                                                                                                                        >57-58
+                                                                               312/8
+
+
+
+
+                                                                                                          5389750
+ 5389750
+
+
+
+
+                                                                                                                        >58-59
+                                                                                                                        >59-60
+                                                                                                                        >60-61
+                                                                                                                        >61-62
+                                                                                                                        >62-63
+           0               M 1:1600              100 m
+                                                                                                                        >63-64
+                      800600               800650               800700         800750   800800   800850                 >64-..
+
+
+
+IMMI 2025/2c
+                            Bebauungsplan ,,Schwaig X“, Aldersbach
+                               Raster EG Nacht - mit Lärmschutz
+                      800600               800650               800700         800750   800800   800850
+
+           Raster Nacht (22h-6h) [ Raster mit LSW, Rel. Höhe 3.00m ]                                                    Geoplan GmbH
+                        1843                               P÷rndorfer Stra e                                         Donau-Gewerbepark 5
+                                                                                                                       94486 Osterhofen
+
+
+
+
+                                                                                                          5389900
+ 5389900
+
+
+
+
+                                                                                                                    Legende
+
+                                                                                                                         Hilfslinie
+                                                                                                                         Höhenpunkt
+                                                                                                                         Erdwall (HOEL)
+
+
+
+
+                                                                                                          5389850
+ 5389850
+
+
+
+
+                                                                                                                         Immissionspunkt
+                                                                                                                         Wandelement
+                                                                                                                         Gebäude
+                                                                                                                         Straße /RLS-19
+
+
+
+
+                                                                                                          5389800
+ 5389800
+
+
+
+
+                                                                                                                    Nacht (22h-6h)
+                                                                                                                    Pegel
+                                                                                                                    dB(A)
+                                                                                                                        >..-45
+                                                                                                                        >45-46
+                                                                                                                        >46-47
+                                                                                                                        >47-48
+                                                                               312/8
+
+
+
+
+                                                                                                          5389750
+ 5389750
+
+
+
+
+                                                                                                                        >48-49
+                                                                                                                        >49-50
+                                                                                                                        >50-51
+                                                                                                                        >51-52
+                                                                                                                        >52-53
+           0               M 1:1600              100 m
+                                                                                                                        >53-54
+                      800600               800650               800700         800750   800800   800850                 >54-..
+
+
+
+IMMI 2025/2c
+                            Bebauungsplan ,,Schwaig X“, Aldersbach
+                                Raster OG Tag - mit Lärmschutz
+                      800600               800650               800700         800750   800800   800850
+
+           Raster Tag (6h-22h) [ Raster mit LSW, Rel. Höhe 6.00m ]                                                      Geoplan GmbH
+                        1843                               P÷rndorfer Stra e                                         Donau-Gewerbepark 5
+                                                                                                                       94486 Osterhofen
+
+
+
+
+                                                                                                          5389900
+ 5389900
+
+
+
+
+                                                                                                                    Legende
+
+                                                                                                                         Hilfslinie
+                                                                                                                         Höhenpunkt
+                                                                                                                         Erdwall (HOEL)
+
+
+
+
+                                                                                                          5389850
+ 5389850
+
+
+
+
+                                                                                                                         Immissionspunkt
+                                                                                                                         Wandelement
+                                                                                                                         Gebäude
+                                                                                                                         Straße /RLS-19
+
+
+
+
+                                                                                                          5389800
+ 5389800
+
+
+
+
+                                                                                                                    Tag (6h-22h)
+                                                                                                                    Pegel
+                                                                                                                    dB(A)
+                                                                                                                         >..-55
+                                                                                                                        >55-56
+                                                                                                                        >56-57
+                                                                                                                        >57-58
+                                                                               312/8
+
+
+
+
+                                                                                                          5389750
+ 5389750
+
+
+
+
+                                                                                                                        >58-59
+                                                                                                                        >59-60
+                                                                                                                        >60-61
+                                                                                                                        >61-62
+                                                                                                                        >62-63
+           0               M 1:1600              100 m
+                                                                                                                        >63-64
+                      800600               800650               800700         800750   800800   800850                 >64-..
+
+
+
+IMMI 2025/2c
+                            Bebauungsplan ,,Schwaig X“, Aldersbach
+                               Raster OG Nacht - mit Lärmschutz
+                      800600               800650               800700         800750   800800   800850
+
+           Raster Nacht (22h-6h) [ Raster mit LSW, Rel. Höhe 6.00m ]                                                    Geoplan GmbH
+                        1843                               P÷rndorfer Stra e                                         Donau-Gewerbepark 5
+                                                                                                                       94486 Osterhofen
+
+
+
+
+                                                                                                          5389900
+ 5389900
+
+
+
+
+                                                                                                                    Legende
+
+                                                                                                                         Hilfslinie
+                                                                                                                         Höhenpunkt
+                                                                                                                         Erdwall (HOEL)
+
+
+
+
+                                                                                                          5389850
+ 5389850
+
+
+
+
+                                                                                                                         Immissionspunkt
+                                                                                                                         Wandelement
+                                                                                                                         Gebäude
+                                                                                                                         Straße /RLS-19
+
+
+
+
+                                                                                                          5389800
+ 5389800
+
+
+
+
+                                                                                                                    Nacht (22h-6h)
+                                                                                                                    Pegel
+                                                                                                                    dB(A)
+                                                                                                                        >..-45
+                                                                                                                        >45-46
+                                                                                                                        >46-47
+                                                                                                                        >47-48
+                                                                               312/8
+
+
+
+
+                                                                                                          5389750
+ 5389750
+
+
+
+
+                                                                                                                        >48-49
+                                                                                                                        >49-50
+                                                                                                                        >50-51
+                                                                                                                        >51-52
+                                                                                                                        >52-53
+           0               M 1:1600              100 m
+                                                                                                                        >53-54
+                      800600               800650               800700         800750   800800   800850                 >54-..
+
+
+
+IMMI 2025/2c
+Anlage 6
+Zählstelle 74449410 Jahr 2024
+                    Allgemeine Angaben                                  Verkehrsbelastung                 GL - Faktor    MSV                         Zähldaten                                                       Geräuschkennwerte
+                                                                                                                                                                                           RLS90                                           RLS19
+ Straße                     TK/ZST                            DTV      DTV      LV      SV    Di-Do NZB                           KfzRI   SV-Ant.    KfzRII   SV-Ant.   Anz.Tage    M       p    Lm(25)    LVm      L1      L2     Krad       M      p1    p2    PKrad    Lw
+           zust. Stelle                 Region     Zählart    2021                               Kfz          fer       MSVRI                Now15-18                    NoW         Tag 06 - 22 Uhr                        T      Tag 06 - 22 Uhr
+  E-Str.                  Richtung I               Reduk.      SV       W       Rad     Bus                             bsv,RI                   Fr15-18                   Fr                                               D      Day 06 - 18 Uhr
+                          Richtung II                         2015      U      Krad     LoA      Lv          bSo        MSVRII               FeW15-18                     FeW                                               E      Evening 18 - 22 Uhr
+                                        Zabl. km               SV       S       LVm     LZ       SV          bFr        bsv,RII                  So16-19                  So        Nacht 22 - 06 Uhr                       N      Night 22 - 06 Uhr
+             Anz.Fs          FS/OD      ges./FS      DZ      Kfz/24h          Kfz/24h          Kfz/24h                  Kfz/h     Kfz/h     %        Kfz/h       %                 Kfz/h    %      dB(A)   Kfz/h   Kfz/h   Kfz/h   Kfz/h    Kfz/h    %     %      %      dB(A)
+ L 2083                    74449410                           5319     5564    5283     281     6014         0,72        342       -1       -1         -1        -1        -1      327     4,9     63,9    307      9       7        4       327     2.8   2.1    1.1     -1
+               22                         902      TM22       375      6617      -1     35                               7,3       -1       -1         -1        -1        -1                              344      11      9        4       368       3   2.3    1.1     -1
+               (L 2108) :L2108 Freundorf             0        6151     4775     59      122     5474         0,37        327       -1       -1         -1        -1        -1                              195      3       2        2       202     1.3   0.9    1.2     -1
+                            (K 87)                            444      2996    5224     124     540           1,1        4,5       -1       -1         -1        -1        -1       42     7,3     55,6     39      2       2        0        42     3.6   3.7    0.7     -1
+              FS=2             FS
+
+Erläuterung
+-1 = keine Werte vorhanden
+Hinweise beziehen sich immer auf das Erhebungsjahr
+
+
+
+
+18.11.2026
+                                                                                                                                                                                                                                                                                 1/1
+
