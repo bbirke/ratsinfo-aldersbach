@@ -9,7 +9,8 @@ features, design system, pipeline impact, phases.
 ## 1. Vision and users
 
 A citizen asks: *"What was decided about X, when, and how did it develop?"*
-and gets an answer in English with the verbatim German source one click away.
+and gets an answer in German (the default) or English with the verbatim German
+source one click away.
 
 Primary users:
 - **Citizens** without background knowledge (need glossary, plain-English
@@ -29,9 +30,11 @@ Primary users:
    printed page (`…pdf#page=N`) **with the cited passage visually marked in the
    PDF** (pre-generated highlight overlays, see 5.5); verification status
    (215/215 literal checks) is published in About.
-3. **English summaries, German sources.** Never derive a summary from another
-   summary; decision verbs stay German (Beschluss vs. Kenntnisnahme, billigt
-   vs. beschließt).
+3. **German sources, English summaries.** German is the default language: the
+   German tree at `/` shows the verbatim source passage as the primary text of
+   every item, the English tree at `/en/` leads with the English summary. Never
+   derive a summary from another summary; decision verbs stay German (Beschluss
+   vs. Kenntnisnahme, billigt vs. beschließt).
 4. **No-JS degradation.** Maps, chips and search enhance the experience; all
    critical content is plain HTML.
 5. **One command to rebuild.** `build_archive.py` generates the whole site from
@@ -49,6 +52,10 @@ Primary users:
 | Document | library | `documents.html` | type facets: Satzung, B-Plan, minutes extract, committee, misc |
 | Glossary | **new** | `glossary.html` | German terms with plain-English explanations |
 | About | **new** | `about.html` | methodology, verification, gaps, update workflow |
+
+Every page exists twice: German at `/` (default) and English at `/en/`, with
+identical page names. The header switch links the same page in the other
+language; there is no JavaScript involved.
 
 Global elements: header with **omnibox search** (opens with `/`), breadcrumbs
 on all detail pages, footer with coverage + last-update stamp.
@@ -154,6 +161,31 @@ generates highlighted PDF copies **at build time**:
   treatment (only Klosterkurier items have item-level geometry; documents keep
   plain `#page` links).
 
+### 5.6 Languages (German default, English optional)
+
+The build renders the whole site twice from the same data:
+
+| Tree | URL | Item text | `<html lang>` |
+|---|---|---|---|
+| German (default) | `/` | verbatim German source passage as the primary block, English summary collapsible | `de` |
+| English | `/en/` | English summary as the primary block, German source collapsible | `en` |
+
+- **No new content.** The German tree needs no German summaries: the printed
+  German passage is already the source, so it becomes the item text (headline =
+  first sentence of the passage). Nothing is derived from another summary.
+- **One switch, no JavaScript.** The header shows `DE | EN`; the inactive
+  language is a plain link to the same page in the other tree
+  (`/en/decisions/…` ↔ `/decisions/…`), so pages stay bookmarkable, printable
+  and work from `file://`.
+- **Shared assets and data.** `archive/assets/`, `archive/data/` and
+  `archive/files/` exist once; the English pages reach them with one extra
+  `../`. `data/search-index.js` and `data/map-data.js` carry both the English
+  summary and the German headline; `app.js`/`map.js` pick by `<html data-lang>`.
+- **UI strings.** Every user-visible string is written in English in
+  `build_archive.py` and wrapped in `T("…")`; `tools/i18n.py` holds the German
+  translations. Untranslated strings fall back to English and are reported at
+  the end of the build.
+
 ## 6. Design system
 
 - Civic-clean: type-first hierarchy, one accent colour, generous whitespace.
@@ -161,7 +193,8 @@ generates highlighted PDF copies **at build time**:
 - Print stylesheet: decision pages print as citation slips (summary + provenance).
 - Accessibility: landmarks, skip link, focus styles, labelled collapsibles,
   contrast-checked badges.
-- Microcopy: EN UI; German source terms preserved; "approximate" pins marked `*`.
+- Microcopy: German UI by default, English under `/en/`; German source terms
+  preserved in both; "approximate" pins marked `*`.
 
 ## 7. Pipeline impact (all in `build_archive.py`)
 
@@ -173,7 +206,9 @@ generates highlighted PDF copies **at build time**:
   build-time dependency).
 - Homepage/home templates replaced per blueprints above.
 - Data additions later: parsed member lists (people pages), RSS feed
-  (`feed.xml`), DE/EN UI toggle.
+  (`feed.xml`).
+- Implemented: DE/EN page trees (`/`, `/en/`) with the translations in
+  `tools/i18n.py`.
 
 ## 8. Phases
 
@@ -189,9 +224,11 @@ opens at the right page with the passage marked; home matches blueprint.*
 place pages · documents library facets · glossary · print styles · dark mode.
 
 **Phase 3 — depth**
-person pages (from Mitglieder PDFs) · RSS feed · DE UI toggle · update workflow
-for new issues (e.g. issue 4/2026 intake: collect → extract → verify → build,
-one command).
+person pages (from Mitglieder PDFs) · RSS feed · update workflow for new issues
+(e.g. issue 4/2026 intake: collect → extract → verify → build, one command).
+
+**Done ahead of phase 3:** the DE/EN UI switch (German default, English under
+`/en/`, see 5.6).
 
 ## 9. Non-goals / guards
 

@@ -170,12 +170,18 @@ main.wrap { padding-top: 1.25rem; padding-bottom: 3rem; }
 .icon-btn:hover { color: var(--ink); background: var(--surface-2); }
 .icon-btn svg { width: 18px; height: 18px; }
 
+.lang { display: flex; align-items: center; gap: .1rem; flex: none; font-size: .78rem; letter-spacing: .05em; }
+.lang a, .lang span { padding: .35rem .45rem; border-radius: 999px; text-decoration: none; color: var(--muted); }
+.lang a:hover { background: var(--surface-2); color: var(--ink); }
+.lang [aria-current="true"] { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+
 @media (max-width: 980px) {
   .site-header .bar { flex-wrap: wrap; gap: .6rem; padding-top: .5rem; }
   .omni { order: 2; flex: 1 1 auto; }
-  .theme-btn { order: 3; }
+  .lang { order: 3; }
+  .theme-btn { order: 4; }
   .mainnav {
-    order: 4; flex-basis: 100%; margin: 0 calc(-1 * var(--gutter)); padding: .1rem var(--gutter) .5rem;
+    order: 5; flex-basis: 100%; margin: 0 calc(-1 * var(--gutter)); padding: .1rem var(--gutter) .5rem;
     overflow-x: auto; scrollbar-width: none;
   }
   .mainnav::-webkit-scrollbar { display: none; }

@@ -5,8 +5,12 @@ An independent, searchable archive of what the municipal council (*Gemeinderat*)
 **12.12.2024 and 02.09.2026**, built so a citizen can ask "what was decided about X,
 when, and how did it develop?" and get an answer with a link to the official source.
 
-* All summaries and pages are in **English**; every German source text and every
-  quote is kept **verbatim in German**.
+* **German is the default language** (`/`); every page also exists in **English**
+  under [`en/`](en/). The `DE | EN` switch in the header opens the same page in
+  the other language — a plain link, no JavaScript, works from `file://`.
+* German pages lead with the **verbatim German source text** of each agenda item
+  (the English summary is one collapsible click away); English pages lead with the
+  English summary and keep the German source text verbatim in a collapsible block.
 * German legal/planning terms (Bebauungsplan, Aufstellungsbeschluss, Satzung,
   Abwägung, TOP, Beschluss vs. Kenntnisnahme, billigt vs. beschließt) are kept and
   glossed in English where useful.
@@ -20,23 +24,32 @@ when, and how did it develop?" and get an answer with a link to the official sou
   decided items, and the **open threads** board. Press <kbd>/</kbd> anywhere to
   search; the header search works on every page.
 * **[decisions/index.html](decisions/index.html)** — **one page per agenda item**
-  (215 permalinks): English summary, decision, facts, locations + map chip,
-  verbatim German text, provenance, and context (same meeting, same places,
+  (215 permalinks): verbatim German source text and the English summary, facts,
+  locations + map, provenance, and context (same meeting, same places,
   dossiers). Every decision-kind badge (Beschluss, Zustimmung, Kenntnisnahme,
   Ablehnung, …) is derived from the verified vote phrase in the source text.
 * **[meetings/index.html](meetings/index.html)** — one page per council meeting
-  (20 meetings), each item with the collapsible German "Originaltext" and links
-  to the **original PDF** and the **highlighted PDF** (cited passages marked).
+  (20 meetings), each item with its German source text and links to the
+  **original PDF** and the **highlighted PDF** (cited passages marked).
 * **[topics/index.html](topics/index.html)** — the ten topic tags, newest first.
 * **[verlaeufe/index.html](verlaeufe/index.html)** — timelines for subjects that
   span several meetings/documents, with OPEN/CLOSED status.
 * **[documents.html](documents.html)** — all 60 collected council documents.
 
-In every item the collapsible block "Originaltext (Deutsch, wörtlich)" contains the
-verbatim German paragraphs as printed and links to the source PDF at the exact page
-(`…pdf#page=N`). Decision pages additionally link a **highlighted PDF copy** where
-the cited passage is marked with a yellow overlay (generated at build time from the
-extractor's item geometry; originals untouched).
+Every item shows the verbatim German paragraphs as printed (English pages: in the
+collapsible block "Originaltext (German, verbatim)") and links to the source PDF at
+the exact page (`…pdf#page=N`). Decision pages additionally link a **highlighted
+PDF copy** where the cited passage is marked with a yellow overlay (generated at
+build time from the extractor's item geometry; originals untouched).
+
+## Languages
+
+The whole site is built twice from the same data: German at `/` (default) and
+English at [`en/`](en/), with identical page names. Both trees share `assets/`,
+`data/` and `files/`. The German tree contains no new content: the printed German
+passage is the primary item text, so nothing is derived from a summary. UI strings
+are written in English in `tools/build_archive.py` and translated in
+`tools/i18n.py`.
 
 ## Sources
 
