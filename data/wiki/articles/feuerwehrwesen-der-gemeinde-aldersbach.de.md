@@ -1,0 +1,27 @@
+# Feuerwehr in Aldersbach: fünf Wehren, neue Ausrüstung und digitale Sirenen
+
+Die Feuerwehr Aldersbach besteht aus fünf freiwilligen Wehren. Die Gemeinde unterstützt sie. Der Gemeinderat entscheidet über wichtige Personalfragen und Ausgaben [2025-03:37; 16.04.2025#TOP17; 10.09.2025#TOP11]. Im Dezember 2026 teilte die Gemeinde mit, dass die digitale Aufrüstung ihrer sechs Sirenen bis Ende des Jahres abgeschlossen sein würde. Zudem hatte die erste Kinderfeuerwehr bereits begonnen [2026-04:15]. Zur neuen Ausrüstung gehörten ein öffentlicher Defibrillator und ein Nasssauger für überflutete Keller. Eine Feuerwehrbedarfsplanung befand sich noch in der Auftragsphase [2026-03:16; 29.04.2026#TOP06; 2026-04:14; doc:bekanntmachung-gemeinderatssitzung-10-12-2026].
+
+## Fünf Wehren und Unterstützung durch die Gemeinde
+
+Die fünf Wehren sind die Freiwilligen Feuerwehren Aldersbach, Kriestorf-Gainstorf, Pörndorf, Uttigkofen-Haidenburg und Walchsing. Es handelt sich um freiwillige Einheiten. Die Gemeinde gibt an, dass sie ständig neue Mitglieder sucht: Jugendliche können ab 12 Jahren in die Jugendfeuerwehr eintreten. Der aktive Dienst ist ab 18 Jahren möglich. Auch fördernde Mitglieder sind willkommen [2025-03:37]. Der Gemeinderat bestätigt die Kommandanten: Im April 2025 bestätigte er den ersten Kommandanten und einen Stellvertreter für Pörndorf. Im November 2025 folgte ein weiterer stellvertretender Kommandant für dieselbe Wehr [16.04.2025#TOP17; 16.04.2025#TOP18; 12.11.2025#TOP14]. Die Gemeinde übernimmt die Kosten für die Ausrüstung und einige laufende Kosten. Sie gewährt zudem Zuschüsse gemäß ihren Richtlinien [2025-04:13; 10.09.2025#TOP11]. Im Jahr 2025 erhöhte sie zudem die Aufwandsentschädigungen für Gerätewarte und Jugendwarte. Sie berichtet über laufende Materialbeschaffungen für alle Wehren [2025-04:13].
+
+## Ausrüstung und die Gründe dafür
+
+In Pörndorf wurden zwei alte Garagentore der Feuerwehr aufgrund ihres Zustands durch elektrische Sektionaltore ersetzt. Der Gemeinderat bestätigte den Auftrag nachträglich. Die Arbeiten mussten vorab bestellt werden, damit sie vor dem Gründungsfest der Wehr fertiggestellt würden [10.09.2025#TOP5; 2025-04:13]. Für Uttigkofen-Haidenburg bewilligte der Gemeinderat im September 2025 einen Betrag von 1.000 Euro für einen Tandem-Tieflade-Kofferanhänger. Ein lokales Unternehmen hatte bereits einen Beitrag geleistet. Die Gemeinde übernimmt die laufenden Kosten wie die Hauptuntersuchung, Verschleiß und Versicherung [10.09.2025#TOP11; 2025-03:11].
+
+Die Gemeinde kaufte 2025 zwei digitale Handfunkgeräte für Aldersbach inklusive Zubehör. Eines ist ein Standardgerät, das andere ist explosionsgeschützt [2025-04:13]. Walchsing ersetzte 2026 das alte Notstromaggregat durch ein neues [2026-04:14]. Im April 2026 genehmigte der Gemeinderat den Antrag von Pörndorf auf einen Schlamm- und Nasssauger. Die Gemeinde bezuschusste diesen. Das Gerät ist für Starkregen und überflutete Keller gedacht [29.04.2026#TOP06; 2026-04:14]. Uttigkofen-Haidenburg kaufte zudem einen Defibrillator. Dieser ist an der Fassade des Bürgerhauses Uttigkofen öffentlich zugänglich. Die Gemeinde übernahm gemäß ihren Richtlinien 50 Prozent der Kosten [2026-03:16; 2026-04:14].
+
+## Die Sirenen werden digital
+
+Die Änderungen an den Sirenen sind Teil einer bayernweiten Umstellung von Analogfunk auf den digitalen TETRA-Standard. Die Gemeinde berichtet, dass Fahrzeugfunk und digitale Meldeempfänger bereits beschafft wurden [2026-01:14]. Im November 2025 beschloss der Gemeinderat, alle sechs Sirenen auf digitale TETRA-Auslösung umzustellen und vier alte Motorsirenen durch Elektrosirenen zu ersetzen [12.11.2025#TOP03].
+
+Der Gemeinderat legte zudem einen neuen Standort für die Sirene Haidenburg fest. Nach Eignungsprüfungen wählte er das Wirtschaftsgebäude, den ehemaligen Schaftstall Haidenburg, welcher im Besitz der Gemeinde ist [12.11.2025#TOP03]. Die Gemeinde gibt an, dass Elektrosirenen zuverlässiger und energiesparender sind und eine schnellere Warnung ermöglichen. Die Standorte und die Leistung wurden hinsichtlich der Flächenabdeckung geprüft [2026-01:14; 2026-04:15]. Die Ausschreibungen und elektrischen Vorarbeiten waren bis Dezember 2026 abgeschlossen. Die Gemeinde erwartete, dass alle sechs Sirenen bis Ende des Jahres fertiggestellt würden [2026-04:15].
+
+## Eine Kinderfeuerwehr und die nächste Generation
+
+Im Februar 2026 unterstützte der Gemeinderat den Vorschlag von Walchsing für Kinderfeuerwehren. Er stimmte zu, die Gruppen in die Gemeindefeuerwehr aufzunehmen. Der Unfallschutz erfolgt über die Kommunale Unfallversicherung Bayern (KUVB). Dies gilt auch für zukünftige Gruppen [25.02.2026#TOP11; 2026-04:15]. Die Gruppe in Walchsing wurde am 1. März 2026 gegründet. Kinder ab sechs Jahren können teilnehmen. Die Gemeinde sagt, Ziel sei es, sie spielerisch an die Feuerwehr heranzuführen und künftige Ehrenamtliche zu sichern [2026-04:15].
+
+## Was noch offen ist
+
+Am 10. Dezember 2026 soll der Gemeinderat über die Auftragsvergabe für eine Feuerwehrbedarfsplanung der Gemeindefeuerwehren entscheiden. Die Planung soll eine Gefahren- und Risikoanalyse sowie einen Investitionsplan für Fahrzeuge, Geräte und Maßnahmen an den Feuerwehrhäusern enthalten. Dazu gehören Renovierungen und mögliche Neubauten. In der öffentlichen Bekanntmachung wird die Auftragsvergabe als Punkt der Tagesordnung für diese Sitzung aufgeführt [doc:bekanntmachung-gemeinderatssitzung-10-12-2026].

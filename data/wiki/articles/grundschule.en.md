@@ -1,0 +1,25 @@
+# Aldersbach's primary school: new grounds, more all-day care and safer doors
+
+Aldersbach is renovating the outdoor areas of the Wolfgang-Marius-Grundschule, planning an extension of its open all-day school (Offene Ganztagsschule, OGTS) and renewing part of its fire-protection equipment. The outdoor work is running in phases: the first playground phase is finished, and further phases have been approved or brought forward. The OGTS extension remains in planning; the council backs adding a storey to the eastern building and has commissioned the first planning stages. Fire-door hold-open devices were awarded for renewal in September 2026. [29.07.2026#TOP04; 30.09.2026#TOP04; 30.09.2026#TOP12; 28.10.2026#TOP04; 23.11.2026#TOP01; 2026-04:25]
+
+## What the measures are for
+
+The outdoor redesign is meant to give pupils high-quality play and movement options, especially at breaks and during all-day care, and so support their physical and motor development. The OGTS is a voluntary school offer of afternoon education and care, with lunch, homework help, support and leisure activities; about 120 children currently use it. The fire-protection work is intended to keep pupils and staff safe. [30.09.2026#TOP12; 2026-04:25; 30.09.2026#TOP04]
+
+## Outdoor areas: phases, costs and a funding gap
+
+The first playground phase is complete. The council approved the second phase in July 2026 for the area between the gym and the traffic practice area and authorised its tender. In September 2026 it backed a redesign with play equipment, benches and table tennis tables: the construction work is estimated at 197,540 euros gross, with about 65,000 euros more for equipment, eligible through the OGTS equipment lump sum. By December the municipality said it had brought phases 3 and 4 forward, creating a play area and a separate quiet area; tenders would be prepared over winter and construction was scheduled to start in the Easter holidays, when noisy and deep excavation work can be done without classes. [29.07.2026#TOP04; 30.09.2026#TOP12; 2026-04:25]
+
+The outdoor renovation has also faced a funding gap. In December 2025 the municipality reported that it had applied to the Regierung von Niederbayern to continue the work. Against an estimated construction sum of 858,000 euros and eligible costs of 244,000 euros, the authority held out only 66,000 euros. The municipality said it was discussing changes to the plan with the authority and its planning office to raise the funding rate. It also reported short-term improvements: a sandbox, removal of an old storage garage and new seating. [2025-04:25]
+
+## All-day school: why and how it would grow
+
+The school has had an annex for all-day care since 2020, and the municipality says it is well used. The OGTS is a voluntary school offer from the end of lessons until generally 16:00 on at least four weekdays; from the 2026/27 school year first-grade pupils have a legal right to a place, to be extended step by step to grades 2 to 4. On the Regierung's recommendation, places should cover about 80% of all pupils; with 280 pupils that means about 224 places. The municipality says the share of children with greater support needs has risen significantly, requiring smaller groups, and that the existing rooms are no longer enough. [2026-04:25; 28.10.2026#TOP04]
+
+An annex is ruled out: the school has nearly exhausted its plot, and an extension would lose rooms through problems with light, ventilation and access, while enlarging the building to the north and east would be costly because of the topography. The council therefore supports adding a storey to the single-storey eastern part connected to the OGTS. This would create additional care rooms and retreat spaces, which could also be used in the mornings. The municipality expects high state funding from an OGTS programme that adds to the usual school funding; eligible measures must be completed by 31 December 2029. In October 2026 the council instructed the administration to settle the room programme (Raumprogramm) and funding with the Regierung, in coordination with Markt Aidenbach and Gemeinde Künzing. In November it awarded planning phases 1 and 2; later phases are to be awarded in a separate meeting. [28.10.2026#TOP04; 23.11.2026#TOP01; 2026-04:25; 2026-04:26]
+
+## Fire protection and next decisions
+
+Maintenance of the fire doors found that six outdated smoke detectors were no longer available, so the hold-open devices on some doors had to be renewed. In September 2026 the council awarded the work to Hippauf & Stegmüller GmbH for 11,940.36 euros gross, citing fire protection and the safety of pupils and staff. [30.09.2026#TOP04]
+
+The published agenda for the council meeting on 10 December 2026 lists awards for the first trades of the OGTS extension: fire protection, structural engineering, electrical work and heating, ventilation and sanitary work. The municipality says the extension still depends on the funding and room programme being agreed, and its planning and construction costs have not yet been decided. [doc:bekanntmachung-gemeinderatssitzung-10-12-2026; 2026-04:25; 28.10.2026#TOP04]

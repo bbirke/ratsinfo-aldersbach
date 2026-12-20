@@ -13,3 +13,6 @@ __pycache__/
 .idea/
 Thumbs.db
 .DS_Store
+
+# Picture catalogue: re-downloadable with tools/wiki_images.py --fetch; the chosen pictures are kept in data/wiki/images/used/
+data/wiki/images/files/

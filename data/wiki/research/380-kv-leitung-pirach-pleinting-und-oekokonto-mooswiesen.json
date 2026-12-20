@@ -1,0 +1,2387 @@
+{
+ "question": "Residents need to know where the Planfeststellungsverfahren for the 380 kV Pirach–Pleinting line, section 2, currently stands and when the Regierung von Niederbayern will decide or provide further opportunities for public participation. Find the authority's official procedure page, notices and any published decision or plans showing the final route and mast sites in Aldersbach, as well as any official project-owner announcement on the construction timetable.",
+ "researched": "2026-12-19",
+ "update": null,
+ "findings": [
+  {
+   "en": "As of 19 December 2026, the plan approval procedure (Planfeststellungsverfahren) for the planned 380-kilovolt power line from Prienbach to Pleinting is still open. The Regierung von Niederbayern lists the project among ongoing plan approval procedures. Its page still shows TenneT's application documents and the August 2026 hearing notice, but no decision.",
+   "de": "Stand 19. Dezember 2026 ist das Planfeststellungsverfahren für die geplante 380-Kilovolt-Leitung von Prienbach nach Pleinting noch offen. Die Regierung von Niederbayern führt das Projekt unter den laufenden Planfeststellungsverfahren auf. Auf ihrer Seite sind noch die Antragsunterlagen von TenneT und die Anhörungsbekanntmachung vom August 2026 zu sehen, aber keine Entscheidung.",
+   "sources": [
+    {
+     "doc": "d2",
+     "page": 1,
+     "quote": "Auf dieser Seite finden Sie die Unterlagen zu allen laufenden Planfeststellungsverfahren, sowie zu erlassenen Planfeststellungsbeschlüssen für Hochspannungs- und Gasversorgungsleitungen."
+    },
+    {
+     "doc": "d2",
+     "page": 1,
+     "quote": "Ersatzneubau der 380-kV-Freileitung B162 Prienbach – Pleinting (TenneT)"
+    },
+    {
+     "doc": "d1",
+     "page": 1,
+     "quote": "Für dieses Vorhaben wird nunmehr die Planfeststellung nach § 43 Abs. 1 Satz 1 Nr. 1 EnWG durchgeführt."
+    }
+   ]
+  },
+  {
+   "en": "The Regierung von Niederbayern has not announced when it will decide. The hearing was not open to the public, and the formal consultation phase (Anhörungsverfahren) ended when the hearing closed in August 2026. No further public hearing or objection round is planned. The next formal step is the written plan approval decision (Planfeststellungsbeschluss). The authority will publish it on its website for two weeks, with information on how to challenge it; the decision can then be challenged.",
+   "de": "Die Regierung von Niederbayern hat nicht bekannt gegeben, wann sie entscheiden wird. Die Anhörung war nicht öffentlich, und das Anhörungsverfahren endete mit dem Abschluss der Anhörung im August 2026. Weitere öffentliche Anhörungen oder Einwendungsrunden sind nicht geplant. Der nächste formale Schritt ist der Planfeststellungsbeschluss. Die Behörde wird diesen zwei Wochen lang auf ihrer Website veröffentlichen, zusammen mit Informationen darüber, wie man dagegen vorgehen kann; die Entscheidung kann dann angefochten werden.",
+   "sources": [
+    {
+     "doc": "d10",
+     "page": 1,
+     "quote": "Der Erörterungstermin ist nicht öffentlich."
+    },
+    {
+     "doc": "d10",
+     "page": 1,
+     "quote": "Das Anhörungsverfahren ist mit dem Schluss der Verhandlung beendet."
+    },
+    {
+     "doc": "d9",
+     "page": 2,
+     "quote": "Über die Einwendungen und Stellungnahmen wird nach Abschluss des Anhörungsverfahrens"
+    },
+    {
+     "doc": "d9",
+     "page": 2,
+     "quote": "Der Planfeststellungsbeschluss wird öffentlich bekanntgegeben, indem er für die Dauer von zwei Wochen"
+    },
+    {
+     "doc": "d9",
+     "page": 2,
+     "quote": "auf der Internetseite der Regierung von Niederbayern mit der Rechtsbehelfsbelehrung zugänglich gemacht wird"
+    }
+   ]
+  },
+  {
+   "en": "TenneT's project page expects the plan approval procedure to run until the second quarter of 2027. It expects construction from the third quarter of 2027 to the second quarter of 2029, the new line to go into service in the third quarter of 2030, and the old 220-kilovolt line to be removed in 2030 and 2031. These are TenneT's provisional dates, not a decision or timetable confirmed by the Regierung von Niederbayern. TenneT's March 2025 application assumed about two and a half years of construction once work starts.",
+   "de": "Auf der Projektseite von TenneT wird erwartet, dass das Planfeststellungsverfahren bis zum zweiten Quartal 2027 läuft. TenneT rechnet mit dem Bau vom dritten Quartal 2027 bis zum zweiten Quartal 2029, einer Inbetriebnahme der neuen Leitung im dritten Quartal 2030 und dem Rückbau der alten 220-Kilovolt-Leitung in den Jahren 2030 und 2031. Dies sind vorläufige Termine von TenneT, keine Entscheidung oder ein Zeitplan, der von der Regierung von Niederbayern bestätigt wurde. Der Antrag von TenneT vom März 2025 ging von einer Bauzeit von etwa zweieinhalb Jahren aus, sobald die Arbeiten beginnen.",
+   "sources": [
+    {
+     "doc": "d8",
+     "page": 1,
+     "quote": "Q2 2025 - vrsl. Q2 2027 Planfeststellungsverfahren"
+    },
+    {
+     "doc": "d8",
+     "page": 1,
+     "quote": "vrsl. Q3 2027 – Q2 2029 Bau"
+    },
+    {
+     "doc": "d8",
+     "page": 1,
+     "quote": "Q3 2030 Inbetriebnahme 2030 - 2031 Fertigstellung Rückbau"
+    },
+    {
+     "doc": "d5",
+     "page": 71,
+     "quote": "Die Bauzeit zur Errichtung der 380-kV-Ltg. von Pleinting nach Prienbach beträgt nach derzeitiger Vorausschau nach Baubeginn ca. 2,5 Jahre."
+    }
+   ]
+  },
+  {
+   "en": "The published plans show the route TenneT applied for, not an approved final route. In Aldersbach, the application plans seven new masts: five in the north near Meiering and the Forst Hart, and two south-east of Aldersbach near Eckersberg. The line enters and leaves the municipality twice, crossing the Vilshofen area in between. The map shows these seven mast sites.",
+   "de": "Die veröffentlichten Pläne zeigen die von TenneT beantragte Trasse, nicht eine genehmigte endgültige Trasse. In Aldersbach sieht der Antrag sieben neue Masten vor: fünf im Norden bei Meiering und dem Forst Hart sowie zwei südöstlich von Aldersbach bei Eckersberg. Die Leitung durchquert die Gemeinde zweimal und kreuzt dazwischen das Gebiet von Vilshofen. Die Karte zeigt diese sieben Maststandorte.",
+   "sources": [
+    {
+     "doc": "d5",
+     "page": 48,
+     "quote": "Aldersbach Nr. 12 bis Nr. 16, Nr. 26 bis Nr. 27"
+    },
+    {
+     "doc": "d5",
+     "page": 48,
+     "quote": "Vilshofen an der Donau Nr. 3 bis Nr. 10 und Nr. 18 bis Nr. 25 und Nr. 28"
+    },
+    {
+     "doc": "d5",
+     "page": 50,
+     "quote": "Am Beginn dieser kommunalen Zuordnung ist Mast Nr. 12, südlich vom Forst Hart, positioniert."
+    },
+    {
+     "doc": "d5",
+     "page": 50,
+     "quote": "Südöstlich von Aldersbach sind die Neubaumasten Nr. 26 und Nr. 27 positioniert und queren das Tal bei Eckersberg und die Kreisstraße PA 81"
+    },
+    {
+     "doc": "d7",
+     "page": 1,
+     "quote": "Mastliste von Bauwerk Nr. 1"
+    }
+   ]
+  },
+  {
+   "en": "The regional planning review (Raumordnungsverfahren) looked at three possible corridors: the Aldersbach West 1 corridor, the Aldersbach West 2 corridor and the Aldersbach East corridor. Its official assessment found the Aldersbach West 1 corridor not compatible with regional planning, the Aldersbach West 2 corridor compatible, and the Aldersbach East corridor compatible only if no mast is placed in a priority area for raw materials. In TenneT's later comparison for the plan approval, it looked again at the Aldersbach West 1 corridor because a change in the energy law took species protection out of the route comparison. TenneT then dropped the Aldersbach East corridor as the least favourable and preferred the Aldersbach West 2 corridor, which the applied-for route largely follows. These are TenneT's assessments in its application; the Regierung von Niederbayern has not decided.",
+   "de": "Das Raumordnungsverfahren untersuchte drei mögliche Korridore: den Korridor Aldersbach West 1, den Korridor Aldersbach West 2 und den Korridor Aldersbach Ost. Die offizielle Bewertung ergab, dass der Korridor Aldersbach West 1 nicht raumverträglich ist, der Korridor Aldersbach West 2 raumverträglich ist und der Korridor Aldersbach Ost nur dann raumverträglich ist, wenn kein Mast in einem Vorranggebiet für Rohstoffe platziert wird. In einem späteren Vergleich von TenneT für das Planfeststellungsverfahren wurde der Korridor Aldersbach West 1 erneut geprüft, da eine Änderung im Energierecht den Artenschutz aus dem Trassenvergleich genommen hat. TenneT verwarf daraufhin den Korridor Aldersbach Ost als am wenigsten günstig und bevorzugte den Korridor Aldersbach West 2, dem die beantragte Trasse weitgehend folgt. Dies sind die Bewertungen von TenneT in seinem Antrag; die Regierung von Niederbayern hat nicht entschieden.",
+   "sources": [
+    {
+     "doc": "d6",
+     "page": 12,
+     "quote": "Abschnitt 2: Aldersbach mit drei Alternativen"
+    },
+    {
+     "doc": "d6",
+     "page": 12,
+     "quote": "2a Aldersbach West 1 – Freileitung"
+    },
+    {
+     "doc": "d6",
+     "page": 12,
+     "quote": "2b Aldersbach West 2 – Freileitung"
+    },
+    {
+     "doc": "d6",
+     "page": 12,
+     "quote": "2c Aldersbach Ost – Freileitung"
+    },
+    {
+     "doc": "d6",
+     "page": 13,
+     "quote": "führte zur Bewertung der Variante als Raumunverträglich."
+    },
+    {
+     "doc": "d6",
+     "page": 44,
+     "quote": "wurden die Varianten Aldersbach Mitte (2b) und Aldersbach Ost (2c) als raumverträglich"
+    },
+    {
+     "doc": "d6",
+     "page": 13,
+     "quote": "Die Variante 2c Aldersbach Ost – Freileitung ist nur vorbehaltlich raumverträglich beurteilt"
+    },
+    {
+     "doc": "d6",
+     "page": 56,
+     "quote": "ohne einen Mast im Vorranggebiet für Bodenschätze"
+    },
+    {
+     "doc": "d6",
+     "page": 14,
+     "quote": "die Variante Aldersbach West Freileitung (2a) wird hier erneut geprüft"
+    },
+    {
+     "doc": "d6",
+     "page": 14,
+     "quote": "da auf Basis der rechtlichen Änderungen durch den §43 m EnWG"
+    },
+    {
+     "doc": "d6",
+     "page": 9,
+     "quote": "Andere Belange aus dem UVPG und der besondere Artenschutz sind nach § 43m Abs. 1"
+    },
+    {
+     "doc": "d6",
+     "page": 56,
+     "quote": "Die Variante Aldersbach Ost (2c) schneidet in vielerlei Hinsicht äußerst negativ ab."
+    },
+    {
+     "doc": "d6",
+     "page": 56,
+     "quote": "weshalb sie vorab ausgeschieden wird"
+    },
+    {
+     "doc": "d6",
+     "page": 57,
+     "quote": "Insgesamt stellt der Korridor 2b den Vorzugskorridor der Vorhabenträgerin dar, weshalb die Antragstrasse der Vorhabenträgerin weitgehend dort trassiert wurde."
+    },
+    {
+     "doc": "d1",
+     "page": 1,
+     "quote": "Für dieses Vorhaben wird nunmehr die Planfeststellung nach § 43 Abs. 1 Satz 1 Nr. 1 EnWG durchgeführt."
+    }
+   ]
+  },
+  {
+   "en": "The Regierung von Niederbayern required TenneT to examine a separate route proposed by the Schönerting citizens' initiative. TenneT says the Schönerting citizens' route is about 3.6 kilometres long, 5% longer than the route in its application, has an extra bend and comes close to the Aldersbach model airfield. TenneT concludes that it is likely not approvable and would cause greater conflicts. These are TenneT's assessments; the Regierung von Niederbayern has not decided.",
+   "de": "Die Regierung von Niederbayern hat TenneT aufgefordert, eine separate Trasse zu prüfen, die von der Bürgerinitiative Schönerting vorgeschlagen wurde. TenneT gibt an, dass die Trasse der Bürgerinitiative Schönerting etwa 3,6 Kilometer lang ist, 5 % länger als die Trasse in seinem Antrag, eine zusätzliche Biegung aufweist und nah am Modellflugplatz Aldersbach verläuft. TenneT kommt zu dem Schluss, dass sie wahrscheinlich nicht genehmigungsfähig ist und größere Konflikte verursachen würde. Dies sind die Bewertungen von TenneT; die Regierung von Niederbayern hat nicht entschieden.",
+   "sources": [
+    {
+     "doc": "d6",
+     "page": 10,
+     "quote": "Diese ist nach Maßgabe der Regierung von Niederbayern (REGIERUNG VON NIEDERBAYERN 2023) als mögliche Alternative zu prüfen"
+    },
+    {
+     "doc": "d6",
+     "page": 58,
+     "quote": "Mit rd. 3.600 m ist die Trasse um rd. 5 % länger als die Antragstrasse und weist einen zusätzlichen Winkel auf."
+    },
+    {
+     "doc": "d6",
+     "page": 63,
+     "quote": "Die Trasse der BI Schönerting wahrt mit der Trassenachse knapp einen Abstand von 100 m zum Flugsektor."
+    },
+    {
+     "doc": "d6",
+     "page": 62,
+     "quote": "Trasse der BI steht in erheblichem Konflikt mit dem FFH-Gebiet untere Vils und wäre voraussichtlich nicht genehmigungsfähig."
+    },
+    {
+     "doc": "d6",
+     "page": 64,
+     "quote": "Insgesamt geht die Trasse der BI mit größeren Konflikten mit den sonstigen öffentlichen und privaten Belangen einher."
+    }
+   ]
+  },
+  {
+   "en": "The project is a replacement 380-kilovolt power line about 44 kilometres long with 114 masts, from Prienbach to Pleinting. It is part of the larger Pirach-Pleinting project. It mostly follows the existing 220-kilovolt line, which will be removed after the new line goes into service. The application is made under the energy law. Because of a change in the energy law, the procedure does not include an environmental impact assessment or an assessment of protected species.",
+   "de": "Bei dem Projekt handelt es sich um eine Ersatz-380-Kilovolt-Leitung von Prienbach nach Pleinting mit einer Länge von etwa 44 Kilometern und 114 Masten. Sie ist Teil des größeren Projekts Pirach-Pleinting. Sie folgt größtenteils der bestehenden 220-Kilovolt-Leitung, die nach der Inbetriebnahme der neuen Leitung zurückgebaut wird. Der Antrag erfolgt auf Grundlage des Energierechts. Aufgrund einer Änderung im Energierecht umfasst das Verfahren keine Umweltverträglichkeitsprüfung und keine artenschutzrechtliche Prüfung.",
+   "sources": [
+    {
+     "doc": "d1",
+     "page": 1,
+     "quote": "Die TenneT TSO GmbH beabsichtigt den Neubau einer circa 44 Kilometer langen 380-kV-Leitung zwischen Prienbach und Pleinting (B162)."
+    },
+    {
+     "doc": "d1",
+     "page": 1,
+     "quote": "Insgesamt werden für den Neubau 114 Masten errichtet."
+    },
+    {
+     "doc": "d1",
+     "page": 1,
+     "quote": "Der beantragte Trassenverlauf orientiert sich weitgehend an der bestehenden 220-kV-Leitung (B97), die nach Inbetriebnahme der neuen Leitung abgebaut wird."
+    },
+    {
+     "doc": "d9",
+     "page": 1,
+     "quote": "Für das Vorhaben findet gemäß § 43m Abs. 1 Satz 1 EnWG keine Umweltverträglichkeitsprüfung statt."
+    },
+    {
+     "doc": "d9",
+     "page": 1,
+     "quote": "Eine Artenschutzprüfung nach § 44 Abs. 1 BNatSchG entfällt ebenfalls aufgrund von"
+    }
+   ]
+  }
+ ],
+ "features": [
+  {
+   "id": "f1",
+   "name": {
+    "en": "Applied-for Prienbach-Pleinting power line",
+    "de": "Beantragte Stromleitung Prienbach-Pleinting"
+   },
+   "status": {
+    "en": "Applied for; not yet approved",
+    "de": "Beantragt; noch nicht genehmigt"
+   },
+   "note": {
+    "en": "Straight lines between the proposed mast sites show the route TenneT applied for, not an approved route; how far the cables hang is not shown.",
+    "de": "Gerade Linien zwischen den vorgeschlagenen Maststandorten zeigen die von TenneT beantragte Trasse, nicht eine genehmigte Trasse; die Durchhanghöhe der Kabel wird nicht dargestellt."
+   },
+   "kind": "line",
+   "doc": "d7",
+   "page": 1,
+   "accuracy_m": 5,
+   "width_m": null,
+   "labels": null,
+   "coordinates": [
+    [
+     13.101314,
+     48.634765
+    ],
+    [
+     13.100456,
+     48.630634
+    ],
+    [
+     13.099996,
+     48.628421
+    ],
+    [
+     13.100067,
+     48.626096
+    ],
+    [
+     13.10014,
+     48.623715
+    ],
+    [
+     13.099605,
+     48.620204
+    ],
+    [
+     13.099829,
+     48.616456
+    ],
+    [
+     13.103718,
+     48.612888
+    ],
+    [
+     13.105456,
+     48.609653
+    ],
+    [
+     13.107334,
+     48.606158
+    ],
+    [
+     13.109143,
+     48.602789
+    ],
+    [
+     13.110739,
+     48.599817
+    ],
+    [
+     13.112392,
+     48.59674
+    ],
+    [
+     13.113754,
+     48.594204
+    ],
+    [
+     13.115513,
+     48.590928
+    ],
+    [
+     13.115266,
+     48.58773
+    ],
+    [
+     13.114982,
+     48.584045
+    ],
+    [
+     13.114637,
+     48.579579
+    ],
+    [
+     13.114451,
+     48.577161
+    ],
+    [
+     13.111869,
+     48.57403
+    ],
+    [
+     13.109445,
+     48.571091
+    ],
+    [
+     13.107863,
+     48.568245
+    ]
+   ],
+   "areas": null
+  },
+  {
+   "id": "f2",
+   "name": {
+    "en": "Seven planned masts in Aldersbach",
+    "de": "Sieben geplante Masten in Aldersbach"
+   },
+   "status": {
+    "en": "Applied for; not yet approved",
+    "de": "Beantragt; noch nicht genehmigt"
+   },
+   "note": {
+    "en": "These are the seven masts listed for Aldersbach in TenneT's application. The route and mast sites are applied for, not approved.",
+    "de": "Dies sind die sieben Masten, die in TenneTs Antrag für Aldersbach aufgeführt sind. Die Trasse und die Maststandorte sind beantragt, nicht genehmigt."
+   },
+   "kind": "points",
+   "doc": "d7",
+   "page": 1,
+   "accuracy_m": 2,
+   "width_m": null,
+   "labels": [
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M16",
+    "M26",
+    "M27"
+   ],
+   "coordinates": [
+    [
+     13.099996,
+     48.628421
+    ],
+    [
+     13.100067,
+     48.626096
+    ],
+    [
+     13.10014,
+     48.623715
+    ],
+    [
+     13.099605,
+     48.620204
+    ],
+    [
+     13.099829,
+     48.616456
+    ],
+    [
+     13.115266,
+     48.58773
+    ],
+    [
+     13.114982,
+     48.584045
+    ]
+   ],
+   "areas": null
+  },
+  {
+   "id": "f3",
+   "name": {
+    "en": "Aldersbach West 1 corridor",
+    "de": "Korridor Aldersbach West 1"
+   },
+   "status": {
+    "en": "Reviewed; not compatible; reviewed again",
+    "de": "Geprüft; nicht raumverträglich; erneut geprüft"
+   },
+   "note": {
+    "en": "A corridor band about 250 metres wide, not a single line. The regional planning review found it not compatible; TenneT looked at it again after a change in the energy law took species protection out of the route comparison.",
+    "de": "Ein Korridorband von etwa 250 Metern Breite, keine einzelne Linie. Das Raumordnungsverfahren stufte ihn als nicht raumverträglich ein; TenneT prüfte ihn nach einer Änderung im Energierecht erneut, die den Artenschutz aus dem Trassenvergleich nahm."
+   },
+   "kind": "area",
+   "doc": "d6",
+   "page": 44,
+   "accuracy_m": 100,
+   "width_m": null,
+   "labels": null,
+   "coordinates": [
+    [
+     13.101912,
+     48.62724
+    ],
+    [
+     13.101289,
+     48.6277
+    ],
+    [
+     13.101397,
+     48.636268
+    ],
+    [
+     13.104786,
+     48.636249
+    ],
+    [
+     13.104689,
+     48.628553
+    ],
+    [
+     13.105377,
+     48.628045
+    ],
+    [
+     13.105226,
+     48.626194
+    ],
+    [
+     13.104174,
+     48.625567
+    ],
+    [
+     13.102982,
+     48.623002
+    ],
+    [
+     13.100235,
+     48.614471
+    ],
+    [
+     13.099892,
+     48.603609
+    ],
+    [
+     13.100617,
+     48.602724
+    ],
+    [
+     13.110372,
+     48.594759
+    ],
+    [
+     13.113095,
+     48.593781
+    ],
+    [
+     13.115299,
+     48.59106
+    ],
+    [
+     13.115407,
+     48.588282
+    ],
+    [
+     13.114886,
+     48.587239
+    ],
+    [
+     13.114681,
+     48.584712
+    ],
+    [
+     13.112694,
+     48.583529
+    ],
+    [
+     13.110432,
+     48.585201
+    ],
+    [
+     13.111375,
+     48.585762
+    ],
+    [
+     13.111529,
+     48.58766
+    ],
+    [
+     13.112007,
+     48.588616
+    ],
+    [
+     13.111934,
+     48.590468
+    ],
+    [
+     13.110591,
+     48.592126
+    ],
+    [
+     13.108168,
+     48.592996
+    ],
+    [
+     13.097791,
+     48.601468
+    ],
+    [
+     13.096486,
+     48.60306
+    ],
+    [
+     13.096854,
+     48.614731
+    ],
+    [
+     13.099699,
+     48.623568
+    ],
+    [
+     13.101211,
+     48.626823
+    ]
+   ],
+   "areas": null
+  },
+  {
+   "id": "f4",
+   "name": {
+    "en": "Aldersbach West 2 corridor",
+    "de": "Korridor Aldersbach West 2"
+   },
+   "status": {
+    "en": "Reviewed; compatible; TenneT preferred",
+    "de": "Geprüft; raumverträglich; von TenneT bevorzugt"
+   },
+   "note": {
+    "en": "A corridor band about 250 metres wide, not a single line. The regional planning review found it compatible; TenneT preferred it, and the applied-for route largely follows it.",
+    "de": "Ein Korridorband von etwa 250 Metern Breite, keine einzelne Linie. Das Raumordnungsverfahren stufte ihn als raumverträglich ein; TenneT bevorzugte ihn, und die beantragte Trasse folgt ihm weitgehend."
+   },
+   "kind": "area",
+   "doc": "d6",
+   "page": 44,
+   "accuracy_m": 100,
+   "width_m": null,
+   "labels": null,
+   "coordinates": [
+    [
+     13.101912,
+     48.62724
+    ],
+    [
+     13.101289,
+     48.6277
+    ],
+    [
+     13.101397,
+     48.636268
+    ],
+    [
+     13.104786,
+     48.636249
+    ],
+    [
+     13.104689,
+     48.628553
+    ],
+    [
+     13.105377,
+     48.628045
+    ],
+    [
+     13.105226,
+     48.626194
+    ],
+    [
+     13.104178,
+     48.62557
+    ],
+    [
+     13.102807,
+     48.622551
+    ],
+    [
+     13.100229,
+     48.614454
+    ],
+    [
+     13.099997,
+     48.611596
+    ],
+    [
+     13.101713,
+     48.611186
+    ],
+    [
+     13.106789,
+     48.609108
+    ],
+    [
+     13.111731,
+     48.601015
+    ],
+    [
+     13.112455,
+     48.598644
+    ],
+    [
+     13.1133,
+     48.597914
+    ],
+    [
+     13.113884,
+     48.593355
+    ],
+    [
+     13.113664,
+     48.592933
+    ],
+    [
+     13.115579,
+     48.590306
+    ],
+    [
+     13.114639,
+     48.584688
+    ],
+    [
+     13.112694,
+     48.583529
+    ],
+    [
+     13.110432,
+     48.585201
+    ],
+    [
+     13.111416,
+     48.585787
+    ],
+    [
+     13.112105,
+     48.589911
+    ],
+    [
+     13.110007,
+     48.59279
+    ],
+    [
+     13.110449,
+     48.593638
+    ],
+    [
+     13.110009,
+     48.597068
+    ],
+    [
+     13.109291,
+     48.597688
+    ],
+    [
+     13.108474,
+     48.600365
+    ],
+    [
+     13.104065,
+     48.607583
+    ],
+    [
+     13.100234,
+     48.609152
+    ],
+    [
+     13.096479,
+     48.610047
+    ],
+    [
+     13.09686,
+     48.614748
+    ],
+    [
+     13.099521,
+     48.623107
+    ],
+    [
+     13.101207,
+     48.626821
+    ]
+   ],
+   "areas": null
+  },
+  {
+   "id": "f5",
+   "name": {
+    "en": "Aldersbach East corridor",
+    "de": "Korridor Aldersbach Ost"
+   },
+   "status": {
+    "en": "Reviewed; conditionally compatible; dropped by TenneT",
+    "de": "Geprüft; bedingt raumverträglich; von TenneT verworfen"
+   },
+   "note": {
+    "en": "A corridor band about 250 metres wide, not a single line. The regional planning review found it compatible only if no mast is placed in a priority area for raw materials; TenneT dropped it as the least favourable option.",
+    "de": "Ein Korridorband von etwa 250 Metern Breite, keine einzelne Linie. Das Raumordnungsverfahren stufte ihn nur dann als raumverträglich ein, wenn kein Mast in einem Vorranggebiet für Rohstoffe platziert wird; TenneT verwarf ihn als die am wenigsten günstige Option."
+   },
+   "kind": "area",
+   "doc": "d6",
+   "page": 44,
+   "accuracy_m": 100,
+   "width_m": null,
+   "labels": null,
+   "coordinates": [
+    [
+     13.104689,
+     48.628553
+    ],
+    [
+     13.105377,
+     48.628045
+    ],
+    [
+     13.105294,
+     48.627031
+    ],
+    [
+     13.105379,
+     48.626968
+    ],
+    [
+     13.109108,
+     48.62584
+    ],
+    [
+     13.117738,
+     48.620655
+    ],
+    [
+     13.125626,
+     48.616943
+    ],
+    [
+     13.126701,
+     48.615652
+    ],
+    [
+     13.125677,
+     48.608538
+    ],
+    [
+     13.124807,
+     48.605556
+    ],
+    [
+     13.114947,
+     48.597481
+    ],
+    [
+     13.113311,
+     48.596818
+    ],
+    [
+     13.113891,
+     48.59337
+    ],
+    [
+     13.113664,
+     48.592933
+    ],
+    [
+     13.115579,
+     48.590306
+    ],
+    [
+     13.114639,
+     48.584688
+    ],
+    [
+     13.112694,
+     48.583529
+    ],
+    [
+     13.110432,
+     48.585201
+    ],
+    [
+     13.111416,
+     48.585787
+    ],
+    [
+     13.112105,
+     48.589911
+    ],
+    [
+     13.110007,
+     48.59279
+    ],
+    [
+     13.110441,
+     48.593624
+    ],
+    [
+     13.109705,
+     48.597989
+    ],
+    [
+     13.112682,
+     48.599196
+    ],
+    [
+     13.121642,
+     48.606534
+    ],
+    [
+     13.12232,
+     48.608859
+    ],
+    [
+     13.123228,
+     48.615174
+    ],
+    [
+     13.123034,
+     48.615408
+    ],
+    [
+     13.115612,
+     48.618901
+    ],
+    [
+     13.107223,
+     48.623941
+    ],
+    [
+     13.103329,
+     48.625119
+    ],
+    [
+     13.101835,
+     48.626222
+    ],
+    [
+     13.101917,
+     48.627236
+    ],
+    [
+     13.101289,
+     48.6277
+    ],
+    [
+     13.101397,
+     48.636268
+    ],
+    [
+     13.104786,
+     48.636249
+    ]
+   ],
+   "areas": null
+  },
+  {
+   "id": "f6",
+   "name": {
+    "en": "Schönerting citizens' route",
+    "de": "Trasse der Bürgerinitiative Schönerting"
+   },
+   "status": {
+    "en": "Proposed; examined; likely not approvable (TenneT)",
+    "de": "Vorgeschlagen; geprüft; wahrscheinlich nicht genehmigungsfähig (TenneT)"
+   },
+   "note": {
+    "en": "The route branches from the applied-for route, bends south-west and then south, and rejoins it. TenneT judged the proposal likely not approvable; the Regierung von Niederbayern has not decided.",
+    "de": "Die Trasse zweigt von der beantragten Trasse ab, knickt nach Südwesten und dann nach Süden ab und fügt sich wieder an sie an. TenneT bewertete den Vorschlag als wahrscheinlich nicht genehmigungsfähig; die Regierung von Niederbayern hat nicht entschieden."
+   },
+   "kind": "line",
+   "doc": "d6",
+   "page": 59,
+   "accuracy_m": 30,
+   "width_m": null,
+   "labels": null,
+   "coordinates": [
+    [
+     13.099829,
+     48.616456
+    ],
+    [
+     13.097378,
+     48.613078
+    ],
+    [
+     13.097381,
+     48.612459
+    ],
+    [
+     13.098214,
+     48.604965
+    ],
+    [
+     13.115266,
+     48.58773
+    ]
+   ],
+   "areas": null
+  },
+  {
+   "id": "f7",
+   "name": {
+    "en": "Aldersbach model airfield",
+    "de": "Modellflugplatz Aldersbach"
+   },
+   "status": {
+    "en": "Existing today",
+    "de": "Heute vorhanden"
+   },
+   "note": {
+    "en": "The Aldersbach model airfield already exists; the map shows its site.",
+    "de": "Der Modellflugplatz Aldersbach existiert bereits; die Karte zeigt seinen Standort."
+   },
+   "kind": "area",
+   "doc": "d12",
+   "page": null,
+   "accuracy_m": 20,
+   "width_m": null,
+   "labels": null,
+   "coordinates": [
+    [
+     13.09912,
+     48.597347
+    ],
+    [
+     13.099213,
+     48.596891
+    ],
+    [
+     13.100545,
+     48.59701
+    ],
+    [
+     13.100735,
+     48.59749
+    ]
+   ],
+   "areas": null
+  },
+  {
+   "id": "f8",
+   "name": {
+    "en": "Aldersbach model airfield flight sector",
+    "de": "Flugsektor Modellflugplatz Aldersbach"
+   },
+   "status": {
+    "en": "Indicative; exact boundary not published",
+    "de": "Ungefähr; genaue Grenze nicht veröffentlicht"
+   },
+   "note": {
+    "en": "The exact flight sector boundary is not published. The circle on the map is only indicative: it has a 270-metre radius around the airfield, with the Schönerting citizens' route just under 100 metres from its edge as TenneT's application says.",
+    "de": "Die genaue Grenze des Flugsektors ist nicht veröffentlicht. Der Kreis auf der Karte ist nur ein Hinweis: Er hat einen Radius von 270 Metern um den Flugplatz, wobei die Trasse der Bürgerinitiative Schönerting laut Antrag von TenneT knapp 100 Meter von seinem Rand entfernt ist."
+   },
+   "kind": "area",
+   "doc": "d6",
+   "page": 63,
+   "accuracy_m": 100,
+   "width_m": null,
+   "labels": null,
+   "coordinates": [
+    [
+     13.103557,
+     48.597062
+    ],
+    [
+     13.103559,
+     48.5973
+    ],
+    [
+     13.103525,
+     48.597537
+    ],
+    [
+     13.103457,
+     48.597771
+    ],
+    [
+     13.103354,
+     48.597999
+    ],
+    [
+     13.103218,
+     48.598219
+    ],
+    [
+     13.10305,
+     48.59843
+    ],
+    [
+     13.102852,
+     48.598628
+    ],
+    [
+     13.102626,
+     48.598813
+    ],
+    [
+     13.102373,
+     48.598982
+    ],
+    [
+     13.102097,
+     48.599134
+    ],
+    [
+     13.101799,
+     48.599267
+    ],
+    [
+     13.101484,
+     48.599381
+    ],
+    [
+     13.101152,
+     48.599473
+    ],
+    [
+     13.100809,
+     48.599543
+    ],
+    [
+     13.100458,
+     48.59959
+    ],
+    [
+     13.100101,
+     48.599615
+    ],
+    [
+     13.099742,
+     48.599616
+    ],
+    [
+     13.099384,
+     48.599594
+    ],
+    [
+     13.099032,
+     48.599548
+    ],
+    [
+     13.098688,
+     48.59948
+    ],
+    [
+     13.098356,
+     48.59939
+    ],
+    [
+     13.098038,
+     48.599279
+    ],
+    [
+     13.097739,
+     48.599147
+    ],
+    [
+     13.09746,
+     48.598997
+    ],
+    [
+     13.097205,
+     48.59883
+    ],
+    [
+     13.096976,
+     48.598646
+    ],
+    [
+     13.096775,
+     48.598449
+    ],
+    [
+     13.096605,
+     48.598239
+    ],
+    [
+     13.096466,
+     48.59802
+    ],
+    [
+     13.09636,
+     48.597792
+    ],
+    [
+     13.096288,
+     48.597559
+    ],
+    [
+     13.096252,
+     48.597322
+    ],
+    [
+     13.09625,
+     48.597084
+    ],
+    [
+     13.096284,
+     48.596847
+    ],
+    [
+     13.096352,
+     48.596613
+    ],
+    [
+     13.096455,
+     48.596385
+    ],
+    [
+     13.09659,
+     48.596165
+    ],
+    [
+     13.096758,
+     48.595954
+    ],
+    [
+     13.096956,
+     48.595756
+    ],
+    [
+     13.097183,
+     48.595571
+    ],
+    [
+     13.097435,
+     48.595402
+    ],
+    [
+     13.097712,
+     48.59525
+    ],
+    [
+     13.098009,
+     48.595117
+    ],
+    [
+     13.098325,
+     48.595003
+    ],
+    [
+     13.098656,
+     48.594911
+    ],
+    [
+     13.098999,
+     48.594841
+    ],
+    [
+     13.099351,
+     48.594794
+    ],
+    [
+     13.099708,
+     48.594769
+    ],
+    [
+     13.100067,
+     48.594768
+    ],
+    [
+     13.100424,
+     48.59479
+    ],
+    [
+     13.100777,
+     48.594836
+    ],
+    [
+     13.101121,
+     48.594904
+    ],
+    [
+     13.101453,
+     48.594994
+    ],
+    [
+     13.10177,
+     48.595105
+    ],
+    [
+     13.10207,
+     48.595236
+    ],
+    [
+     13.102348,
+     48.595387
+    ],
+    [
+     13.102603,
+     48.595554
+    ],
+    [
+     13.102832,
+     48.595738
+    ],
+    [
+     13.103033,
+     48.595935
+    ],
+    [
+     13.103203,
+     48.596144
+    ],
+    [
+     13.103342,
+     48.596364
+    ],
+    [
+     13.103448,
+     48.596592
+    ],
+    [
+     13.10352,
+     48.596825
+    ]
+   ],
+   "areas": null
+  }
+ ],
+ "gaps": [
+  {
+   "en": "The Regierung von Niederbayern has not published a date for its plan approval decision or for any further formal public involvement. TenneT's expected date in the second quarter of 2027 is only its expectation, not a commitment by the authority.",
+   "de": "Die Regierung von Niederbayern hat keinen Termin für ihren Planfeststellungsbeschluss oder für weitere formale Bürgerbeteiligungen veröffentlicht. Der von TenneT erwartete Termin im zweiten Quartal 2027 ist nur dessen Erwartung, keine Zusage der Behörde."
+  },
+  {
+   "en": "The Regierung von Niederbayern has not published the result of the August 2026 hearing, what the objections said, or how it assesses them. The hearing was not open to the public.",
+   "de": "Die Regierung von Niederbayern hat das Ergebnis der Anhörung vom August 2026, den Inhalt der Einwendungen oder ihre Bewertung nicht veröffentlicht. Die Anhörung war nicht öffentlich."
+  },
+  {
+   "en": "No final route or final mast positions have been approved yet. The published plans show TenneT's application; any changes the Regierung orders after the hearing have not been published.",
+   "de": "Es wurde noch keine endgültige Trasse oder endgültige Mastpositionen genehmigt. Die veröffentlichten Pläne zeigen den Antrag von TenneT; etwaige Änderungen, die die Regierung nach der Anhörung anordnet, wurden nicht veröffentlicht."
+  },
+  {
+   "en": "No exact construction start date or binding construction schedule has been published. TenneT gives only provisional quarters.",
+   "de": "Es wurde kein genauer Baubeginn oder ein verbindlicher Zeitplan für den Bau veröffentlicht. TenneT gibt nur vorläufige Quartale an."
+  },
+  {
+   "en": "The official documents do not say whether the Regierung will hold any further public information event in Aldersbach. No further formal public involvement is scheduled.",
+   "de": "In den offiziellen Unterlagen steht nicht, ob die Regierung weitere öffentliche Informationsveranstaltungen in Aldersbach abhalten wird. Weitere formale Bürgerbeteiligungen sind nicht geplant."
+  },
+  {
+   "en": "The exact boundary of the Aldersbach model airfield flight sector is not published. The map shows only an indicative circle with a 270-metre radius around the airfield, based on TenneT's statement that the Schönerting citizens' route stays just under 100 metres from the flight sector.",
+   "de": "Die genaue Grenze des Flugsektors des Modellflugplatzes Aldersbach ist nicht veröffentlicht. Die Karte zeigt nur einen ungefähren Kreis mit einem Radius von 270 Metern um den Flugplatz, basierend auf der Aussage von TenneT, dass die Trasse der Bürgerinitiative Schönerting knapp 100 Meter vom Flugsektor entfernt bleibt."
+  }
+ ],
+ "tables": [
+  {
+   "kind": "procedure",
+   "title": {
+    "en": "Plan approval for the Prienbach-Pleinting power line: steps, decisions and public involvement",
+    "de": "Planfeststellung für die Stromleitung Prienbach-Pleinting: Schritte, Entscheidungen und Bürgerbeteiligung"
+   },
+   "columns": [
+    {
+     "en": "Date",
+     "de": "Datum"
+    },
+    {
+     "en": "Step",
+     "de": "Schritt"
+    },
+    {
+     "en": "Who decides or does",
+     "de": "Wer entscheidet oder durchführt"
+    },
+    {
+     "en": "How residents can take part",
+     "de": "Beteiligungsmöglichkeiten für Bewohner"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "en": "14.04.2023",
+      "de": "14.04.2023"
+     },
+     {
+      "en": "Preliminary step: regional planning review (Raumordnungsverfahren) completed with an official assessment",
+      "de": "Vorbereitender Schritt: Raumordnungsverfahren mit einer offiziellen Bewertung abgeschlossen"
+     },
+     {
+      "en": "Regierung von Niederbayern",
+      "de": "Regierung von Niederbayern"
+     },
+     {
+      "en": "Earlier public involvement; not the plan approval",
+      "de": "Frühere Bürgerbeteiligung; nicht die Planfeststellung"
+     }
+    ],
+    [
+     {
+      "en": "End of 2024",
+      "de": "Ende 2024"
+     },
+     {
+      "en": "TenneT submits plan approval documents",
+      "de": "TenneT reicht Planfeststellungsunterlagen ein"
+     },
+     {
+      "en": "TenneT",
+      "de": "TenneT"
+     },
+     {
+      "en": "No formal public involvement yet",
+      "de": "Noch keine formale Bürgerbeteiligung"
+     }
+    ],
+    [
+     {
+      "en": "11.06.2025",
+      "de": "11.06.2025"
+     },
+     {
+      "en": "Public inspection announced; documents available 18 June to 17 July 2025; objections by 31 July 2025",
+      "de": "Öffentliche Auslegung angekündigt; Unterlagen vom 18. Juni bis 17. Juli 2025 verfügbar; Einwendungen bis 31. Juli 2025"
+     },
+     {
+      "en": "Regierung von Niederbayern",
+      "de": "Regierung von Niederbayern"
+     },
+     {
+      "en": "Read the documents online; object in writing or on the record",
+      "de": "Unterlagen online lesen; Einwendungen schriftlich oder zu Protokoll einreichen"
+     }
+    ],
+    [
+     {
+      "en": "Since autumn 2025",
+      "de": "Seit Herbst 2025"
+     },
+     {
+      "en": "TenneT reviews comments and objections",
+      "de": "TenneT prüft Stellungnahmen und Einwendungen"
+     },
+     {
+      "en": "TenneT",
+      "de": "TenneT"
+     },
+     {
+      "en": "No formal public involvement",
+      "de": "Keine formale Bürgerbeteiligung"
+     }
+    ],
+    [
+     {
+      "en": "27.07.2026",
+      "de": "27.07.2026"
+     },
+     {
+      "en": "Hearing notice; hearing 17 to 20 August 2026; affected people from Aldersbach on 18 August at 09:00, Kulturwirt Egglham",
+      "de": "Anhörungsbekanntmachung; Anhörung vom 17. bis 20. August 2026; Betroffene aus Aldersbach am 18. August um 09:00 Uhr, Kulturwirt Egglham"
+     },
+     {
+      "en": "Regierung von Niederbayern",
+      "de": "Regierung von Niederbayern"
+     },
+     {
+      "en": "Only affected people, objectors and public bodies; not open to the public",
+      "de": "Nur Betroffene, Einwender und Träger öffentlicher Belange; nicht öffentlich"
+     }
+    ],
+    [
+     {
+      "en": "August 2026",
+      "de": "August 2026"
+     },
+     {
+      "en": "Hearing ends; formal consultation phase ends",
+      "de": "Anhörung endet; Anhörungsverfahren endet"
+     },
+     {
+      "en": "Regierung von Niederbayern",
+      "de": "Regierung von Niederbayern"
+     },
+     {
+      "en": "No further formal public involvement scheduled",
+      "de": "Keine weiteren formalen Bürgerbeteiligungen geplant"
+     }
+    ],
+    [
+     {
+      "en": "19.12.2026",
+      "de": "19.12.2026"
+     },
+     {
+      "en": "Procedure still running; no decision published",
+      "de": "Verfahren läuft noch; keine Entscheidung veröffentlicht"
+     },
+     {
+      "en": "Regierung von Niederbayern",
+      "de": "Regierung von Niederbayern"
+     },
+     {
+      "en": "Decision will be published online for two weeks",
+      "de": "Entscheidung wird zwei Wochen lang online veröffentlicht"
+     }
+    ],
+    [
+     {
+      "en": "Expected in the second quarter of 2027",
+      "de": "Erwartet im zweiten Quartal 2027"
+     },
+     {
+      "en": "TenneT expects procedure to end; construction from third quarter 2027 to second quarter 2029; new line goes into service in third quarter 2030",
+      "de": "TenneT erwartet Ende des Verfahrens; Bau vom dritten Quartal 2027 bis zweiten Quartal 2029; neue Leitung wird im dritten Quartal 2030 in Betrieb genommen"
+     },
+     {
+      "en": "TenneT",
+      "de": "TenneT"
+     },
+     {
+      "en": "No public involvement announced",
+      "de": "Keine Bürgerbeteiligung angekündigt"
+     }
+    ]
+   ],
+   "sources": [
+    {
+     "doc": "d8",
+     "page": 1,
+     "quote": "Am 14.04.2023 hat die Regierung von Niederbayern mit der landesplanerischen Beurteilung das Raumordnungsverfahren (ROV) für den zweiten Abschnitt Prienbach – Pleinting abgeschlossen."
+    },
+    {
+     "doc": "d8",
+     "page": 1,
+     "quote": "Ende 2024 hat TenneT die Planfeststellungsunterlagen für den zweiten Abschnitt bei der zuständigen Behörde zur Prüfung auf Vollständigkeit eingereicht."
+    },
+    {
+     "doc": "d9",
+     "page": 1,
+     "quote": "Die Planunterlagen werden zur allgemeinen Einsicht digital zugänglich gemacht auf der Internetseite"
+    },
+    {
+     "doc": "d9",
+     "page": 1,
+     "quote": "Einwendungen gegen den Plan bis spätestens zwei Wochen nach Ablauf der Auslegungsfrist, das ist bis zum Datum 31.07.2025"
+    },
+    {
+     "doc": "d8",
+     "page": 1,
+     "quote": "Seit Herbst 2025 bearbeitet das Projektteam die Hinweise und Einwendungen."
+    },
+    {
+     "doc": "d10",
+     "page": 1,
+     "quote": "Die rechtzeitig gegen den Plan erhobenen Äußerungen erörtert die Regierung von Niederbayern"
+    },
+    {
+     "doc": "d10",
+     "page": 1,
+     "quote": "in den Gemeinden Aldersbach, Beutelsbach, Egglham und Künzing"
+    },
+    {
+     "doc": "d10",
+     "page": 1,
+     "quote": "Der Erörterungstermin ist nicht öffentlich."
+    },
+    {
+     "doc": "d10",
+     "page": 1,
+     "quote": "Das Anhörungsverfahren ist mit dem Schluss der Verhandlung beendet."
+    },
+    {
+     "doc": "d2",
+     "page": 1,
+     "quote": "Ersatzneubau der 380-kV-Freileitung B162 Prienbach – Pleinting (TenneT)"
+    },
+    {
+     "doc": "d9",
+     "page": 2,
+     "quote": "Der Planfeststellungsbeschluss wird öffentlich bekanntgegeben"
+    },
+    {
+     "doc": "d9",
+     "page": 2,
+     "quote": "auf der Internetseite der Regierung von Niederbayern mit der Rechtsbehelfsbelehrung zugänglich gemacht wird"
+    },
+    {
+     "doc": "d8",
+     "page": 1,
+     "quote": "Q2 2025 - vrsl. Q2 2027 Planfeststellungsverfahren"
+    },
+    {
+     "doc": "d8",
+     "page": 1,
+     "quote": "vrsl. Q3 2027 – Q2 2029 Bau"
+    },
+    {
+     "doc": "d8",
+     "page": 1,
+     "quote": "Q3 2030 Inbetriebnahme 2030 - 2031 Fertigstellung Rückbau"
+    },
+    {
+     "doc": "d10",
+     "page": 1,
+     "quote": "DER KULTURWIRT, Hauptstraße 61, 84385 Egglham"
+    }
+   ]
+  }
+ ],
+ "documents": {
+  "d2": {
+   "url": "https://www.regierung.niederbayern.bayern.de/service/planfeststellungsverfahren/energieversorgungsleitungen/index.html",
+   "title": "Planfeststellungsverfahren für Energieversorgungsleitungen – Regierung von Niederbayern",
+   "kind": "html"
+  },
+  "d1": {
+   "url": "https://www.regierung.niederbayern.bayern.de/service/planfeststellungsverfahren/energieversorgungsleitungen/20250617_prienbach_pleinting/index.html",
+   "title": "Planfeststellungsverfahren für den Neubau der 380-kV-Leitung Prienbach – Pleinting – Regierung von Niederbayern",
+   "kind": "html"
+  },
+  "d10": {
+   "url": "https://www.kuenzing.de/news/1/1272032",
+   "title": "Bekanntmachung der Gemeinde Künzing: Erörterungstermin 380-kV-Leitung B162 Prienbach – Pleinting (10.08.2026)",
+   "kind": "html"
+  },
+  "d9": {
+   "url": "https://www.regierung.niederbayern.bayern.de/mam/service/planfeststellungsverfahren/aktuell/20250617_prienbach_pleinting/20250617_bek_haarbach.pdf",
+   "title": "Bekanntmachung der Gemeinde Haarbach: Planfeststellungsverfahren 380-kV-Leitung Prienbach – Pleinting (10.06.2025)",
+   "kind": "pdf"
+  },
+  "d8": {
+   "url": "https://www.tennet.eu/de/projekte/pirach-pleinting/abschnitt-2-prienbach-pleinting",
+   "title": "Abschnitt 2 (Prienbach – Pleinting) – TenneT",
+   "kind": "html"
+  },
+  "d5": {
+   "url": "https://www.regierung.niederbayern.bayern.de/mam/service/planfeststellungsverfahren/aktuell/20250617_prienbach_pleinting/1.1_erl%C3%A4uterungsbericht.pdf",
+   "title": "Ersatzneubau 380-kV-Ltg. Pleinting – Prienbach, Ltg. Nr. B162: Erläuterungsbericht (Unterlage 1.1, 27.03.2025)",
+   "kind": "pdf"
+  },
+  "d7": {
+   "url": "https://www.regierung.niederbayern.bayern.de/mam/service/planfeststellungsverfahren/aktuell/20250617_prienbach_pleinting/5.3_mastliste_neubau_b162.pdf",
+   "title": "Mastliste Neubau B162 (Unterlage 5.3, Stand 09.10.2024)",
+   "kind": "pdf"
+  },
+  "d6": {
+   "url": "https://www.regierung.niederbayern.bayern.de/mam/service/planfeststellungsverfahren/aktuell/20250617_prienbach_pleinting/1.2_variantenpr%C3%BCfung.pdf",
+   "title": "Ersatzneubau 380-kV-Ltg. Pleinting – Prienbach, Ltg. Nr. B162: Variantenprüfung (Unterlage 1.2, 30.05.2025)",
+   "kind": "pdf"
+  },
+  "d12": {
+   "url": "https://api.openstreetmap.org/api/0.6/way/305743496.json",
+   "title": "OpenStreetMap way 305743496: Modellflugplatz MFC Aldersbach",
+   "kind": "html"
+  }
+ },
+ "watch": {
+  "https://www.regierung.niederbayern.bayern.de/service/planfeststellungsverfahren/energieversorgungsleitungen/index.html": [
+   "00b092a94e",
+   "0272b8a177",
+   "045e3e65c1",
+   "04f9068ef7",
+   "09f74a8e86",
+   "0cadc4cfc5",
+   "0d0179793d",
+   "0d185fda4e",
+   "0d3aa1fe4a",
+   "0e829836e7",
+   "10a3f57fe8",
+   "1113947a5e",
+   "187c4e287b",
+   "188484d0f9",
+   "1d2699b81a",
+   "1d3a7c6874",
+   "1db681c83e",
+   "1e6f63402e",
+   "2439cda575",
+   "25476e1b08",
+   "25ca17339f",
+   "25ce0e64de",
+   "28c45f95e3",
+   "2b01d94112",
+   "2b1555e764",
+   "2b3ddaafae",
+   "2c0991404b",
+   "2d89dd0a34",
+   "2ef284e1ec",
+   "2f1891f77b",
+   "2f313d5823",
+   "2f8df4e5cf",
+   "32b66b8b61",
+   "337807f1b3",
+   "33a6189b1a",
+   "346cead980",
+   "347fe95758",
+   "366b81dffb",
+   "3695ad683b",
+   "376615d650",
+   "3a5fbe47e5",
+   "3a84cf228a",
+   "3af16121d5",
+   "3c0320c339",
+   "3d0f316f7c",
+   "3e35412868",
+   "3f719543b9",
+   "407d9b3220",
+   "43252b3bed",
+   "447565ee79",
+   "4501d34117",
+   "46bd7daebe",
+   "489afccbec",
+   "49ec071640",
+   "4b101bb308",
+   "4b8a88b6eb",
+   "4b99b4e6db",
+   "4e27c81354",
+   "50eddac3ef",
+   "5217452603",
+   "534ef69751",
+   "540ffec1f0",
+   "546a74c8a5",
+   "5683a2db43",
+   "56a1001a62",
+   "570dce5646",
+   "579a1f7b38",
+   "5a695e0c21",
+   "5bacefc90a",
+   "5c05d2bb74",
+   "5d521de420",
+   "5d919f3296",
+   "635baa88c4",
+   "63bd339b8d",
+   "640b2142a5",
+   "6550d4799a",
+   "66e5d3b992",
+   "687549575c",
+   "6b0d37904c",
+   "6c8469e4b7",
+   "6d0025238f",
+   "6d66a4e378",
+   "71d40e9bc5",
+   "72736957bf",
+   "7283e1e07a",
+   "72e6e2cf9e",
+   "738ca5d4cd",
+   "74574b0043",
+   "7569513929",
+   "75a9252f22",
+   "75c5d4244a",
+   "760e33702b",
+   "7990091059",
+   "7b544c72fe",
+   "7ca8a82b8e",
+   "7e327cbaeb",
+   "7eca702304",
+   "81e899ad5d",
+   "820fa9e4cc",
+   "8211bfee10",
+   "834650327a",
+   "873d6a8834",
+   "87600a8bfd",
+   "881a8f61f7",
+   "8a57461172",
+   "8ccafc1721",
+   "8d31373747",
+   "8de2c307e7",
+   "8eff1420cb",
+   "9027c48c51",
+   "9184372523",
+   "93b82c29d5",
+   "94ae15ac3e",
+   "9750786f95",
+   "981139a6df",
+   "99060d5d89",
+   "9a1c32762b",
+   "9b382f3c7e",
+   "9ba958f8df",
+   "9d7384c171",
+   "9ddc8d3fef",
+   "9e6e38e65e",
+   "9f77e3ed61",
+   "a1e83bafe6",
+   "a52b5f6fcb",
+   "a6b4215304",
+   "a93f6616c0",
+   "aa1726bf41",
+   "aacf004529",
+   "aba74ed370",
+   "ac547900ba",
+   "accbed547b",
+   "aef5785adf",
+   "af8ea8e091",
+   "b066c1ffb3",
+   "b282a3509a",
+   "b32ff73dcf",
+   "b373a91cce",
+   "b653b59291",
+   "b98f871ef1",
+   "bad93693a9",
+   "bffc2dde52",
+   "c026984924",
+   "c2adcb0176",
+   "c6643b5be0",
+   "c71a3145ff",
+   "cb29efeff6",
+   "cc01d0c9ed",
+   "cc53f7ce62",
+   "ccfb1ab194",
+   "cd2b7065cc",
+   "ce7a4ae755",
+   "cf720f1464",
+   "d045089b7c",
+   "d25a13f4bf",
+   "d3bc6c4d73",
+   "d3d9d8c298",
+   "d468cbdeda",
+   "d4940a8190",
+   "d4c203de64",
+   "d7e18cf75c",
+   "dc9f3fd93f",
+   "dca5992af6",
+   "ddb8c5034e",
+   "df4b4a7b6e",
+   "e3c1a6a62d",
+   "e4d492eb7e",
+   "e73e617d71",
+   "e7b103b8e3",
+   "e876fc8bc9",
+   "e8cf33975d",
+   "e8e673911c",
+   "e9322240fd",
+   "ea848b28cc",
+   "ec46dabcbf",
+   "ed88ba190c",
+   "ee61feac79",
+   "efc20515c6",
+   "f009654115",
+   "f157cda6b0",
+   "f18c7b4788",
+   "f300d6735a",
+   "f4df874ca0",
+   "f78a59111b",
+   "f85a3455f3",
+   "f9905066ed",
+   "fa3c89c72b",
+   "ff6feb3886"
+  ],
+  "https://www.regierung.niederbayern.bayern.de/service/planfeststellungsverfahren/energieversorgungsleitungen/20250617_prienbach_pleinting/index.html": [
+   "00b092a94e",
+   "00c395b97e",
+   "016eaf5514",
+   "0267d866fd",
+   "0272b8a177",
+   "045e3e65c1",
+   "046ef6c213",
+   "047d8c788d",
+   "04e5992a71",
+   "04f9068ef7",
+   "05fb220f8b",
+   "061b1da6d0",
+   "0694107bf5",
+   "08d061ab41",
+   "09f74a8e86",
+   "0bc451580e",
+   "0cadc4cfc5",
+   "0d0179793d",
+   "0d185fda4e",
+   "0d3aa1fe4a",
+   "0d7a33dba7",
+   "0db40d8ad0",
+   "0dfb421bec",
+   "0e829836e7",
+   "0f2486eb69",
+   "10a3f57fe8",
+   "1113947a5e",
+   "1158ec5603",
+   "125ce33eed",
+   "12d10fef93",
+   "15a473eb1c",
+   "1857d5d462",
+   "187c4e287b",
+   "188484d0f9",
+   "19291b0b0a",
+   "19701d05fb",
+   "1b52621b77",
+   "1b76ec65a9",
+   "1bbd209386",
+   "1c6782989c",
+   "1ce8fa183f",
+   "1d2699b81a",
+   "1db681c83e",
+   "1fbcedd69b",
+   "20107b921f",
+   "216fc6646c",
+   "21e1dd12f3",
+   "22cc1e2eca",
+   "247510ccbe",
+   "25ca17339f",
+   "25ce0e64de",
+   "27a96238c8",
+   "28c45f95e3",
+   "2935a14827",
+   "2b01d94112",
+   "2b13717b71",
+   "2b1555e764",
+   "2b3ddaafae",
+   "2c0991404b",
+   "2c6e77fe76",
+   "2d89dd0a34",
+   "2d8f342fc9",
+   "2dec42863c",
+   "2ef284e1ec",
+   "2f1891f77b",
+   "2f287421c2",
+   "2f313d5823",
+   "2f8df4e5cf",
+   "32b66b8b61",
+   "33a6189b1a",
+   "346cead980",
+   "34d55e0993",
+   "366b81dffb",
+   "3695ad683b",
+   "376615d650",
+   "3815928842",
+   "38775f128b",
+   "387d127b55",
+   "38bbc0cdd0",
+   "38e8fc04de",
+   "3a0526ab60",
+   "3a2606fba5",
+   "3a5fbe47e5",
+   "3af16121d5",
+   "3b6d8e85b4",
+   "3c4b802a96",
+   "3d0f316f7c",
+   "3da82d16e2",
+   "3dd3f4fb7c",
+   "3e35412868",
+   "3ea903fd3e",
+   "3f6b05f217",
+   "3f719543b9",
+   "3fbee09c5e",
+   "400448545d",
+   "407d9b3220",
+   "41b518b5a7",
+   "42c3983392",
+   "42d15fc021",
+   "43218be946",
+   "43252b3bed",
+   "435ac11e8d",
+   "456c6463ec",
+   "46bd7daebe",
+   "489afccbec",
+   "49bc98a1b8",
+   "49ec071640",
+   "4b101bb308",
+   "4b8a88b6eb",
+   "4b99b4e6db",
+   "4bc0dcee59",
+   "4c355861f1",
+   "4c4d1a6cd2",
+   "4cab605b1c",
+   "4e27c81354",
+   "4f1d7ecbb2",
+   "501865ceff",
+   "5029e0ec78",
+   "50eddac3ef",
+   "51374a6800",
+   "5217452603",
+   "5257a67e71",
+   "527dbad987",
+   "52c5d55b87",
+   "534ef69751",
+   "540ffec1f0",
+   "546a74c8a5",
+   "54a3e1c627",
+   "558805a01b",
+   "5683a2db43",
+   "56a1001a62",
+   "570dce5646",
+   "5721d17efc",
+   "579a1f7b38",
+   "58218b4b23",
+   "5841455785",
+   "585875eea5",
+   "5894855a01",
+   "59233c80cc",
+   "5a695e0c21",
+   "5b97729c8e",
+   "5ba5cd774f",
+   "5bacefc90a",
+   "5c05d2bb74",
+   "5cabec00c8",
+   "5d521de420",
+   "5d542981da",
+   "5d919f3296",
+   "5e29fd1734",
+   "620f861f42",
+   "62397aeb2e",
+   "623c19cf1c",
+   "62dd2a2fd7",
+   "635baa88c4",
+   "63bd339b8d",
+   "640a08f93a",
+   "640b2142a5",
+   "647c10f084",
+   "6550d4799a",
+   "655b8ea855",
+   "6623c549ca",
+   "66e5d3b992",
+   "687549575c",
+   "68b28d1b05",
+   "68dce8f955",
+   "6a04c43c78",
+   "6a9e4dc1f7",
+   "6b0d37904c",
+   "6c5bbf565a",
+   "6c8469e4b7",
+   "6c85d7e8a5",
+   "6cdac49b61",
+   "6d0025238f",
+   "6d66a4e378",
+   "6e3dc9f5ee",
+   "6fcb0b4576",
+   "71d40e9bc5",
+   "72736957bf",
+   "7283e1e07a",
+   "72d51f328b",
+   "72e6e2cf9e",
+   "738ca5d4cd",
+   "74574b0043",
+   "7569513929",
+   "75a9252f22",
+   "75c5d4244a",
+   "76755cc790",
+   "78c68f986d",
+   "7981b32a1b",
+   "7990091059",
+   "7a541651d4",
+   "7b544c72fe",
+   "7c20aaee12",
+   "7ca8a82b8e",
+   "7e327cbaeb",
+   "7ee50be334",
+   "7f14095b9c",
+   "808f26e4b6",
+   "810be4246b",
+   "81c8d921bb",
+   "820fa9e4cc",
+   "823d300608",
+   "834650327a",
+   "846fa1f630",
+   "85d2e29f74",
+   "86ecb9b6c8",
+   "873d6a8834",
+   "87600a8bfd",
+   "881a8f61f7",
+   "88f14f9e38",
+   "89eba2c799",
+   "8a4b0287a8",
+   "8ad0913bf5",
+   "8b39306063",
+   "8ccafc1721",
+   "8d5ea60b87",
+   "8de2c307e7",
+   "8ef4c4cd5f",
+   "8eff1420cb",
+   "9027c48c51",
+   "9184372523",
+   "9259c2e1da",
+   "93400592b0",
+   "93b82c29d5",
+   "93e81a1806",
+   "94ae15ac3e",
+   "96b9b85a99",
+   "9750786f95",
+   "981139a6df",
+   "98b8e6408a",
+   "98fa051984",
+   "98ff101823",
+   "99060d5d89",
+   "99388e331e",
+   "99f49cd517",
+   "9a18b3f0f5",
+   "9a1c32762b",
+   "9b382f3c7e",
+   "9ba958f8df",
+   "9c649d2cf6",
+   "9cc4f1b132",
+   "9d7384c171",
+   "9ddc8d3fef",
+   "9de6895b47",
+   "9e6e38e65e",
+   "9ea94b3c6f",
+   "9f12081844",
+   "9f34b9668c",
+   "9f77e3ed61",
+   "a049c4be99",
+   "a1e83bafe6",
+   "a3b8b3d89b",
+   "a51444af1c",
+   "a635c16909",
+   "a6b4215304",
+   "a93f6616c0",
+   "a98006b17e",
+   "aa1726bf41",
+   "aa750cab4c",
+   "aba74ed370",
+   "ac547900ba",
+   "ac73186658",
+   "accbed547b",
+   "ae46c919ae",
+   "ae4a172db8",
+   "b0174db59b",
+   "b066c1ffb3",
+   "b0eb1bad7a",
+   "b282a3509a",
+   "b329e3f342",
+   "b32ff73dcf",
+   "b373a91cce",
+   "b3f9c2b756",
+   "b54aea7b43",
+   "b653b59291",
+   "b695f655dd",
+   "b6e7d03e9a",
+   "b6ea8004ee",
+   "b6ee180bf3",
+   "b6fe75d050",
+   "b70460596c",
+   "b72070a7de",
+   "b781094a38",
+   "b7b0251b15",
+   "b888ebf87f",
+   "b98f871ef1",
+   "b995bea22f",
+   "ba510d5b96",
+   "bad93693a9",
+   "bae52fbab4",
+   "bd18efb75e",
+   "bd45f096bf",
+   "be04723343",
+   "befa2c9759",
+   "bffc2dde52",
+   "c026984924",
+   "c0985ec447",
+   "c1b1965e53",
+   "c21dbcfe83",
+   "c2543c4b76",
+   "c30fd8d539",
+   "c41e8b8dc1",
+   "c4c7188b13",
+   "c5f5e184b5",
+   "c60db054b3",
+   "c6643b5be0",
+   "c6e4cf02b4",
+   "c71a3145ff",
+   "c8f27d3c0c",
+   "ca5e0e995d",
+   "cb648e9453",
+   "cc53f7ce62",
+   "ccfb1ab194",
+   "cd2b7065cc",
+   "cdb1dde803",
+   "ce7a4ae755",
+   "cf08da9d29",
+   "cf77fb1d56",
+   "cfe8e1e230",
+   "d0064ba6ba",
+   "d045089b7c",
+   "d1ac171cac",
+   "d22a91cc2b",
+   "d25a13f4bf",
+   "d3357565df",
+   "d36e342d3e",
+   "d3bc6c4d73",
+   "d3d9d8c298",
+   "d48658d095",
+   "d4940a8190",
+   "d4c203de64",
+   "d7e18cf75c",
+   "d8db2a2bae",
+   "dc9f3fd93f",
+   "ddb8c5034e",
+   "de51bef205",
+   "de57429eb6",
+   "df3b83b46b",
+   "df4b4a7b6e",
+   "dfc83853fd",
+   "e06f68d650",
+   "e083b57438",
+   "e11fa95334",
+   "e1e2945370",
+   "e298e5d2ab",
+   "e2f276042b",
+   "e3c1a6a62d",
+   "e3ef6f9cdb",
+   "e4d492eb7e",
+   "e509e68adc",
+   "e78baa4a64",
+   "e7b103b8e3",
+   "e876fc8bc9",
+   "e881525eeb",
+   "e8cf33975d",
+   "e8e673911c",
+   "e9322240fd",
+   "ea651d08c0",
+   "ea848b28cc",
+   "eab03c34d2",
+   "eb180277e1",
+   "ec541b90ae",
+   "ed88ba190c",
+   "ee61feac79",
+   "efbd7cc87a",
+   "efc20515c6",
+   "efc898aa2e",
+   "f009654115",
+   "f0b27cf3b1",
+   "f157cda6b0",
+   "f162d55ddb",
+   "f18c7b4788",
+   "f300d6735a",
+   "f33a82a32c",
+   "f344559ce2",
+   "f4df874ca0",
+   "f55db65e2e",
+   "f5b97f630c",
+   "f747a52772",
+   "f78a59111b",
+   "f85a3455f3",
+   "f9905066ed",
+   "fbd47dd0f0",
+   "fce959f38b",
+   "fd220e4c26",
+   "fd42444474",
+   "fdb52fec2e",
+   "fdb71d73eb",
+   "ff6feb3886"
+  ],
+  "https://www.kuenzing.de/news/1/1272032": [
+   "03278614c5",
+   "043e23b6d1",
+   "08a6f7f113",
+   "09dd7652dc",
+   "0ac31ddadd",
+   "0ec3a4ef28",
+   "1282f00209",
+   "17119c9b07",
+   "18f3a3fc73",
+   "19d4f64868",
+   "1a3a1514b1",
+   "21d84868a0",
+   "227bfe52e0",
+   "2717f4d9e1",
+   "29b7d5d155",
+   "2cb123993f",
+   "2df641d143",
+   "301105fc85",
+   "30796c2d88",
+   "318d6b9d92",
+   "345170747b",
+   "3f778bb1b7",
+   "42cf1ce727",
+   "4d2a243479",
+   "4f0da65d4b",
+   "500e8c14ef",
+   "55fe5b392c",
+   "5a4ddc8004",
+   "5d2c450955",
+   "5eeece19c4",
+   "5f13e9a129",
+   "6092cde231",
+   "622c63121d",
+   "6438972c7e",
+   "65617e384d",
+   "66295b3df7",
+   "67082a5b87",
+   "68e2f4c91b",
+   "7236983b91",
+   "72ea75379e",
+   "74574b0043",
+   "7b5f07e9c3",
+   "7eb0e87f1e",
+   "7ed9ad7eb9",
+   "83050bce42",
+   "85c0e8af3e",
+   "89eccf596e",
+   "8b9336167c",
+   "939eee3354",
+   "9764d40f4a",
+   "9817f1802b",
+   "9a5cf9f323",
+   "9ac4c1d907",
+   "9d2c22d45f",
+   "a0ec0e6e18",
+   "a1351c24f8",
+   "a2f5280a99",
+   "a3157495b4",
+   "a6748fa205",
+   "a67ba4d70f",
+   "a7661f3fb1",
+   "b19a2aedb1",
+   "b43767ef9d",
+   "b6dc70f3be",
+   "b6e9d0e3fe",
+   "b783cb8129",
+   "b78619204e",
+   "b86403d37c",
+   "b9e4da3571",
+   "bbeceaebaa",
+   "be37462f40",
+   "c03aab64b5",
+   "c20b2fb775",
+   "c549cbd5e9",
+   "c84cbef1e6",
+   "ca98d2d2b6",
+   "cafc6a14e2",
+   "cc39354442",
+   "ccb95aae51",
+   "cd5b869119",
+   "cfe6b8b280",
+   "d424acee47",
+   "d57374678b",
+   "d64e5607aa",
+   "d7e7dea032",
+   "dacd001793",
+   "dd09471d06",
+   "de4f3a147f",
+   "e2a770957f",
+   "e40e81f13b",
+   "ed682fdeb1",
+   "f378f3bfc8",
+   "f4049668cc",
+   "f6354e6d3d",
+   "f6c4152981",
+   "fa19991574",
+   "fa467d77b6",
+   "fb86c1fd1c",
+   "fc50bf559c",
+   "fdbb4000e6"
+  ],
+  "https://www.tennet.eu/de/projekte/pirach-pleinting/abschnitt-2-prienbach-pleinting": [
+   "005216d750",
+   "02ed0fbedf",
+   "050986192f",
+   "05fa030096",
+   "0731475d34",
+   "100c00c888",
+   "13b40b359b",
+   "168cc27303",
+   "1bddc389c9",
+   "2b033c0cb5",
+   "302a465cf8",
+   "319e7e390f",
+   "31cdcc5ac0",
+   "3279ed1215",
+   "35b1cb3984",
+   "37f21c8c43",
+   "38a7dc0a86",
+   "394f593b0e",
+   "3ace361efc",
+   "3e61ae0dff",
+   "40e0fb0985",
+   "4251ac35b9",
+   "47b0fcab84",
+   "47f3887f96",
+   "4a07a62ba9",
+   "4b4eec8c89",
+   "4b6c76307c",
+   "4ec6c25b84",
+   "5039f12c03",
+   "5262f353bf",
+   "5a25926103",
+   "5a8b907271",
+   "5e9b2365ca",
+   "61726c5aff",
+   "63c5ee22f6",
+   "64289cf800",
+   "658006bcef",
+   "6c3b72c5a7",
+   "6c8c174094",
+   "6eb1dd7e35",
+   "6f7dcf1143",
+   "7173142c65",
+   "73255e9cc6",
+   "73cf11e5ca",
+   "7447a7c0b4",
+   "74574b0043",
+   "76468fe7cd",
+   "77078788c5",
+   "7757f6c455",
+   "7f90bda995",
+   "80e82b49be",
+   "81d0b42a36",
+   "81fdf520c7",
+   "870b529bc2",
+   "8907db1373",
+   "8bc458306e",
+   "8e00f97a54",
+   "909a129c2a",
+   "91f02e84d0",
+   "9828a97b12",
+   "9ba6fd948b",
+   "9d1a747661",
+   "a852ae463d",
+   "adf6c0ad89",
+   "adf9226af6",
+   "af6ade2897",
+   "b2aec03b28",
+   "b3814f4220",
+   "b48cba5142",
+   "b7e70e73b1",
+   "bac731d6b3",
+   "c33017c554",
+   "c973f36d4f",
+   "d4e7b58a25",
+   "d57338539c",
+   "d5a1aa3773",
+   "d664260c41",
+   "d77219d5a7",
+   "ded76dd3b5",
+   "e02ae34ff4",
+   "e3b45cef43",
+   "e5c589aa31",
+   "ed524eb564",
+   "ef639b6f6b",
+   "f24482bc84",
+   "f3378ca9d1",
+   "f397431cac",
+   "f3bbd49906",
+   "f58f175093",
+   "f7df086334",
+   "f98f19fb3a",
+   "f9f38843e7"
+  ],
+  "https://api.openstreetmap.org/api/0.6/way/305743496.json": [
+   "40266dc783"
+  ]
+ }
+}

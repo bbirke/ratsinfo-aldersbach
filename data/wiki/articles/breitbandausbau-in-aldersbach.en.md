@@ -1,0 +1,15 @@
+# Fibre broadband expansion in Aldersbach
+
+Aldersbach has final federal funding approval for a municipality-wide fibre-optic broadband expansion [2026-04:19]. The project is still at the tendering stage; no construction contract has been awarded [2026-04:19]. The Walchsing district is a special case because it was already built commercially in 2022 and will only be partly included in the funded expansion [21.05.2026#TOP12; 2026-04:19].
+
+## From rejected applications to funding approval
+
+The municipality had applied for broadband funding since 2023, but the applications were always rejected [30.07.2025#TOP13]. In 2025 a market exploration (Markterkundungsverfahren) from April to June found no network provider willing to expand on its own commercial terms [30.07.2025#TOP13]. The municipality then made its third application, with council approval, under the federal Gigabit guideline (Gigabit-Richtlinie) [2025-04:18; 30.07.2025#TOP13]. Subject to funding approval, the council also decided to hold a selection procedure (Auswahlverfahren) to choose a network operator for planning, construction and operation in the economic viability gap model (Wirtschaftlichkeitslückenmodell) [30.07.2025#TOP13]. The municipality's December 2025 newsletter said the application had a chance of approval and that concrete information would follow in the next year [2025-04:18]. The final approval came at the start of 2026 [2026-04:19].
+
+## The Walchsing special case
+
+Walchsing was connected with fibre in 2022 by Leonet in an own-financed (eigenwirtschaftlich) build [21.05.2026#TOP12; 2026-04:19]. The network operator is changing from Leonet to Unsere Grüne Glasfaser (UGG); Leonet remains the internet provider and existing contracts remain valid [21.05.2026#TOP12; 2026-04:19]. UGG offered unconnected households a free house connection if they signed a contract by 30 June 2026 [21.05.2026#TOP12]. Because Walchsing already counts as expanded under federal funding and will largely be left out of the new funded build, the municipality recommended that residents take the offer [21.05.2026#TOP12]. The municipality reports that some households are still to be connected before the takeover and that UGG will later carry out occasional densification [2026-04:19]. A few areas not covered by the commercial build, such as the area south of the Vils, are to be included in the municipality-wide expansion [2026-04:19].
+
+## What residents can expect and what is open
+
+The municipality reports that an engineering office has determined all addresses and that the tender is to be published at the end of 2026 [2026-04:19]. After award, the company will have four years to connect all households [2026-04:19]. The municipality says it will inform the council and the public as things progress [2026-04:19]. In Walchsing, the municipality has long demanded an information event from Leonet or UGG, but reports that no agreement was reached because both companies showed no interest [2026-04:19]. For specific questions, residents are directed to the building office at the Rathaus [2026-04:19].

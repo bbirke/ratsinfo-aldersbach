@@ -1,0 +1,357 @@
+{
+ "380-kv-leitung-pirach-pleinting-und-oekokonto-mooswiesen": {
+  "hash": "4674c1f1458988fd",
+  "short_en": "380 kV line",
+  "status": "in_procedure",
+  "category": "energy",
+  "place": null,
+  "short_de": "380 kV Leitung Pirach Pleinting",
+  "picture": "anchor-pylon-of-high-voltage-overhead-power-line-750-kv-f41f40"
+ },
+ "aerztehaus-steg": {
+  "hash": "e6b9782d30e13880",
+  "short_en": "Ärztehaus footbridge",
+  "status": "done",
+  "category": "traffic",
+  "place": null,
+  "short_de": "Ärztehaus Steg",
+  "picture": "aldersbach-in-the-evening-2011-70fd7e"
+ },
+ "batteriespeicher-am-umspannwerk-poerndorf": {
+  "hash": "70358609e28aab8c",
+  "short_en": "Battery storage at Pörndorf",
+  "status": "under_construction",
+  "category": "energy",
+  "place": {
+   "name": "Pörndorf",
+   "lat": 48.5953227,
+   "lon": 13.0048117
+  },
+  "short_de": "Batteriespeicher Pörndorf",
+  "picture": null
+ },
+ "baugebiet-schwaig-x": {
+  "hash": "f4f43ab358437296",
+  "short_en": "Schwaig X",
+  "status": "in_procedure",
+  "category": "housing",
+  "place": {
+   "name": "Schwaig X",
+   "lat": 48.5872397,
+   "lon": 13.0795311
+  },
+  "short_de": "Baugebiet Schwaig X",
+  "picture": null
+ },
+ "bauschutt-recyclinganlage-hiendloed": {
+  "hash": "a3954dd74e0c80cd",
+  "short_en": "Hiendlöd recycling plant",
+  "status": "in_procedure",
+  "category": "business",
+  "place": {
+   "name": "Deponie Hiendlöd",
+   "lat": 48.619467,
+   "lon": 13.0815063
+  },
+  "short_de": "Bauschutt Recycling Hiendlöd",
+  "picture": null
+ },
+ "breitbandausbau-in-aldersbach": {
+  "hash": "d76ee482ae6bbe24",
+  "short_en": "Fibre broadband expansion",
+  "status": "in_procedure",
+  "category": "community",
+  "place": null,
+  "short_de": "Breitbandausbau Aldersbach",
+  "picture": "construction-site-with-large-wooden-cable-drums-and-orange-c-4fe71e"
+ },
+ "dorferneuerung-kriestorf-uttigkofen-und-haidenburg": {
+  "hash": "d102b5c979e556c0",
+  "short_en": "Village renewal",
+  "status": "planned",
+  "category": "village",
+  "place": null,
+  "short_de": "Dorferneuerung",
+  "picture": "uttigkofen-aldersbach-b5da4c"
+ },
+ "ehrungen-und-buergermedaillen": {
+  "hash": "c6b4af3746c0a80c",
+  "short_en": "Citizens' medals",
+  "status": "done",
+  "category": "safety_clubs",
+  "place": null,
+  "short_de": "Ehrungen und Bürgermedaillen",
+  "picture": "aldersbach-in-the-evening-2011-70fd7e"
+ },
+ "feuerwehrhaus-uttigkofen-haidenburg-und-schuetzenheim": {
+  "hash": "330c84fed660cf53",
+  "short_en": "Fire station & Schützenheim",
+  "status": "in_procedure",
+  "category": "safety_clubs",
+  "place": null,
+  "short_de": "Feuerwehrhaus & Schützenheim",
+  "picture": "rumeltshausen-feuerwehrhaus-994-e040e3"
+ },
+ "feuerwehrwesen-der-gemeinde-aldersbach": {
+  "hash": "29d22b484f9cafef",
+  "short_en": "Aldersbach fire service",
+  "status": "ongoing",
+  "category": "safety_clubs",
+  "place": null,
+  "short_de": "Feuerwehr Aldersbach",
+  "picture": "feuerwehrhaus-aldersbach-60bae2"
+ },
+ "friedhoefe-und-urnenwaende": {
+  "hash": "d76a32f0914f344f",
+  "short_en": "Cemeteries",
+  "status": "ongoing",
+  "category": "community",
+  "place": null,
+  "short_de": "Friedhöfe und Urnenwände",
+  "picture": "friedhof-schmiden-urnenwand-1-b63ecd"
+ },
+ "gemeindliche-gebaeude-und-bauunterhaltung": {
+  "hash": "7f7bded4a0ce354f",
+  "short_en": "Aldersbach building repairs",
+  "status": "in_procedure",
+  "category": "village",
+  "place": null,
+  "short_de": "Gemeindegebäude Unterhaltung",
+  "picture": "rathaus-aldersbach-d19106"
+ },
+ "gemeindlicher-bauhof-neubau-und-ausstattung": {
+  "hash": "7bc52a675a9a5c32",
+  "short_en": "New works yard",
+  "status": "in_procedure",
+  "category": "community",
+  "place": {
+   "name": "Volksfestplatz",
+   "lat": 48.5881793,
+   "lon": 13.0846579
+  },
+  "short_de": "Neubau Gemeindebauhof",
+  "picture": null
+ },
+ "gewerbegebiet-uttigkofen-eggerting": {
+  "hash": "fd6697d95b8cbbd4",
+  "short_en": "Commercial zone Eggerting",
+  "status": "in_procedure",
+  "category": "business",
+  "place": {
+   "name": "Uttigkofen-Eggerting",
+   "lat": 48.57548561159165,
+   "lon": 13.021554174119423
+  },
+  "short_de": "Gewerbegebiet Eggerting",
+  "picture": null
+ },
+ "grundschule": {
+  "hash": "ab4704267db0f470",
+  "short_en": "Wolfgang-Marius-Grundschule",
+  "status": "in_procedure",
+  "category": "children",
+  "place": {
+   "name": "Wolfgang-Marius-Grundschule",
+   "lat": 48.5874362,
+   "lon": 13.0900529
+  },
+  "short_de": "Wolfgang-Marius-Grundschule",
+  "picture": null
+ },
+ "haushalt-und-jahresrechnung-der-gemeinde": {
+  "hash": "50c5831c57bf5b8e",
+  "short_en": "Municipal budget",
+  "status": "ongoing",
+  "category": "community",
+  "place": null,
+  "short_de": "Gemeindehaushalt und Rechnung",
+  "picture": "euro-m-nzgeld-und-portmonee-nahaufnahme-geld-kleingeld-m-nze-c1d667"
+ },
+ "homepage-und-heimat-info-app": {
+  "hash": "1eb54b91ffa92408",
+  "short_en": "Website and Heimat-Info app",
+  "status": "done",
+  "category": "community",
+  "place": null,
+  "short_de": "Homepage und Heimat Info App",
+  "picture": "smartphone-use-65b783"
+ },
+ "ile-foerderprogramme-klosterwinkel": {
+  "hash": "cf9fdca00a38d492",
+  "short_en": "ILE funding programmes",
+  "status": "ongoing",
+  "category": "community",
+  "place": null,
+  "short_de": "ILE Förderprogramme",
+  "picture": "train-mallmersdorf-untere-dorfstra-e-6-c70bde"
+ },
+ "kindergaerten-st-maria-und-st-michael": {
+  "hash": "ad1fda7d3f5d2f61",
+  "short_en": "Aldersbach kindergartens",
+  "status": "ongoing",
+  "category": "children",
+  "place": null,
+  "short_de": "Kindergärten St. Maria & Michael",
+  "picture": "ecole-maternelle-de-rangueil-vue-depuis-le-parc-du-cosec-de--bb3a83"
+ },
+ "klimaschutz-und-energieplanung": {
+  "hash": "6192f3a9d11e4f38",
+  "short_en": "Climate and energy",
+  "status": "ongoing",
+  "category": "energy",
+  "place": null,
+  "short_de": "Klimaschutz und Energieplanung",
+  "picture": "tesvolt-batteriespeicher-in-container-91a058"
+ },
+ "knorr-bremse-erweiterung-aldersbach-nord": {
+  "hash": "196f16dc35cccb2c",
+  "short_en": "Knorr-Bremse expansion",
+  "status": "under_construction",
+  "category": "business",
+  "place": {
+   "name": "Aldersbach Nord",
+   "lat": 48.5881793,
+   "lon": 13.0846579
+  },
+  "short_de": "Knorr Bremse Erweiterung Nord",
+  "picture": null
+ },
+ "kommunalwahl-2026-und-gemeinderat-2026-2032": {
+  "hash": "9c687576c0ef1460",
+  "short_en": "2026 local election",
+  "status": "done",
+  "category": "community",
+  "place": null,
+  "short_de": "Kommunalwahl 2026",
+  "picture": "wahlurne-3-rogi-d1ba59"
+ },
+ "kultur-tourismus-und-buechereien": {
+  "hash": "848b5ce283b53d47",
+  "short_en": "Culture and tourism",
+  "status": "ongoing",
+  "category": "safety_clubs",
+  "place": null,
+  "short_de": "Kultur Tourismus und Büchereien",
+  "picture": "klosterhof-aldersbach-34a6c0"
+ },
+ "ortsumfahrung-st-2109-egglham-aidenbach-aldersbach": {
+  "hash": "6f883ac474c2786a",
+  "short_en": "St 2109 bypass",
+  "status": "in_procedure",
+  "category": "traffic",
+  "place": null,
+  "short_de": "Ortsumfahrung St 2109",
+  "picture": "staatsstra-e-2306-83410a"
+ },
+ "photovoltaikpark-edelsbrunn-und-regionalwerke": {
+  "hash": "17d4946497bfc8e4",
+  "short_en": "Edelsbrunn solar park",
+  "status": "under_construction",
+  "category": "energy",
+  "place": {
+   "name": "Edelsbrunn",
+   "lat": 48.5843816,
+   "lon": 13.1017388
+  },
+  "short_de": "Photovoltaikpark Edelsbrunn",
+  "picture": null
+ },
+ "satzungen-und-verordnungen": {
+  "hash": "834111337a4b582a",
+  "short_en": "Parking, Sunday shops, roads",
+  "status": "done",
+  "category": "community",
+  "place": null,
+  "short_de": "Satzungen und Verordnungen",
+  "picture": "sitzungssaal-rathaus-j-terbog-87a8ca"
+ },
+ "seniorenwohnen-in-aldersbach": {
+  "hash": "05ffcb9aef4f9d14",
+  "short_en": "Senior housing",
+  "status": "in_procedure",
+  "category": "housing",
+  "place": {
+   "name": "Ortskern Aldersbach",
+   "lat": 48.5881793,
+   "lon": 13.0846579
+  },
+  "short_de": "Seniorenwohnen Aldersbach",
+  "picture": null
+ },
+ "sicherheitswacht-und-vandalismus": {
+  "hash": "f00a03d9ea428f4f",
+  "short_en": "Volunteer security watch",
+  "status": "in_procedure",
+  "category": "safety_clubs",
+  "place": null,
+  "short_de": "Sicherheitswacht",
+  "picture": "polizei-bayern-bmw-2er-gran-tourer-eda7aa"
+ },
+ "spielplatz-st-peter": {
+  "hash": "103ff00722391881",
+  "short_en": "St. Peter playground",
+  "status": "done",
+  "category": "children",
+  "place": {
+   "name": "Sankt Peter",
+   "lat": 48.5881793,
+   "lon": 13.0846579
+  },
+  "short_de": "Spielplatz St. Peter",
+  "picture": null
+ },
+ "staedtebaufoerderung-brauereiumfeld-und-zisterzienserstrasse": {
+  "hash": "ee8d9db6d4a1c8f5",
+  "short_en": "Urban development funding",
+  "status": "planned",
+  "category": "village",
+  "place": null,
+  "short_de": "Städtebauförderung",
+  "picture": "s-derstra-e-parkplatz-harrislee-14c432"
+ },
+ "strassen-wege-und-bruecken": {
+  "hash": "d6f0d63e2871ab5e",
+  "short_en": "Roads and bridges",
+  "status": "ongoing",
+  "category": "traffic",
+  "place": null,
+  "short_de": "Straßen, Wege und Brücken",
+  "picture": "strassenbaustelle-kieferndamm-sch-neiche-m-rz-2014-2-13a4aa"
+ },
+ "vergabeverfahren-fuer-freiflaechenphotovoltaikanlagen": {
+  "hash": "c90eb00a6491fde5",
+  "short_en": "Solar farm rules",
+  "status": "ongoing",
+  "category": "energy",
+  "place": null,
+  "short_de": "Vergabe Freiflächen PV",
+  "picture": "solarpark-h-gelsdorf-a35f87"
+ },
+ "wasser-und-abwassergebuehren-sowie-herstellungsbeitraege": {
+  "hash": "54217b22a34b3f61",
+  "short_en": "Water and wastewater charges",
+  "status": "done",
+  "category": "community",
+  "place": null,
+  "short_de": "Wasser und Abwassergebühren",
+  "picture": "kl-ranlage-fritzens-belebungsbecken-2a03bc"
+ },
+ "wasserversorgung-und-abwasserentsorgung": {
+  "hash": "d2c60e830832f010",
+  "short_en": "Water and wastewater",
+  "status": "ongoing",
+  "category": "water_nature",
+  "place": null,
+  "short_de": "Wasser und Abwasser",
+  "picture": "belebungsbecken-aeration-tank-12359229313-b71c80"
+ },
+ "zuschuesse-an-vereine-und-familien": {
+  "hash": "c9399026891de5b5",
+  "short_en": "Club and family grants",
+  "status": "ongoing",
+  "category": "community",
+  "place": null,
+  "short_de": "Vereins- und Familienzuschüsse",
+  "picture": "sitzungssaal-rathaus-j-terbog-87a8ca"
+ }
+}

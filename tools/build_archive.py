@@ -25,7 +25,9 @@ tools/vendor_leaflet.py and left untouched.
 """
 from __future__ import annotations
 
+import hashlib
 import json
+from urllib.parse import quote
 import re
 import shutil
 import sys
@@ -37,6 +39,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import wiki_pages  # noqa: E402
 import i18n  # noqa: E402  (tools/i18n.py, next to this script)
 from i18n import T, is_de, set_lang  # noqa: E402
 
@@ -48,7 +51,7 @@ HIGHLIGHTS = ROOT / "sources/highlights"
 
 LANGS = ("de", "en")
 # generated trees that are wiped before every build (never hand-edit these)
-GENERATED_DIRS = ["decisions", "meetings", "topics", "verlaeufe", "assets", "data", "en"]
+GENERATED_DIRS = ["decisions", "meetings", "topics", "verlaeufe", "wiki", "assets", "data", "en"]
 # outputs of the previous site layout, removed if still present
 LEGACY_FILES = ["style.css", "search.js", "map.js", "search-data.js", "map-data.js"]
 
@@ -100,14 +103,12 @@ def issue_label(issue: str) -> str:
 
 
 # Maintained by tools/update.py, merged over the hand-written tables in this file:
-#   docs       {doc id: {title, title_de, group, date, dossier}}
-#   dossiers   {slug: {status_note, intro, intro_de}}
+#   docs       {doc id: {title, title_de, group, date}}
 #   next_issue {"n": "1/2027", "date": "11.03.2027"} or null
 #   gaps       [{"date": meeting date, "tops": "03, 04"}]
 AUTO_PATH = ROOT / "data/auto.json"
 AUTO = json.loads(AUTO_PATH.read_text(encoding="utf-8")) if AUTO_PATH.exists() else {}
 i18n.DE.update({d["title"]: d["title_de"] for d in AUTO.get("docs", {}).values()})
-i18n.DE.update({d["intro"]: d["intro_de"] for d in AUTO.get("dossiers", {}).values() if d.get("intro")})
 
 
 # ---- small helpers -------------------------------------------------------------
@@ -371,8 +372,7 @@ def icon(name: str, cls: str = "icon") -> str:
 
 
 # ---- layout ------------------------------------------------------------------------
-NAV = [("meetings/index.html", "Meetings"), ("topics/index.html", "Topics"),
-       ("verlaeufe/index.html", "Dossiers"), ("decisions/index.html", "Decisions"),
+NAV = [("meetings/index.html", "Meetings"),
        ("documents.html", "Documents"), ("map.html", "Map"), ("about.html", "About")]
 SITE_NAME = "Ratsinfo-Archiv Aldersbach"
 CUR = ' aria-current="page"'
@@ -422,8 +422,8 @@ def render_footer(root: str, cov: dict) -> str:
 <p>{T("An independent citizen archive of the decisions of the Gemeinderat Aldersbach (Landkreis Passau), reconstructed from the municipal newsletter &quot;Aldersbacher Klosterkurier&quot; and documents from aldersbach.de. Not an official publication. English summaries; German source text always verbatim.")}</p>
 <p>{T("{items} agenda items from {meetings} meetings, {first} to {last} &middot; built {stamp}").format(items=cov['items'], meetings=cov['meetings'], first=cov['first'], last=cov['last'], stamp=STAMP)}</p></div>
 <div><h2>{T("Browse")}</h2><ul>
-<li><a href="{root}meetings/index.html">{T("Meetings")}</a></li><li><a href="{root}topics/index.html">{T("Topics")}</a></li>
-<li><a href="{root}verlaeufe/index.html">{T("Dossiers")}</a></li><li><a href="{root}decisions/index.html">{T("All decisions")}</a></li>
+<li><a href="{root}wiki/index.html">Wiki</a></li><li><a href="{root}meetings/index.html">{T("Meetings")}</a></li>
+<li><a href="{root}all-items.html">{T("All items on one page")}</a></li>
 <li><a href="{root}documents.html">{T("Documents")}</a></li></ul></div>
 <div><h2>{T("Reference")}</h2><ul>
 <li><a href="{root}search.html">{T("Search")}</a></li><li><a href="{root}glossary.html">{T("Glossary")}</a></li>
@@ -445,6 +445,12 @@ def render_crumbs(root: str, parts: list) -> str:
 COV: dict = {}
 
 
+def version(name: str) -> str:
+    """Short hash of a style or script file, so that browsers load it again after it changed."""
+    path = ARCHIVE / "data" / name if name == "map-data.js" else SITE_SRC / name
+    return hashlib.sha256(path.read_bytes()).hexdigest()[:10] if path.exists() else "0"
+
+
 def page(path: str, title: str, body: str, *, active: str = "", desc: str = "",
          crumbs: list | None = None, maps: bool = False, home: bool = False) -> None:
     """Write one page. `path` is relative to the language root (archive/ or archive/en/)."""
@@ -452,9 +458,10 @@ def page(path: str, title: str, body: str, *, active: str = "", desc: str = "",
     sroot = site(root)
     full_title = SITE_NAME if home else f"{title} - {SITE_NAME}"
     desc = desc or T("Searchable citizen archive of the decisions of the municipal council of Aldersbach.")
-    scripts = f'<script src="{sroot}assets/app.js" defer></script>'
+    scripts = f'<script src="{sroot}assets/app.js?v={version("app.js")}" defer></script>'
     if maps:
-        scripts += f'<script src="{sroot}data/map-data.js" defer></script><script src="{sroot}assets/map.js" defer></script>'
+        scripts += (f'<script src="{sroot}data/map-data.js?v={version("map-data.js")}" defer></script>'
+                    f'<script src="{sroot}assets/map.js?v={version("map.js")}" defer></script>')
     html = f"""<!doctype html>
 <html lang="{i18n.LANG}" data-lang="{i18n.LANG}" data-root="{root}" data-site="{sroot}">
 <head>
@@ -464,7 +471,7 @@ def page(path: str, title: str, body: str, *, active: str = "", desc: str = "",
 <meta name="description" content="{ui(desc)}">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="{sroot}assets/wappen-aldersbach.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{sroot}assets/style.css">
+<link rel="stylesheet" href="{sroot}assets/style.css?v={version("style.css")}">
 <script>try{{var t=localStorage.getItem("ba-theme");if(t)document.documentElement.setAttribute("data-theme",t)}}catch(e){{}}</script>
 {scripts}
 </head>
@@ -500,7 +507,7 @@ def en_gloss(text: str) -> str:
 
 def topic_chip(topic: str, root: str, n: int | None = None) -> str:
     cnt = f' <span class="n">{n}</span>' if n is not None else ""
-    return f'<a class="chip" href="{root}topics/{topic_slug(topic)}.html">{esc(topic)}{cnt}</a>'
+    return f'<a class="chip" href="{root}search.html?topic={quote(topic)}">{esc(topic)}{cnt}</a>'
 
 
 def amounts_of(it: dict) -> str:
@@ -571,125 +578,37 @@ def entry(it: dict, root: str, show_date: bool = False) -> str:
 </div></li>"""
 
 
-# ---- dossiers (Verläufe) --------------------------------------------------------
-TIMELINES = [
-    {
-        "slug": "bplan-schwaig-x",
-        "status": "open",
-        "status_note": "2. öffentliche Auslegung läuft (Bekanntmachung vom 20.10.2026); Wasserrechtsverfahren wird vorbereitet",
-        "title": T('Bebauungsplan "Schwaig X" (new residential area)'),
-        "intro": T("From the Aufstellungsbeschluss (resolution to draw up the plan, 20.04.2022) via preliminary draft, "
-                   "first public Auslegung (2025), Abwägung (weighing of objections) to the second Auslegung and the "
-                   "Satzung (statute) in autumn 2026. Traffic study and noise report accompany the process."),
-        "keywords": r"Schwaig\s?X|Abt-Zanker|Verkehrsuntersuchung",
-        "docs": [
-            ("bplan-schwaig-x-bekanntmachung-aufstellung-2024", "2024-11", T("Public notice: Aufstellungsbeschluss")),
-            ("bplan-schwaig-x-vorentwurf", "2024/2025", T("Preliminary draft (Vorentwurf)")),
-            ("bplan-schwaig-x-begruendung-2024", "2024-11", T("Begründung (rationale), 1st version")),
-            ("bplan-schwaig-x-starkregen-ergebnis", "2024-12", T("Heavy-rain analysis, results")),
-            ("bplan-schwaig-x-beschluss-1-auslegung-bplan", "2025-04", T("Council resolution: 1. Auslegung (B-Plan)")),
-            ("bplan-schwaig-x-beschluss-1-auslegung-fplan", "2025-04", T("Council resolution: 1. Auslegung (F-Plan)")),
-            ("bplan-schwaig-x-bekanntmachung-1-auslegung", "2025-04", T("Public notice: 1. Auslegung")),
-            ("bplan-schwaig-x-schallbericht-2025", "2025/2026", T("Noise report (Schalltechnischer Bericht)")),
-            ("bplan-schwaig-x-geotechnik-2022", "2022-11-24", T("Geotechnical report")),
-            ("bplan-schwaig-x-geotechnik-2026", "2026-09-01", T("Geotechnical report (update)")),
-            ("bplan-schwaig-x-umweltbericht", "2026-10", T("Umweltbericht (environmental report)")),
-            ("bplan-schwaig-x-beschluss-abwaegung", "2026-10", T("Council resolution: Abwägung")),
-            ("bplan-schwaig-x-beschluss-2-auslegung", "2026-10", T("Council resolution: 2. Auslegung")),
-            ("bplan-schwaig-x-bekanntmachung-2-auslegung", "2026-10", T("Public notice: 2. Auslegung")),
-            ("bplan-schwaig-x-satzung", "2026-10", T("Satzung (statute, final plan)")),
-            ("bplan-schwaig-x-lageplan", "2026-10", T("Site plan (Lageplan)")),
-            ("bplan-schwaig-x-verkehrsuntersuchung", "2026-10", T("Traffic study (Verkehrsuntersuchung)")),
-            ("bplan-schwaig-x-umweltinfos-aushang", "2026-09", T("Public notice: environmental information")),
-        ],
-    },
-    {
-        "slug": "so-energie-batteriespeicheranlage",
-        "status": "open",
-        "status_note": "Aufstellungsbeschluss gefasst (11.12.2025); öffentliche Auslegung und Festsetzung stehen aus",
-        "title": T('Vorhabenbezogener Bebauungsplan "SO Energie - Batteriespeicheranlage am Umspannwerk"'),
-        "intro": T("Grid-scale battery storage near the Pörndorf substation: Gestattungsvertrag (grid connection consent), "
-                   "Aufstellungsbeschluss with parallel F-Plan change (Deckblatt Nr. 40), early public participation."),
-        "keywords": r"SO\s?Energie|Batteriespeicher|Umspannwerk",
-        "docs": [
-            ("so-energie-batteriespeicher-bekanntmachung", "2025-10", T("Public notice: Aufstellungsbeschluss")),
-            ("so-energie-batteriespeicher-satzung", "2025-10", T("Draft plan (Satzung/plan document)")),
-        ],
-    },
-    {
-        "slug": "ge-uttigkofen-eggerting",
-        "status": "open",
-        "status_note": "Aufstellung beschlossen (12.11.2025); öffentliche Auslegung steht aus",
-        "title": T('Gewerbegebiet "Uttigkofen-Eggerting" (B-Plan GE)'),
-        "intro": T("Industrial/commercial area development between Uttigkofen and Eggerting (Flur-Nr. 1250, Gemarkung "
-                   "Haidenburg): Vorentwurf January 2025, Abwägung and Prüfung in November 2025."),
-        "keywords": r"Uttigkofen-Eggerting|GE\s+Uttigkofen|Gewerbegebiet\s+Uttigkofen",
-        "docs": [
-            ("bbp-uttigkofen-eggerting-vorentwurf", "2025-01-29", T("Vorentwurf (preliminary draft)")),
-            ("bbp-uttigkofen-eggerting-begruendung", "2025-02-10", T("Begründung, Vorabzug")),
-        ],
-    },
-    {
-        "slug": "ratsinfo-heimat-info",
-        "status": "open",
-        "status_note": "Session.Net beschlossen (29.07.2026); Ratsinformationssystem noch nicht online",
-        "title": T("From Klosterkurier to a council information system (Heimat-Info / Session.Net)"),
-        "intro": T("Aldersbach had no council information system (Ratsinformationssystem). In June 2026 the council "
-                   "introduced the Heimat-Info citizen app; on 29.07.2026 it decided to buy the AKDB add-on "
-                   '"Session.Net". Once it goes online, this archive can switch to official minutes.'),
-        "keywords": r"Heimat-Info|Session\.?\s?Net|AKDB|Ratsinformationssystem|Cosmema",
-        "docs": [],
-    },
-    {
-        "slug": "ortskern-staedtebaufoerderung",
-        "status": "open",
-        "status_note": "2. Bauabschnitt: Vorentwurf gebilligt (29.07.2026), Förderantrag bei der Regierung von Niederbayern läuft",
-        "title": T("Städtebauförderung Ortskern Aldersbach (urban development around Zisterzienserstraße)"),
-        "intro": T("Urban-renewal programme in the town centre: parking Brauerei (1st construction phase), then planning "
-                   "of the 2nd phase along Zisterzienserstraße."),
-        "keywords": r"Städtebauförde|Zisterzienserstra|Ortskern\s+Aldersbach|Brauerei mit Umfeld",
-        "docs": [
-            ("bek-aufstellungsbeschluss-2025", "2025-07", T("Public notice: Aufstellungsbeschluss (Ortskern)")),
-        ],
-    },
-    {
-        "slug": "wasser-abwasser",
-        "status": "open",
-        "status_note": "laufendes Aufgabengebiet: Pumpstationen, Gebührenmodelle, Kläranlage-Vereinbarung mit Aidenbach",
-        "title": T("Water, sewage and the new split sewage fee (getrennte Abwassergebühr)"),
-        "intro": T("Pump stations, sewage treatment plant agreement with Markt Aidenbach, and the introduction of the "
-                   "split sewage fee (GAG) including the informational brochure."),
-        "keywords": r"Kläranlage|Abwasser|Wasserversorgung|Wasserabgabe|Pumpstation|Entwässerung",
-        "docs": [
-            ("wasserabgabesatzung", "2026-04", T("Wasserabgabesatzung (water fee statute)")),
-            ("entwaesserungssatzung", "2026-04", T("Entwässerungssatzung (sewage statute)")),
-            ("beitrags-gebuehrensatzung", "2026-04", T("Beitrags- und Gebührensatzung")),
-            ("beitrags-gebuehrensatzung-entwaesserung-4", "2026-04", T("Beitrags- und Gebührensatzung zur Entwässerungssatzung")),
-            ("gag-broschuere", "2025-12", T("Brochure: getrennte Abwassergebühr (GAG)")),
-        ],
-    },
-    {
-        "slug": "glasfaser-breitband",
-        "status": "open",
-        "status_note": "Förderantrag nach Gigabit-Richtlinie gestellt; Auswahlverfahren des Netzbetreibers ausstehend",
-        "title": T("Glasfaser / Breitband (fibre-optic broadband expansion)"),
-        "intro": T("Fibre-optic rollout thread: a market exploration (15.04. to 13.06.2025) found no provider willing to "
-                   "build commercially, so the council had a federal Gigabit-Richtlinie funding application submitted "
-                   "and, conditional on approval, decided on a selection procedure for a network operator (30.07.2025). "
-                   "Several 2025 street-rehabilitation works were deferred where broadband ducts will be laid first "
-                   '(10.09.2025). In Walchsing, the 2022 Leonet network switches operator to "Unsere Grüne Glasfaser" '
-                   "(UGG) with a last free house connection until 30.06.2026 (21.05.2026). Open thread: the outcome of "
-                   "the funding application and operator selection had not been reported by 02.09.2026; the next update "
-                   "is expected in issue 4/2026 (10 December 2026)."),
-        "keywords": r"Glasfaser|Breitband|Gigabit|Leonet",
-        "docs": [],
-    },
-]
-
-for _tl in TIMELINES:
-    _tl.update(AUTO.get("dossiers", {}).get(_tl["slug"], {}))
-    _tl["docs"] += [(i, d["date"], d["title"]) for i, d in AUTO.get("docs", {}).items()
-                    if d.get("dossier") == _tl["slug"]]
+# ---- titles of documents (from the former hand-written dossiers) ----------------------
+DOC_LABELS = {
+    "bplan-schwaig-x-bekanntmachung-aufstellung-2024": T("Public notice: Aufstellungsbeschluss"),
+    "bplan-schwaig-x-vorentwurf": T("Preliminary draft (Vorentwurf)"),
+    "bplan-schwaig-x-begruendung-2024": T("Begründung (rationale), 1st version"),
+    "bplan-schwaig-x-starkregen-ergebnis": T("Heavy-rain analysis, results"),
+    "bplan-schwaig-x-beschluss-1-auslegung-bplan": T("Council resolution: 1. Auslegung (B-Plan)"),
+    "bplan-schwaig-x-beschluss-1-auslegung-fplan": T("Council resolution: 1. Auslegung (F-Plan)"),
+    "bplan-schwaig-x-bekanntmachung-1-auslegung": T("Public notice: 1. Auslegung"),
+    "bplan-schwaig-x-schallbericht-2025": T("Noise report (Schalltechnischer Bericht)"),
+    "bplan-schwaig-x-geotechnik-2022": T("Geotechnical report"),
+    "bplan-schwaig-x-geotechnik-2026": T("Geotechnical report (update)"),
+    "bplan-schwaig-x-umweltbericht": T("Umweltbericht (environmental report)"),
+    "bplan-schwaig-x-beschluss-abwaegung": T("Council resolution: Abwägung"),
+    "bplan-schwaig-x-beschluss-2-auslegung": T("Council resolution: 2. Auslegung"),
+    "bplan-schwaig-x-bekanntmachung-2-auslegung": T("Public notice: 2. Auslegung"),
+    "bplan-schwaig-x-satzung": T("Satzung (statute, final plan)"),
+    "bplan-schwaig-x-lageplan": T("Site plan (Lageplan)"),
+    "bplan-schwaig-x-verkehrsuntersuchung": T("Traffic study (Verkehrsuntersuchung)"),
+    "bplan-schwaig-x-umweltinfos-aushang": T("Public notice: environmental information"),
+    "so-energie-batteriespeicher-bekanntmachung": T("Public notice: Aufstellungsbeschluss"),
+    "so-energie-batteriespeicher-satzung": T("Draft plan (Satzung/plan document)"),
+    "bbp-uttigkofen-eggerting-vorentwurf": T("Vorentwurf (preliminary draft)"),
+    "bbp-uttigkofen-eggerting-begruendung": T("Begründung, Vorabzug"),
+    "bek-aufstellungsbeschluss-2025": T("Public notice: Aufstellungsbeschluss (Ortskern)"),
+    "wasserabgabesatzung": T("Wasserabgabesatzung (water fee statute)"),
+    "entwaesserungssatzung": T("Entwässerungssatzung (sewage statute)"),
+    "beitrags-gebuehrensatzung": T("Beitrags- und Gebührensatzung"),
+    "beitrags-gebuehrensatzung-entwaesserung-4": T("Beitrags- und Gebührensatzung zur Entwässerungssatzung"),
+    "gag-broschuere": T("Brochure: getrennte Abwassergebühr (GAG)"),
+}
 
 # ---- documents library -------------------------------------------------------------
 DOC_TITLES = {
@@ -746,9 +665,9 @@ def doc_group(doc_id: str) -> str:
     return "other"
 
 
-def doc_title(doc_id: str, roles: dict) -> str:
-    if doc_id in roles:
-        return T(roles[doc_id][1])
+def doc_title(doc_id: str, labels: dict = DOC_LABELS) -> str:
+    if doc_id in labels:
+        return labels[doc_id]
     if doc_id in DOC_TITLES:
         return T(DOC_TITLES[doc_id])
     m = re.match(r"niederschrift-auszug-(\d+)", doc_id)
@@ -812,16 +731,15 @@ def build_lang(lang: str, items: list, docs: list, *, first: bool = False):
         meetings[d].sort(key=lambda o: o["_tk"])
     items_by_id = {it["id"]: it for it in items}
 
-    def matches(tl):
-        kw = re.compile(tl["keywords"], re.I)
-        return [it for it in items if kw.search(it["source_text_display"] + " " + it["subject"] + " " + it["decision"])]
-
-    dossier_items = {tl["slug"]: matches(tl) for tl in TIMELINES}
-    dossier_for: dict = {}
-    for tl in TIMELINES:
-        for it in dossier_items[tl["slug"]]:
-            dossier_for.setdefault(it["id"], []).append(tl)
-    doc_roles = {doc_id: (tl, role) for tl in TIMELINES for doc_id, _, role in tl["docs"]}
+    articles = wiki_pages.load(sys.modules[__name__], lang)
+    NAV[:] = [n for n in NAV if n[0] != "wiki/index.html"]
+    if articles:
+        NAV.insert(0, ("wiki/index.html", "Wiki"))
+    wiki_for: dict = {}
+    for a in articles:
+        for ref in a["items"]:
+            wiki_for.setdefault(ref, []).append(a)
+    wiki_for_doc = {doc: a for a in articles for doc in a.get("documents", [])}
 
     COV.update(items=len(items), meetings=len(meetings), docs=len(docs),
                first=sorted_dates[0], last=sorted_dates[-1])
@@ -931,9 +849,8 @@ def build_lang(lang: str, items: list, docs: list, *, first: bool = False):
                 f'<span class="k">{"TOP " + esc(o["top"]) if current else esc(o["meeting_date"])}</span>'
                 f'<span>{heading(o, 120)}</span></a></li>' for o in lst) + "</ul>"
 
-        dossiers = dossier_for.get(it["id"], [])
-        dossier_html = ("".join(f'<p style="margin:.2rem 0"><a href="../verlaeufe/{d["slug"]}.html">{esc(T(d["title"]))}</a></p>'
-                                for d in dossiers) if dossiers else f'<p class="none">{T("None.")}</p>')
+        wiki_links = "".join(f'<p style="margin:.2rem 0"><a href="../wiki/{a["slug"]}.html">{esc(a["title"])}</a></p>'
+                             for a in wiki_for.get(it["id"].split("#", 1)[1], []))
         pager = f'<nav class="pager" aria-label="{T("Agenda")}">'
         if prev_it:
             pager += (f'<a class="prev" href="{decision_slug(prev_it)}.html"><small>{T("Previous item, TOP {n}").format(n=esc(prev_it["top"]))}</small>'
@@ -975,34 +892,13 @@ def build_lang(lang: str, items: list, docs: list, *, first: bool = False):
 <aside class="side" aria-label="{T("Context")}">
 <div class="card"><h2>{T("Same meeting, {date}").format(date=esc(date))}</h2>{mini(siblings, it["id"])}</div>
 <div class="card"><h2>{T("Same places")}</h2>{mini(rel)}</div>
-<div class="card"><h2>{T("Dossiers")}</h2>{dossier_html}</div>
+{f'<div class="card"><h2>{T("Explained in the wiki")}</h2>{wiki_links}</div>' if wiki_links else ""}
 </aside>
 </div>"""
         page(f"decisions/{decision_slug(it)}.html", f"TOP {it['top']}, {date}: {title_text(it, 70)}", body,
-             active="decisions/index.html", desc=desc_text(it), maps=bool(locs),
+             active="meetings/index.html", desc=desc_text(it), maps=bool(locs),
              crumbs=[("meetings/index.html", T("Meetings")), (f"meetings/{meeting_file(date)}", T("Meeting {date}").format(date=date)),
                      (None, f"TOP {it['top']}")])
-
-    # ---- decisions index -------------------------------------------------------------
-    parts = []
-    for y in sorted({d[-4:] for d in sorted_dates}, reverse=True):
-        parts.append(f'<h2 class="year-h">{y}</h2>')
-        for d in [d for d in reversed(sorted_dates) if d.endswith(y)]:
-            its = meetings[d]
-            parts.append(f'<div class="group-h"><h3>{esc(long_date(d))}</h3>'
-                         f'<a href="../meetings/{meeting_file(d)}">{T("Meeting page")}</a></div>'
-                         f'<ol class="list">{"".join(row_link(it, "../") for it in its)}</ol>')
-    kinds_used = {}
-    for it in items:
-        kinds_used[it["_kind"]] = kinds_used.get(it["_kind"], 0) + 1
-    legend = " ".join(f'{badge(k, "../")} <span class="muted small">{kinds_used[k]}</span>'
-                      for k in KIND_DISPLAY_ORDER if k in kinds_used)
-    page("decisions/index.html", T("All decisions"), f"""<p class="eyebrow">{T("Decisions")}</p>
-<h1>{T("All {n} agenda items").format(n=len(items))}</h1>
-<p class="lead">{T("One permalink per agenda item, newest first. Each badge is derived from the vote phrase printed in the source, never guessed.")}</p>
-<p class="btn-row" style="margin:1rem 0 .5rem">{legend}</p>
-<p class="meta">{T("Looking for something specific?")} <a href="../search.html">{T("Search with filters")}</a>.</p>
-{"".join(parts)}""", active="decisions/index.html")
 
     # ---- meeting pages -------------------------------------------------------------
     for i0, date in enumerate(sorted_dates):
@@ -1042,116 +938,67 @@ def build_lang(lang: str, items: list, docs: list, *, first: bool = False):
              desc=T("{n} agenda items of the Aldersbach council meeting on {date}.").format(n=len(its), date=date), maps=bool(pg_ids),
              crumbs=[("meetings/index.html", T("Meetings")), (None, date)])
 
+    # ---- meetings overview: one row per meeting, newest first --------------------------
+    cards_path = ROOT / "data/wiki/cards.json"
+    wcards = json.loads(cards_path.read_text(encoding="utf-8")) if cards_path.exists() else {}
+    years = sorted({d[-4:] for d in sorted_dates}, reverse=True)
+    weight = {"decide": 0, "approve": 0, "reject": 0, "defer": 1, "note": 2, "none": 3}
     parts = []
-    for y in sorted({d[-4:] for d in sorted_dates}, reverse=True):
-        cards = []
+    for y in years:
+        rows = []
         for d in [d for d in reversed(sorted_dates) if d.endswith(y)]:
             its = meetings[d]
-            tops: dict = {}
+            yy, mm, dd = date_key(d)
+            month = (MONTHS_DE if is_de() else MONTHS)[mm - 1][:3]
+            # the decisions first, in agenda order; notes and reports after them
+            shown = sorted(its, key=lambda it: (weight.get(KINDS[it["_kind"]][2], 3), it["_tk"]))[:3]
+            lis = "".join(f'<li><a href="../{decision_path(it)}"><span class="top-no">TOP {esc(it["top"])}</span>'
+                          f'<span class="t">{heading(it, 110)}</span></a></li>' for it in shown)
+            subjects = {}
             for it in its:
-                tops[it["topic"]] = tops.get(it["topic"], 0) + 1
-            top3 = ", ".join(t for t, _ in sorted(tops.items(), key=lambda kv: -kv[1])[:3])
-            decided = sum(1 for it in its if KINDS[it["_kind"]][2] in ("decide", "approve", "reject"))
-            cards.append(f'<a class="card" href="{meeting_file(d)}"><div class="card-top"><span>{weekday_name(d)}</span></div>'
-                         f'<h3 style="font-size:1.35rem">{esc(d)}</h3>'
-                         f'<p>{T("{n} agenda items, {decided} with a stated decision").format(n=len(its), decided=decided)}</p>'
-                         f'<p class="card-foot">{esc(top3)}</p></a>')
-        parts.append(f'<h2 class="year-h">{y}</h2><div class="grid">{"".join(cards)}</div>')
+                for a in wiki_for.get(it["id"].split("#", 1)[1], []):
+                    subjects[a["slug"]] = wcards.get(a["slug"], {}).get(f"short_{i18n.LANG}") or a["title"]
+            wiki = "".join(f'<a class="chip{" extra" if n >= 4 else ""}" href="../wiki/{slug}.html">{esc(name)}</a>'
+                           for n, (slug, name) in enumerate(subjects.items()))
+            if len(subjects) > 4:  # on phones only the first four, the rest is a tap away on the meeting page
+                wiki += f'<a class="chip more-n" href="{meeting_file(d)}">+{len(subjects) - 4}</a>'
+            rest = len(its) - len(shown)
+            rows.append(f'<li class="mt-row"><a class="mt-date" href="{meeting_file(d)}" aria-label="{esc(long_date(d))}">'
+                        f'<span class="d">{dd}</span><span class="m">{esc(month)}</span><span class="w">{esc(weekday_name(d)[:2])}</span></a>'
+                        f'<div class="mt-body"><h3><a href="{meeting_file(d)}">{esc(long_date(d))}</a></h3>'
+                        f'<p class="meta">{plural(len(its), T("agenda item"), T("agenda items"))} &middot; '
+                        f'{esc(", ".join(dict.fromkeys(issue_label(it["issue"]) for it in its)))}</p>'
+                        f'<ol class="mt-items">{lis}</ol>'
+                        + (f'<a class="mt-more" href="{meeting_file(d)}">{T("All {n} items").format(n=len(its))} &rarr;</a>' if rest else "")
+                        + (f'<div class="mt-wiki"><span class="meta">{T("In the wiki")}:</span> {wiki}</div>' if wiki else "")
+                        + "</div></li>")
+        parts.append(f'<section class="mt-year" id="y{y}" aria-labelledby="h{y}"><h2 class="year-h" id="h{y}">{y}</h2>'
+                     f'<ol class="mt-list">{"".join(rows)}</ol></section>')
+    jump = "".join(f'<a class="chip" href="#y{y}">{y} <span class="n">{sum(d.endswith(y) for d in sorted_dates)}</span></a>' for y in years)
     page("meetings/index.html", T("Meetings"), f"""<p class="eyebrow">{T("Meetings")}</p>
 <h1>{T("Council meetings")}</h1>
 <p class="lead">{T("{n} meetings from {first} to {last}, as reported in the Klosterkurier. Each meeting page lists every agenda item with the verbatim German text.").format(n=len(sorted_dates), first=sorted_dates[0], last=sorted_dates[-1])}</p>
+<nav class="mt-jump" aria-label="{T("Years")}">{jump}</nav>
 {"".join(parts)}""", active="meetings/index.html")
-
-    # ---- topic pages ---------------------------------------------------------------
-    topic_cards = []
-    for topic in TOPIC_ORDER:
-        its = sorted([it for it in items if it["topic"] == topic], key=lambda it: (tuple(-x for x in it["_dk"]), it["_tk"]))
-        parts = []
-        for y in sorted({it["meeting_date"][-4:] for it in its}, reverse=True):
-            parts.append(f'<h2 class="year-h">{y}</h2><ol class="list">'
-                         + "".join(row_link(it, "../") for it in its if it["meeting_date"].endswith(y)) + "</ol>")
-        lead = (T("{n} agenda items, newest first.").format(n=len(its)) if is_de()
-                else f'{esc(TOPIC_EN[topic])}. ' + T("{n} agenda items, newest first.").format(n=len(its)))
-        page(f"topics/{topic_slug(topic)}.html", topic, f"""<p class="eyebrow">{T("Topic")}</p>
-<h1>{esc(topic)}</h1>
-<p class="lead">{lead}</p>
-{"".join(parts) or f"<p>{T('No items.')}</p>"}""", active="topics/index.html",
-             crumbs=[("topics/index.html", T("Topics")), (None, topic)])
-        latest = its[0] if its else None
-        topic_cards.append(
-            f'<a class="card" href="{topic_slug(topic)}.html"><div class="card-top"><span>{plural(len(its), T("item"), T("items"))}</span></div>'
-            f'<h3>{esc(topic)}</h3>' + (f'<p>{esc(TOPIC_EN[topic])}</p>' if not is_de() else "")
-            + (f'<p class="card-foot clamp-3">{T("Latest ({date}): {subject}").format(date=esc(latest["meeting_date"]), subject=heading(latest, 120))}</p>' if latest else "")
-            + "</a>")
-    page("topics/index.html", T("Topics"), f"""<p class="eyebrow">{T("Topics")}</p>
-<h1>{T("Browse by topic")}</h1>
-<p class="lead">{T("Every agenda item carries one of ten topic tags.")}</p>
-<div class="grid">{"".join(topic_cards)}</div>""", active="topics/index.html")
-
-    # ---- dossiers ----------------------------------------------------------------
-    dossier_cards = []
-    for tl in TIMELINES:
-        root = "../"
-        matched = sorted(dossier_items[tl["slug"]], key=lambda it: (it["_dk"], it["_tk"]))
-        lis = "".join(
-            f'<li><span class="when">{esc(it["meeting_date"])} <span class="top-no">TOP {esc(it["top"])}</span>{badge(it["_kind"])}</span>'
-            f'<a class="what" href="../{decision_path(it)}">{heading(it, 160)}</a></li>' for it in matched)
-        dlis = []
-        for doc_id, dlabel, role in tl["docs"]:
-            d = doc_by_id.get(doc_id)
-            if not d:
-                print(f"WARNING: timeline '{tl['slug']}' references unknown document id '{doc_id}'")
-                continue
-            dlis.append(f'<li class="doc"><span class="when">{esc(dlabel)} &middot; {plural(d["pages_est"], T("page"), T("pages"))}</span>'
-                        f'<a class="what" href="{doc_href(d, root)}">{esc(T(role))}</a></li>')
-        status = tl.get("status", "open")
-        latest = matched[-1] if matched else None
-        tl_title, tl_intro = T(tl["title"]), T(tl["intro"])
-        body = f"""<p class="eyebrow">{T("Dossier")}</p>
-<h1>{esc(tl_title)}</h1>
-<div class="banner {status}"><span class="status {status}">{T("open" if status == "open" else "closed")}</span><p lang="de">{esc(tl.get('status_note', ''))}</p></div>
-<p class="lead">{esc(tl_intro)}</p>
-<div class="split" style="margin-top:2rem">
-<section><h2>{T("Council decisions over time ({n})").format(n=len(matched))}</h2>
-{f'<ol class="timeline">{lis}</ol>' if lis else f'<p class="muted">{T("No agenda items matched yet.")}</p>'}</section>
-<section><h2>{T("Documents ({n})").format(n=len(dlis))}</h2>
-{f'<ol class="timeline">{"".join(dlis)}</ol>' if dlis else f'<p class="muted">{T("No documents collected for this dossier.")}</p>'}</section>
-</div>"""
-        page(f"verlaeufe/{tl['slug']}.html", tl_title, body, active="verlaeufe/index.html", desc=tl_intro[:200],
-             crumbs=[("verlaeufe/index.html", T("Dossiers")), (None, tl_title[:48] + ("..." if len(tl_title) > 48 else ""))])
-        dossier_cards.append((tl, matched, len(dlis), latest))
-
-    def dossier_card(tl, matched, ndocs, latest, root):
-        st = tl.get("status", "open")
-        return (f'<a class="card" href="{root}verlaeufe/{tl["slug"]}.html"><div class="card-top"><span class="status {st}">{T("open" if st == "open" else "closed")}</span>'
-                f'<span>{T("{decisions}, {documents}").format(decisions=plural(len(matched), T("decision"), T("decisions")), documents=plural(ndocs, T("document"), T("documents")))}</span></div>'
-                f'<h3>{esc(T(tl["title"]))}</h3><p class="clamp-3" lang="de">{esc(tl.get("status_note", ""))}</p>'
-                + (f'<p class="card-foot">{T("Latest: {date}, TOP {top}").format(date=esc(latest["meeting_date"]), top=esc(latest["top"]))}</p>' if latest else "")
-                + "</a>")
-
-    page("verlaeufe/index.html", T("Dossiers"), f"""<p class="eyebrow">{T("Dossiers (Verläufe)")}</p>
-<h1>{T("Subjects that span several meetings")}</h1>
-<p class="lead">{T("Each dossier collects the council decisions and documents on one subject in chronological order, with its current status.")}</p>
-<div class="grid wide">{"".join(dossier_card(*c, "../") for c in dossier_cards)}</div>""", active="verlaeufe/index.html")
 
     # ---- documents -------------------------------------------------------------------
     groups = []
     for key, title in DOC_GROUPS:
         title = T(title)
-        ds = sorted([d for d in docs if doc_group(d["id"]) == key], key=lambda d: doc_title(d["id"], doc_roles).lower())
+        ds = sorted([d for d in docs if doc_group(d["id"]) == key], key=lambda d: doc_title(d["id"]).lower())
         if not ds:
             continue
         rows = []
         for d in ds:
-            t = doc_title(d["id"], doc_roles)
+            t = doc_title(d["id"])
             via = d.get("retrieved_via") or "live"
             via_txt = (T("aldersbach.de (live)") if via == "live" else
                        T("Wayback Machine snapshot {date}").format(date=f"{via.split(':')[-1][:4]}-{via.split(':')[-1][4:6]}-{via.split(':')[-1][6:8]}")
                        if via.startswith("wayback:") else via)
-            dossier = doc_roles.get(d["id"])
-            dossier_title = T(dossier[0]["title"]) if dossier else ""
-            dchip = (f'<a href="verlaeufe/{dossier[0]["slug"]}.html">{T("Dossier: {title}").format(title=esc(dossier_title[:44]))}'
-                     f'{"..." if len(dossier_title) > 44 else ""}</a>' if dossier else "")
+            article = wiki_for_doc.get(d["id"])
+            dossier_title = article["title"] if article else ""
+            dchip = (f'<a href="wiki/{article["slug"]}.html">{T("Wiki: {title}").format(title=esc(dossier_title[:44]))}'
+                     f'{"..." if len(dossier_title) > 44 else ""}</a>' if article else "")
             search_text = f'{t} {d["id"]} {title} {dossier_title}'
             rows.append(f'<li class="doc-row" data-doc="{esc(search_text)}">'
                         f'<a class="t" href="{doc_href(d, "")}">{esc(t)}</a>'
@@ -1197,6 +1044,9 @@ def build_lang(lang: str, items: list, docs: list, *, first: bool = False):
 </div>""", active="", desc=T("Full-text search across all council decisions."))
 
     # ---- glossary --------------------------------------------------------------------
+    kinds_used: dict = {}  # how many items carry each badge, for the glossary
+    for it in items:
+        kinds_used[it["_kind"]] = kinds_used.get(it["_kind"], 0) + 1
     kinds_html = "".join(
         f'<div id="{kind_anchor(k)}"><dt lang="de">{badge(k)}{en_gloss(v[1])}</dt>'
         f'<dd>{esc(T(KIND_GLOSS[k]))} <span class="muted">({T("{n} items").format(n=kinds_used.get(k, 0))})</span></dd></div>'
@@ -1264,17 +1114,17 @@ def build_lang(lang: str, items: list, docs: list, *, first: bool = False):
 <div class="bamap tall" data-map="all"><div class="bamap-note">{T("The map needs an internet connection for the background tiles.")}</div></div>""",
          active="map.html", maps=True, desc=T("Map of all places named in the council decisions."))
 
+    if articles:
+        for d in docs:
+            d["_title"] = doc_title(d["id"])
+        wiki_pages.render(sys.modules[__name__], articles, items, docs)
+
     # ---- home (deliberately short: search first, then what is new and what is open) ----
     root = ""
     last_d = sorted_dates[-1]
     latest_its = meetings[last_d]
-    open_threads = [c for c in dossier_cards if c[0].get("status") == "open"]
     examples = " ".join(f'<a class="chip" href="search.html?q={q}">{q}</a>' for q in ("Walchsing", "Glasfaser", "Schwaig X", "Kindergarten"))
-    threads = "".join(
-        f'<li><a class="thread-link" href="verlaeufe/{tl["slug"]}.html"><span class="subj">{esc(T(tl["title"]))}</span>'
-        f'<span class="meta">{plural(len(matched), T("decision"), T("decisions"))}'
-        + (f'{T(", latest {date}").format(date=esc(latest["meeting_date"]))}' if latest else "") + "</span></a></li>"
-        for tl, matched, _, latest in open_threads)
+    threads = wiki_pages.latest_list(sys.modules[__name__], articles, items, 5)  # what moved last in the council, from the wiki
     body = f"""<section class="hero">
 <h1>Gemeinderat Aldersbach</h1>
 <p class="lead">{T("Council meetings {first} to {last}, as reported in the Aldersbacher Klosterkurier.").format(first=sorted_dates[0], last=sorted_dates[-1])}</p>
@@ -1289,14 +1139,13 @@ def build_lang(lang: str, items: list, docs: list, *, first: bool = False):
 <ol class="list">{"".join(row_link(it, root) for it in latest_its[:5])}</ol>
 </section>
 <section>
-<div class="section-head"><h2>{T("Open threads")}</h2><a href="verlaeufe/index.html">{T("All dossiers")} &rarr;</a></div>
+<div class="section-head"><h2>{T("Latest in the council")}</h2><a href="wiki/index.html">{T("All subjects")} &rarr;</a></div>
 <ol class="list">{threads}</ol>
 </section>
 </div>"""
     page("index.html", T("Home"), body, home=True)
 
-    print(f"archive[{lang}] built: {len(meetings)} meetings, {len(TOPIC_ORDER)} topics, {len(TIMELINES)} dossiers, "
-          f"{len(docs)} docs, {len(items)} items")
+    print(f"archive[{lang}] built: {len(meetings)} meetings, {len(articles)} wiki articles, {len(docs)} docs, {len(items)} items")
 
 
 def build(copy_files: bool = True):

@@ -1,0 +1,12 @@
+# Python libraries the research agent can use inside the box (same set as the 2026-12-18 holdout test)
+numpy==2.4.6
+scipy==1.17.1
+opencv-python-headless==5.1.0.95
+scikit-image==0.26.0
+pymupdf==2.2
+shapely==2.2.0
+pyproj==3.7.2
+matplotlib==3.11.2
+pillow==13.0.0
+requests==2.34.2
+pyyaml==6.0.5

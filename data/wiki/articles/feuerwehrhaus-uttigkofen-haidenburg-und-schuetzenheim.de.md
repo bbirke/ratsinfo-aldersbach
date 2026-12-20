@@ -1,0 +1,27 @@
+# Neues Feuerwehrhaus und Schützenheim für Uttigkofen und Haidenburg
+
+Die Feuerwehr Uttigkofen-Haidenburg braucht ein neues Feuerwehrhaus und die Feuerschützengesellschaft Haidenburg benötigt ein neues Schützenheim. Aldersbach verfolgt beide Projekte mit getrennten Bauherren: die Gemeinde für das Feuerwehrhaus, der Verein für sein eigenes Heim. Im Dezember 2026 gab es für das Feuerwehrhaus noch keinen endgültigen Standort. Das geplante Haus des Vereins in Häusling liegt im Geltungsbereich eines Bebauungsplans, in dem die Entwässerung ungeklärt ist. [19.02.2025#TOP02; 2025-01:3; 2026-04:28; 29.07.2026#TOP11]
+
+## Zwei Projekte, zwei Bauherren
+
+Die Feuerwehr Uttigkofen-Haidenburg ging Ende 2022 aus Uttigkofen und Haidenburg hervor und benötigt ein neues Gerätehaus. Der Schützenverein sucht ein neues Heim. Im Februar 2025 beauftragte der Gemeinderat eine Machbarkeitsstudie. Dabei sollte geprüft werden, wo beide nachhaltig untergebracht werden könnten, auch durch eine gemeinsame Lösung. Die Gemeinde betonte, dass ein gemeinsames Gebäude kein Dorfgemeinschaftshaus sein würde. Das Feuerwehrhaus würde von Aldersbach gebaut, das Schützenhaus vom Verein. Diese Unterscheidung sei wichtig für Zuschüsse und die Kostenverteilung. [19.02.2025#TOP02; 2025-01:3; 2025-02:9]
+
+## Von gemeinsamen Optionen zu getrennten Projekten
+
+Die Studie ergab zehn Varianten, von einem gemeinsamen Gebäude bis zum Umbau alter Feuerwehrhäuser. Im Mai 2025 wählte der Gemeinderat die Option, die er als am nachhaltigsten und wirtschaftlichsten ansah: ein separates neues Feuerwehrhaus in Uttigkofen und der Umbau des alten Feuerwehrhauses in Haidenburg zum Schützenheim. Die Studie schätzte die Kosten für das neue Feuerwehrhaus auf rund 1,8 Millionen Euro. Der Bürgermeister sollte Grundstücksverhandlungen führen. Bei Erfolg sollte eine Bauvoranfrage folgen. Das alte Feuerwehrhaus in Haidenburg sollte ebenfalls dem Verein angeboten werden. Ein Vorschlag, weitere Vereine aus beiden Dörfern in eine größere gemeinsame Lösung einzubeziehen, setzte sich nicht durch. [19.05.2025#TOP08; 2025-02:9]
+
+## Feuerwehrhaus: erster Standort scheitert, zweiter abgelehnt
+
+Um das Baurecht zu sichern, beschloss der Gemeinderat im Juli 2025, Bauvoranfragen für zwei mögliche Grundstücke beim Landratsamt Passau einzureichen. Die Fachbehörden waren eingebunden. Bis Dezember 2025 waren die Anträge noch offen. Das Landratsamt hatte die Aussicht auf eine Bebaubarkeit gegeben, aber das Staatliche Bauamt forderte eine Linksabbiegespur für die Verkehrssicherheit und den Verkehrsfluss. Die Gemeinde schätzte die Kosten auf 600.000 bis 1 Million Euro. Sie bezeichnete das Projekt auf diesen Grundstücken als mehr als fragwürdig und begann, nach anderen Grundstücken zu suchen. [30.07.2025#TOP7; 2025-04:26]
+
+Ein neuer Standort wurde verfolgt. Im April 2026 stimmte der Gemeinderat einem Antrag auf Vorbescheid für das neue Feuerwehrhaus der Gemeinde in Uttigkofen zu. Der Newsletter vom Dezember 2026 berichtet, dass die Behörden diesen Standort positiv bewerteten. Die Feuerwehrleute sagten jedoch, dass er nicht ihren Vorstellungen entsprach, weshalb er verworfen wurde. Die Gemeinde prüft nun, ob der bestehende Standort des Feuerwehrhauses neu bebaut oder umfassend renoviert werden kann. Dieser Standort liegt im festgesetzten Überschwemmungsgebiet des Sulzbachs. Die Gemeinde sagt, dass die Förderung gefährdet sei. Gespräche mit der Regierung von Niederbayern laufen, da eine Renovierung oder ein Neubau dort explizit begründet werden muss, um Fördermittel zu erhalten. [29.04.2026#TOP09-10; 2026-04:27; 2026-04:28]
+
+## Schützenheim und der Plan Haidenburg/Häusling
+
+Das Projekt des Vereins schritt separat voran. Im November 2025 genehmigte der Gemeinderat den Antrag auf Vorbescheid des Vereins für ein neues Schützenheim in Haidenburg und erteilte seine Zustimmung. Im Juli 2026 beschloss der Gemeinderat, einen Bebauungs- und Grünordnungsplan für Haidenburg/Häusling aufzustellen. Das etwa 20.110 Quadratmeter große Gebiet soll ein Allgemeines Wohngebiet und ein Sondergebiet für ein Schützenheim enthalten. Der Verein hatte seine Bauvoranfrage bereits beim Landratsamt Passau eingereicht. [12.11.2025#TOP11; 29.07.2026#TOP11]
+
+Die Entwässerung ist der Knackpunkt. Die Gemeinde sagt, dass das geplante Wohngebiet ein Regenrückhaltebecken benötigt, aber die Verhandlungen zum Kauf des Grundstücks scheiterten. Sie arbeitet mit einem Ingenieurbüro an Alternativen für die Oberflächenentwässerung. Für das Grundstück des Vereins berichtet der Newsletter von einem wasserrechtlichen Verfahren für Häusling und erforderlichen Rückhaltebecken. Ein Versickerungsversuch des Vereins war nur mäßig erfolgreich. Gemeinde und Verein suchen gemeinsam mit Ingenieuren und der Genehmigungsbehörde nach einer Lösung. [2025-04:25; 29.07.2026#TOP11; 2026-04:27]
+
+## Was noch offen ist
+
+Für keines der Gebäude wurde ein Baubeginn bekannt gegeben. Beim Feuerwehrhaus prüft die Gemeinde noch den bestehenden Standort. Die Gemeinde hat nicht gesagt, ob ein Neubau oder eine Generalsanierung möglich ist. Beim Schützenheim müssen der Bebauungsplan und die Entwässerungslösung geklärt werden. Der Gemeinderat soll weitere Planungen sehen, sobald konkrete Entwürfe vorliegen. Das geplante Wohngebiet in Haidenburg hängt von derselben Entwässerungsfrage ab. Die Gemeinde sagte im Dezember 2025, dass sie ohne das Grundstück für das Rückhaltebecken mit der Planung nicht fortfahren könne. [2026-04:28; 29.07.2026#TOP11; 2025-04:25]
