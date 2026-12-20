@@ -1,0 +1,19 @@
+# A commercial zone on the old sawmill site at Uttigkofen-Eggerting
+
+Aldersbach is preparing a development plan (Bebauungsplan) for a commercial area (Gewerbegebiet) on about 11,884 square metres of the former sawmill site at Uttigkofen-Eggerting. The plan is meant to secure the site's existing commercial use and allow its orderly further development. The council began the plan and a parallel amendment of the land-use plan (Flächennutzungsplan) in January 2025; in November 2025 it approved revised drafts and commissioned the public display and consultation. The plan is still a draft, not a binding set of building rights. [29.01.2025#TOP09-10; 12.11.2025#TOP06; 12.11.2025#TOP07; doc:bbp-uttigkofen-eggerting-begruendung]
+
+## What the plan covers
+
+The planning area is part of a plot in the Haidenburg district, between the Staatsstraße St 2108 and the Sulzbach stream, and covers 11,884 square metres. The wider property is used by a wood-processing business. Inside the planning area are workshop and storage buildings, with a manager's house and offices at the northern end; the saw and planing works and a hydroelectric plant stand along the Sulzbach outside the boundary. The current land-use plan shows the area mainly as general green space, with its northeast edge in a golf special area (Sondergebiet Golf). The parallel amendment sheet No. 37 (Deckblatt Nr. 37) would designate it as a commercial area with a green edge. The development plan would allow commercial uses and, as an exception, homes for supervisory and standby staff and for owners or managers if they are tied to the business and subordinate to it. [doc:bbp-uttigkofen-eggerting-vorentwurf; doc:bbp-uttigkofen-eggerting-begruendung; 12.11.2025#TOP07]
+
+## How the plan developed
+
+The site has been used commercially since around 1900, and a sawmill and planing works has stood there since the pre-war years. The municipality says this long commercial use is why the plan does not need a separate demonstration of demand. In January 2025 the landowner sought building rights for future commercial use on a large part of the plot, and the council launched the development plan and the parallel land-use amendment. In November 2025 no residents had raised objections. Specialist bodies raised concerns and suggestions; the council weighed them, agreed changes and additions, and approved new drafts for both plans. It then commissioned the public display and the involvement of public bodies and other stakeholders. [doc:bbp-uttigkofen-eggerting-begruendung; 29.01.2025#TOP09-10; 12.11.2025#TOP06; 12.11.2025#TOP07]
+
+## What residents may notice
+
+The plan keeps the existing access from the Staatsstraße St 2108 and does not propose new entrances; traffic inside the area would use private roads. It allows buildings up to two storeys and a wall height of 8 metres, and permits building lengths over 50 metres in an otherwise open building style. The design rules require green areas and planting, limit fences and lighting, and prohibit draining surface water from paved areas onto public roads and footpaths; local infiltration is preferred, though seepage or discharge into a sewer or watercourse is also allowed. The Sulzbach flood zone lies partly on the wider plot but outside the planning area, and the plan includes a warning about flood and heavy-rain risks. Part of the area lies over an archaeological monument (Bodendenkmal), the underground remains of the former noble seat at Eggerting, and finds must be reported. [doc:bbp-uttigkofen-eggerting-vorentwurf; doc:bbp-uttigkofen-eggerting-begruendung]
+
+## What happens next
+
+Public display of the revised drafts and consultation with public bodies and other stakeholders are the next formal steps. The council has not yet adopted either the development plan or the land-use amendment; final adoption would follow this consultation. No date for the display has been announced. [12.11.2025#TOP06; 12.11.2025#TOP07]

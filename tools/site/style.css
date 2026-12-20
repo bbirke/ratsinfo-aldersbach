@@ -487,3 +487,221 @@ dl.gloss dd { margin: .3rem 0 0; color: var(--ink-2); }
   a { color: inherit; text-decoration: none; }
   .prov a[href]::after { content: " (" attr(href) ")"; font-size: 8pt; color: #555; word-break: break-all; }
 }
+
+/* ---------- wiki articles ---------- */
+.wiki { max-width: 44rem; }
+.wiki p:not(.lead, .eyebrow, .meta) { line-height: 1.7; }
+.wiki h2 { margin-top: 2.2rem; }
+.wiki .cite { font-size: .7em; line-height: 0; margin-left: .15em; white-space: nowrap; }
+.wiki .cite a { display: inline-block; padding: .1em .25em; text-decoration: none; }
+.wiki .cite a:hover { text-decoration: underline; }
+.wiki-sources { margin-top: 3rem; padding-top: .5rem; border-top: 1px solid var(--line); font-size: .92rem; }
+.wiki-sources li { margin: .35rem 0; overflow-wrap: anywhere; }
+.wiki-sources li:target { background: var(--mark); border-radius: 4px; }
+
+.wiki .timeline { margin-top: 1rem; }
+.wiki-update { padding: .8rem 1rem; border-left: 4px solid var(--accent, #1d5c63); background: var(--surface-2); border-radius: 0 var(--radius) var(--radius) 0; }
+#research { scroll-margin-top: 7rem; }
+.wiki-research .findings li { margin: .6rem 0; }
+.wiki-research .external { font-size: .92rem; }
+.wiki-research .external li { margin: .35rem 0; overflow-wrap: anywhere; }
+.wiki-research .external li:target { background: var(--mark); border-radius: 4px; }
+.wiki-research .table-scroll { overflow-x: auto; margin: .6rem 0 1.4rem; }
+.wiki-research table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+.wiki-research th, .wiki-research td { text-align: left; vertical-align: top; padding: .5rem .7rem; border-bottom: 1px solid var(--line); min-width: 8rem; }
+.map-legend { list-style: none; padding: 0; margin: 1rem 0 1.5rem; }
+.map-legend li { margin: .8rem 0; }
+.map-legend p { margin: .2rem 0 0; }
+.map-legend label { cursor: pointer; }
+.map-legend .route-status { display: block; font-size: .85rem; color: var(--muted); margin-left: 1.6rem; }
+.map-legend .swatch { display: inline-block; width: 1.8rem; height: 4px; margin: 0 .5rem; vertical-align: middle; background: var(--c); }
+.map-legend .swatch.corridor, .map-legend .swatch.area { height: 12px; opacity: .45; }
+.wiki-related { list-style: none; padding: 0; }
+.wiki-related li { margin: .9rem 0; line-height: 1.5; }
+.wiki-related .cite { font-size: .7em; line-height: 0; margin-left: .15em; }
+.wiki-graph-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.wiki-graph { display: block; width: 100%; height: auto; }
+.wiki-graph line { stroke: var(--line-strong); stroke-width: 2; }
+.wiki-graph rect { fill: var(--surface); stroke: var(--accent); stroke-width: 1.5; }
+.wiki-graph .project rect { fill: var(--accent-soft); }
+.wiki-graph text { fill: var(--ink); font: 13px var(--sans); text-anchor: middle; }
+.wiki-graph a { cursor: pointer; text-decoration: none; }
+.wiki-graph a:hover rect, .wiki-graph a:focus-visible rect { stroke-width: 3; }
+.wiki-graph a:focus-visible { outline: none; }
+.wiki-graph .off { opacity: .18; }
+.wiki-graph line.on { stroke: var(--accent); stroke-width: 3; }
+.wiki-graph a.on rect { stroke-width: 3; }
+.wiki-graph-key { display: flex; gap: 1rem; font-size: .85rem; color: var(--muted); }
+.wiki-graph-key span::before { content: ""; display: inline-block; width: .9rem; height: .7rem; margin-right: .35rem; border: 1.5px solid var(--accent); border-radius: 3px; }
+.wiki-graph-key .project::before { background: var(--accent-soft); }
+
+/* ---------- wiki overview: cards, filters, map ---------- */
+.cat-housing { --c: #b5542f; } .cat-business { --c: #6a5acd; } .cat-energy { --c: #c48a00; }
+.cat-traffic { --c: #5b6573; } .cat-water_nature { --c: #2f7fb5; } .cat-children { --c: #c2477a; }
+.cat-village { --c: #7a5c3e; } .cat-community { --c: #1d5c63; } .cat-safety_clubs { --c: #c0392b; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .wiki-index [class*="cat-"] { --c-soft: color-mix(in srgb, var(--c) 30%, var(--surface)); } }
+.wiki-index [class*="cat-"] { --c-soft: color-mix(in srgb, var(--c) 14%, var(--surface)); }
+.wiki-index h2 { margin-top: 1.6rem; }
+.wnew { display: grid; gap: .9rem; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 900px) { .wnew { grid-template-columns: repeat(4, 1fr); } }
+.wgrid { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); }
+.wcard { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); overflow: hidden; color: var(--ink); text-decoration: none; transition: border-color .15s, transform .15s; }
+.wcard:hover { border-color: var(--accent); transform: translateY(-1px); color: var(--ink); }
+.wcard:hover h3 { color: var(--accent); }
+.wcard[hidden] { display: none; }
+.wbody { padding: .7rem .85rem .8rem; display: flex; flex-direction: column; gap: .3rem; flex: 1; }
+.wcard h3 { font-size: 1.05rem; margin: 0; }
+.wcard.big h3 { font-size: 1.25rem; }
+.wcard p { font-size: .88rem; color: var(--ink-2); margin: 0; }
+.wcat { font-size: .72rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--c); }
+.wmeta { display: flex; flex-wrap: wrap; gap: .4rem .6rem; align-items: center; margin-top: auto; padding-top: .3rem; font-size: .78rem; color: var(--muted); }
+.wstatus { font-size: .72rem; font-weight: 600; padding: .12rem .5rem; border-radius: 999px; white-space: nowrap; }
+.st-planned { color: #4a5a8a; background: #e6eaf5; } .st-in_procedure { color: #8a5a00; background: #fbf0d6; }
+.st-under_construction { color: #a0430a; background: #fde4d2; } .st-done { color: #1e6b3a; background: #dcf1e3; }
+.st-stopped { color: #7a3b3b; background: #f2e0e0; } .st-ongoing { color: #1d5c63; background: #e2eeef; }
+:root[data-theme="dark"] .wstatus { filter: brightness(.85) saturate(1.2); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .wstatus { filter: brightness(.85) saturate(1.2); } }
+.wthumb { position: relative; height: 92px; overflow: hidden; background: var(--c-soft); flex: none; }
+.wcard.big .wthumb { height: 140px; }
+.wthumb .pin { position: absolute; left: 50%; top: 50%; width: 30px; height: 30px; margin: -15px 0 0 -15px; border-radius: 50%;
+  background: var(--c); color: #fff; display: grid; place-items: center; box-shadow: 0 0 0 3px rgba(255,255,255,.85), 0 2px 6px rgba(0,0,0,.3); }
+.wthumb .pin svg { width: 17px; height: 17px; }
+.wthumb.noplace { display: grid; place-items: center; color: var(--c); }
+.wthumb.noplace svg { width: 40px; height: 40px; opacity: .8; }
+.wtools { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin-bottom: .7rem; }
+.wsearch { flex: 1 1 16rem; }
+.wsearch input { width: 100%; font: inherit; padding: .5rem .8rem; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--ink); }
+.wsearch input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.wview { display: inline-flex; gap: .3rem; }
+.wview .btn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.wchips { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1rem; }
+.wchip { display: inline-flex; align-items: center; gap: .35rem; font: inherit; font-size: .82rem; padding: .3rem .7rem; border-radius: 999px;
+  border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink-2); cursor: pointer; }
+.wchip svg { width: 15px; height: 15px; color: var(--c, var(--accent)); }
+.wchip .n { color: var(--muted); font-variant-numeric: tabular-nums; }
+.wchip[aria-pressed="true"] { background: var(--c, var(--accent)); border-color: var(--c, var(--accent)); color: #fff; }
+.wchip[aria-pressed="true"] svg, .wchip[aria-pressed="true"] .n { color: #fff; }
+.wnone { color: var(--muted); }
+.wiki-index .bamap { margin-bottom: 1rem; }
+.wpin { width: 26px; height: 26px; border-radius: 50%; background: var(--c); color: #fff; display: grid; place-items: center; box-shadow: 0 0 0 2px #fff, 0 1px 4px rgba(0,0,0,.35); }
+.wpin svg { width: 15px; height: 15px; }
+@media (max-width: 600px) {
+  .wnew { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 80%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .4rem; }
+  .wnew .wcard { scroll-snap-align: start; }
+  .wgrid { grid-template-columns: 1fr 1fr; gap: .55rem; }
+  .wgrid .wthumb { height: 64px; }
+  .wgrid .wthumb.noplace svg { width: 28px; height: 28px; }
+  .wgrid .wthumb .pin { width: 24px; height: 24px; margin: -12px 0 0 -12px; }
+  .wgrid .wthumb .pin svg { width: 14px; height: 14px; }
+  .wgrid .wbody { padding: .5rem .6rem .6rem; }
+  .wgrid .wcard h3 { font-size: .95rem; }
+  .wgrid .wcat { font-size: .64rem; }
+  .wgrid .wwhen { display: none; }
+  .wchips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: .3rem; }
+  .wchip { flex: none; }
+}
+.wthumb.photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.wthumb .credit { position: absolute; right: 0; bottom: 0; max-width: 100%; font-size: .6rem; line-height: 1.3; padding: .1rem .35rem;
+  background: rgba(0,0,0,.5); color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; border-top-left-radius: 4px; }
+.wcredits { list-style: none; padding: 0; display: grid; gap: .8rem; }
+.wcredits li { display: flex; gap: .8rem; align-items: center; font-size: .88rem; }
+.wcredits img { width: 120px; height: 72px; object-fit: cover; border-radius: 6px; flex: none; }
+.wthumb .symbol { position: absolute; left: 0; top: 0; font-size: .6rem; font-weight: 600; letter-spacing: .04em; padding: .12rem .4rem;
+  background: rgba(0,0,0,.5); color: #fff; border-bottom-right-radius: 4px; }
+.wthumb img.mapcut { width: 100%; height: 100%; object-fit: cover; display: block; }
+:root[data-theme="dark"] .wthumb img.mapcut { filter: brightness(.75) contrast(1.05); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .wthumb img.mapcut { filter: brightness(.75) contrast(1.05); } }
+.wnew-box { --g: #2e7d4f; background: color-mix(in srgb, var(--g) 9%, var(--bg)); border: 2px solid color-mix(in srgb, var(--g) 55%, transparent);
+  border-radius: calc(var(--radius) + 4px); padding: .9rem 1rem 1.1rem; margin-top: 1.4rem; }
+.wiki-index .wnew-box h2 { margin-top: 0; color: var(--g); display: flex; align-items: center; gap: .5rem; }
+.wiki-index .wnew-box h2::before { content: ""; width: .6rem; height: .6rem; border-radius: 50%; background: var(--g); flex: none; }
+:root[data-theme="dark"] .wnew-box { --g: #6fcf97; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .wnew-box { --g: #6fcf97; } }
+@media (max-width: 600px) { .wnew-box { padding: .7rem .6rem .8rem; } }
+
+/* ---------- wiki article: contents left, article centre, decisions right; one column on narrow screens ---------- */
+.wiki-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 2.5rem; }
+.wiki-layout > .wiki { max-width: 44rem; }
+.wl-left, .wl-right { display: none; font-size: .9rem; }
+.wiki-subtitle { font-size: 1.02rem; color: var(--muted); margin: -.3rem 0 1.2rem; line-height: 1.45; }
+.wiki-toc { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: .5rem .9rem; margin: 0 0 1.4rem; font-size: .92rem; }
+.wiki-toc summary { cursor: pointer; font-weight: 600; }
+.wiki-toc ol { margin: .4rem 0 .2rem; padding-left: 1.3rem; }
+.wiki-toc li { margin: .25rem 0; }
+.wiki-toc a { text-decoration: none; color: var(--ink-2); }
+.wiki-toc a:hover { color: var(--accent); }
+@media (min-width: 1240px) {
+  .wiki-layout { grid-template-columns: 14rem minmax(0, 44rem) 16rem; grid-template-areas: "left main right"; justify-content: center;
+    width: min(1400px, 100vw - 2 * var(--gutter)); margin-left: calc(50% - min(700px, 50vw - var(--gutter))); }
+  .wiki-layout > .wiki { grid-area: main; }
+  .wl-left { grid-area: left; display: block; } .wl-right { grid-area: right; display: block; }
+  .wl-toc-inline, .wl-inline { display: none; }
+  .wl-left > *, .wl-right > section { position: sticky; top: 5.5rem; max-height: calc(100vh - 7rem); overflow-y: auto; scrollbar-width: thin; }
+  .wl-left .wiki-toc { border: 0; background: none; padding: 0; margin-top: 3.2rem; }
+  .wl-left .wiki-toc summary { pointer-events: none; list-style: none; font-size: 1.05rem; font-family: var(--serif); margin-bottom: .6rem; }
+  .wl-left .wiki-toc summary::-webkit-details-marker { display: none; }
+  .wl-left .wiki-toc ol { list-style: none; padding: 0; border-left: 2px solid var(--line); }
+  .wl-left .wiki-toc li { margin: 0; }
+  .wl-left .wiki-toc a { display: block; padding: .3rem 0 .3rem .8rem; margin-left: -2px; border-left: 2px solid transparent; line-height: 1.35; }
+  .wl-left .wiki-toc a.on { border-left-color: var(--accent); color: var(--accent); font-weight: 600; }
+  .wl-right h2 { font-size: 1.05rem; margin: 3.2rem 0 .8rem; }
+  .wl-right .timeline > li { padding-bottom: .8rem; }
+  .wl-right .timeline .what { font-size: .86rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+}
+.timeline-more summary { cursor: pointer; color: var(--accent); font-size: .85rem; margin: 0 0 .8rem 1.4rem; }
+.wiki-connected .wiki-related { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: .2rem 1.2rem; }
+.wiki-connected .wiki-related li { margin: .4rem 0; }
+.wiki-connected .wiki-related details { font-size: .86rem; color: var(--ink-2); }
+.wiki-connected .wiki-related summary { cursor: pointer; color: var(--muted); font-size: .82rem; }
+.ego { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto .4rem; overflow: visible; }
+.ego line { stroke: var(--line-strong); stroke-width: 1.5; }
+.ego circle { fill: var(--surface); stroke: var(--accent); stroke-width: 2; }
+.ego circle.me { fill: var(--accent); }
+.ego text { fill: var(--ink-2); font: 11px var(--sans); }
+.ego text.me { fill: var(--ink); font-weight: 600; }
+.ego a:hover circle { fill: var(--accent-soft); stroke-width: 3; }
+.ego a:hover text { fill: var(--accent); }
+@media (min-width: 640px) { .wiki-connected { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 0 1.5rem; align-items: start; }
+  .wiki-connected h2, .wiki-connected > p { grid-column: 1 / -1; } }
+
+/* ---------- meetings overview: one row per meeting ---------- */
+.mt-jump { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1rem 0 .5rem; position: sticky; top: 64px; z-index: 5; padding: .4rem 0;
+  background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(6px); }
+.mt-year { scroll-margin-top: 7rem; }
+.mt-list { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); margin-left: 2.1rem; }
+.mt-row { position: relative; display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); gap: 1.1rem; padding: 0 0 1.6rem 0; margin-left: -2.15rem; }
+.mt-date { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 4.2rem; height: 4.6rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow);
+  text-decoration: none; color: var(--ink); line-height: 1.05; }
+.mt-date:hover { border-color: var(--accent); }
+.mt-date .d { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; }
+.mt-date .m { font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); font-weight: 700; }
+.mt-date .w { font-size: .7rem; color: var(--muted); }
+.mt-body { min-width: 0; padding-top: .15rem; }
+.mt-body h3 { font-size: 1.08rem; margin: 0; }
+.mt-body h3 a { color: var(--ink); text-decoration: none; }
+.mt-body h3 a:hover { color: var(--accent); }
+.mt-body > .meta { margin: .15rem 0 .5rem; font-size: .84rem; }
+.mt-items { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.mt-items li { border-bottom: 1px solid var(--line); }
+.mt-items a { display: flex; gap: .7rem; align-items: baseline; padding: .4rem 0; text-decoration: none; color: var(--ink-2); font-size: .93rem; }
+.mt-items a:hover .t { color: var(--accent); }
+.mt-items .t { min-width: 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.mt-items .top-no { flex: none; width: 3.6rem; }
+.mt-more { display: inline-block; margin-top: .4rem; font-size: .86rem; }
+.mt-wiki { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; margin-top: .55rem; }
+.mt-wiki .chip { text-decoration: none; }
+@media (max-width: 600px) {
+  .mt-list { margin-left: 1.6rem; }
+  .mt-row { grid-template-columns: 3.3rem minmax(0, 1fr); gap: .7rem; margin-left: -1.65rem; }
+  .mt-date { width: 3.3rem; height: 3.9rem; }
+  .mt-date .d { font-size: 1.3rem; }
+  .mt-items .top-no { width: 3.2rem; font-size: .74rem; }
+}
+.mt-wiki .more-n { display: none; }
+@media (max-width: 600px) {
+  .mt-jump { position: static; backdrop-filter: none; background: none; }
+  .mt-wiki .extra { display: none; }
+  .mt-wiki .more-n { display: inline-flex; }
+}

@@ -4,6 +4,8 @@
  * Every element with [data-map] becomes a Leaflet map once it scrolls into view:
  *   data-map="all"    all pins, clustered, filterable via <select id="map-topic">
  *   data-map="items"  only the pins of the item ids in data-items (JSON array)
+ *   data-map="research"  the shapes in data-shapes; checkboxes [data-feature] switch them
+ *   data-map="wiki"   one pin per wiki article (data-pins); follows the "wikifilter" event of app.js
  * Leaflet + markercluster are vendored (vendor/) and loaded on first use only.
  * Tiles: first reachable provider of basemap.de -> OSM-DE -> CARTO -> OSM.org.
  * Data: window.ARCHIVE_GEO from data/map-data.js (tools/build_archive.py). */
@@ -14,9 +16,9 @@
   var SITE = document.documentElement.getAttribute("data-site") || ROOT;
   var LANG = document.documentElement.getAttribute("data-lang") || "de";
   var STR = {
-    en: { open: "Open decision", pdf: "Source PDF",
+    en: { open: "Open decision", pdf: "Source PDF", article: "Open article",
           fail: "The map could not be loaded (offline, or the tile services are blocked). The place links on each decision still open OpenStreetMap." },
-    de: { open: "Beschluss öffnen", pdf: "Quell-PDF",
+    de: { open: "Beschluss öffnen", pdf: "Quell-PDF", article: "Artikel öffnen",
           fail: "Die Karte konnte nicht geladen werden (offline oder die Tile-Services sind blockiert). Die Ortslinks bei jedem Beschluss öffnen weiterhin OpenStreetMap." }
   }[LANG] || {};
   var PROVIDERS = [
@@ -175,10 +177,86 @@
     }).catch(function () { fail(host); });
   }
 
+  function mountResearch(host) {
+    var shapes = JSON.parse(host.getAttribute("data-shapes") || "[]");
+    loadLeaflet().then(pickProvider).then(function (provider) {
+      if (!provider) throw new Error("no tiles");
+      host.innerHTML = "";
+      var map = makeMap(host, provider), layers = {}, bands = [], all = [];
+      shapes.forEach(function (s) {
+        var group = L.layerGroup(), line = null;
+        if (s.kind === "area" && !(s.areas && s.areas.length)) line = L.polygon(s.points, { color: s.colour, weight: 2, fillOpacity: 0.2 });
+        else if (s.kind === "corridor") {
+          line = L.polyline(s.points, { color: s.colour, opacity: 0.35, lineCap: "butt" });
+          bands.push({ line: line, width: s.width || 200 });
+        } else if (s.kind === "line") line = L.polyline(s.points, { color: s.colour, weight: 4 });
+        if (line) group.addLayer(line.bindTooltip(esc(s.name), { sticky: true }));
+        if (s.labels || s.kind === "points" || (s.areas && s.areas.length)) s.points.forEach(function (p, i) {
+          var area = s.areas && s.areas[i];
+          if (area) {
+            group.addLayer(L.polygon(area.ring, { color: s.colour, weight: 2, fillOpacity: 0.3 }).bindTooltip(esc(s.labels[i]), { sticky: true }));
+            all = all.concat(area.ring);
+            if (!area.dot) return;
+          }
+          group.addLayer(L.circleMarker(p, { radius: 4, color: "#fff", weight: 1, fillColor: s.colour, fillOpacity: 1 })
+            .bindTooltip(esc(s.name) + (s.labels ? ": " + esc(s.labels[i]) : "")));
+        });
+        layers[s.id] = group.addTo(map);
+        all = all.concat(s.points);
+      });
+      // a corridor is as wide on the screen as on the ground
+      function widths() {
+        var metres = 40075016.686 * Math.cos(map.getCenter().lat * Math.PI / 180) / Math.pow(2, map.getZoom() + 8);
+        bands.forEach(function (b) { 
+          b.line.setStyle({ weight: Math.max(5, b.width / metres) });
+          if (map.hasLayer(b.line)) b.line.bringToBack();  // the exact lines stay on top
+        });
+      }
+      map.on("zoomend", widths);
+      map.fitBounds(L.latLngBounds(all), { padding: [24, 24], maxZoom: 16 });
+      widths();
+      Array.prototype.forEach.call(document.querySelectorAll("[data-feature]"), function (box) {
+        function apply() {
+          var g = layers[box.getAttribute("data-feature")];
+          if (g) { if (box.checked) g.addTo(map); else map.removeLayer(g); widths(); }
+        }
+        box.addEventListener("change", apply);
+        apply();
+      });
+    }).catch(function () { fail(host); });
+  }
+
+  function mountWiki(host) {
+    var pins = JSON.parse(host.getAttribute("data-pins") || "[]");
+    loadLeaflet().then(pickProvider).then(function (provider) {
+      if (!provider) throw new Error("no tiles");
+      host.innerHTML = "";
+      var map = makeMap(host, provider), marks = {}, pts = [];
+      pins.forEach(function (p) {
+        var chip = document.querySelector(".wchip.cat-" + p.cat + " svg");
+        var icon = L.divIcon({ className: "", iconSize: [26, 26], iconAnchor: [13, 13],
+          html: "<span class='wpin cat-" + esc(p.cat) + "'>" + (chip ? chip.outerHTML : "") + "</span>" });
+        marks[p.slug] = L.marker([p.lat, p.lon], { icon: icon, title: p.title })
+          .bindPopup("<div class='bamap-popup'><b>" + esc(p.title) + "</b>" + (p.status ? "<br>" + esc(p.status) : "") +
+                     "<br><a href='" + esc(p.slug) + ".html'>" + esc(STR.article) + "</a></div>").addTo(map);
+        pts.push([p.lat, p.lon]);
+      });
+      if (pts.length) map.fitBounds(L.latLngBounds(pts), { padding: [30, 30], maxZoom: 15 }); else map.setView(CENTER, 12);
+      function only(shown) {
+        Object.keys(marks).forEach(function (slug) {
+          if (shown.indexOf(slug) !== -1) marks[slug].addTo(map); else map.removeLayer(marks[slug]);
+        });
+      }
+      document.addEventListener("wikifilter", function (e) { only(e.detail); });
+      only(Array.prototype.map.call(document.querySelectorAll("[data-wgrid] .wcard:not([hidden])"), function (c) { return c.dataset.slug; }));
+    }).catch(function () { fail(host); });
+  }
+
   function mount(host) {
     if (host._mounted) return;
     host._mounted = true;
-    if (host.getAttribute("data-map") === "all") mountAll(host); else mountItems(host);
+    var kind = host.getAttribute("data-map");
+    if (kind === "all") mountAll(host); else if (kind === "research") mountResearch(host); else if (kind === "wiki") mountWiki(host); else mountItems(host);
   }
 
   function boot() {

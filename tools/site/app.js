@@ -407,8 +407,112 @@
     });
   }
 
+  /* ---------- wiki graph: select a subject to see only its connections ---------- */
+  function initWikiGraph() {
+    var box = $("[data-wiki-graph]");
+    if (!box) return;
+    var nodes = $all("[data-node]", box), links = $all("[data-a]", box), picked = $(".wiki-graph-picked", box);
+    function show(slug) {
+      var near = {};
+      near[slug] = true;
+      links.forEach(function (l) {
+        var on = !slug || l.dataset.a === slug || l.dataset.b === slug;
+        if (slug && on) { near[l.dataset.a] = near[l.dataset.b] = true; }
+        if (l.tagName === "LI") l.hidden = !on;
+        else { l.classList.toggle("off", !on); l.classList.toggle("on", !!slug && on); }
+      });
+      nodes.forEach(function (n) {
+        n.classList.toggle("off", !!slug && !near[n.dataset.node]);
+        n.classList.toggle("on", n.dataset.node === slug);
+      });
+      picked.hidden = !slug;
+      if (slug) {
+        var node = nodes.filter(function (n) { return n.dataset.node === slug; })[0], open = $("[data-open]", picked);
+        open.href = slug + ".html";
+        open.title = node.getAttribute("aria-label");
+      }
+    }
+    function fromHash() {
+      var slug = decodeURIComponent(location.hash.slice(1));
+      var node = nodes.filter(function (n) { return n.dataset.node === slug; })[0];
+      show(node ? slug : "");
+      if (node) node.scrollIntoView({ block: "center", inline: "center" });
+    }
+    nodes.forEach(function (n) {
+      n.addEventListener("click", function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault();
+        history.replaceState(null, "", "#" + n.dataset.node);
+        show(n.dataset.node);
+      });
+    });
+    $("[data-all]", picked).addEventListener("click", function () {
+      history.replaceState(null, "", location.pathname);
+      show("");
+    });
+    window.addEventListener("hashchange", fromHash);
+    fromHash();
+  }
+
+  /* ---------- wiki overview: category chips, search and list/map view ---------- */
+  function initWikiIndex() {
+    var box = $("[data-wiki-index]");
+    if (!box) return;
+    var cards = $all("[data-wgrid] .wcard", box), chips = $all(".wchip", box), input = $("[data-wsearch]", box);
+    var none = $(".wnone", box), map = $("[data-map='wiki']", box), grid = $("[data-wgrid]", box), cat = "";
+    function apply() {
+      var ts = foldS(input.value).split(/\s+/).filter(Boolean), shown = [];
+      cards.forEach(function (c) {
+        var words = c._words || (c._words = foldS(c.dataset.words));
+        var on = (!cat || c.dataset.cat === cat) && ts.every(function (t) { return words.indexOf(t) !== -1; });
+        c.hidden = !on;
+        if (on) shown.push(c.dataset.slug);
+      });
+      none.hidden = shown.length > 0;
+      document.dispatchEvent(new CustomEvent("wikifilter", { detail: shown }));
+    }
+    chips.forEach(function (b) {
+      b.addEventListener("click", function () {
+        cat = b.dataset.cat;
+        chips.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+        apply();
+      });
+    });
+    input.addEventListener("input", debounce(apply, 100));
+    $all("[data-wview]", box).forEach(function (b) {
+      b.addEventListener("click", function () {
+        var asMap = b.dataset.wview === "map";
+        $all("[data-wview]", box).forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+        map.hidden = !asMap;
+        grid.hidden = asMap;
+        apply();
+      });
+    });
+  }
+
+  /* ---------- wiki article: mark the section being read in the contents list ---------- */
+  function initWikiToc() {
+    var toc = $("[data-toc-side]");
+    if (!toc || !("IntersectionObserver" in window)) return;
+    var links = $all("a", toc), byId = {}, seen = {};
+    links.forEach(function (a) { byId[a.getAttribute("href").slice(1)] = a; });
+    var heads = Object.keys(byId).map(function (id) { return document.getElementById(id); }).filter(Boolean);
+    function mark() {
+      var current = heads[0];
+      heads.forEach(function (h) { if (h.getBoundingClientRect().top < 140) current = h; });
+      links.forEach(function (a) { a.classList.toggle("on", current && a.getAttribute("href") === "#" + current.id); });
+    }
+    var io = new IntersectionObserver(mark, { rootMargin: "-120px 0px -60% 0px" });
+    heads.forEach(function (h) { io.observe(h); });
+    window.addEventListener("scroll", debounce(mark, 60), { passive: true });
+    mark();
+  }
+
   function boot() {
     initTheme();
+    initWikiGraph();
+    initWikiIndex();
+    initWikiToc();
     $all("form.omni").forEach(initOmni);
     initSearchPage();
     initDocFilter();

@@ -1,0 +1,11 @@
+#!/opt/py/bin/python
+"""websearch "plain words": web search through the box's relay. One search at a time; it may take a while."""
+import sys, urllib.parse, urllib.request
+q = ' '.join(sys.argv[1:]).strip()
+if not q:
+    sys.exit('usage: websearch "search words"')
+try:
+    with urllib.request.urlopen('http://127.0.0.1:8765/?' + urllib.parse.urlencode({'q': q}), timeout=7500) as r:
+        print(r.read().decode('utf8'))
+except OSError as exc:
+    sys.exit(f'web search is not available in this run ({exc})')

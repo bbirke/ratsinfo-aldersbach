@@ -72,11 +72,11 @@ def test_geocode_guard():
 
 
 def test_model_answers_are_retried(monkeypatch):
-    answers = iter(["no json", '[{"id": "1", "include": true, "title": "T", "title_de": "T", "group": "plans", "dossier": 9}]',
-                    '[{"id": "1", "include": true, "title": "T", "title_de": "T", "group": "plans", "dossier": 2}]'])
+    answers = iter(["no json", '[{"id": "1", "include": true, "title": "T", "title_de": "T", "group": "nonsense"}]',
+                    '[{"id": "1", "include": true, "title": "T", "title_de": "T", "group": "plans"}]'])
     monkeypatch.setattr(update.xi, "chat", lambda messages: next(answers))
-    check = lambda rows: update.check_review(rows, {"1"}, 2)
-    assert update.ask_json([], check)[0]["dossier"] == 2
+    check = lambda rows: update.check_review(rows, {"1"})
+    assert update.ask_json([], check)[0]["group"] == "plans"
     monkeypatch.setattr(update.xi, "chat", lambda messages: "[]")
     with pytest.raises(update.Stop):
         update.ask_json([], check)

@@ -1,0 +1,19 @@
+# Aldersbach und die 380-kV-Leitung: Trasse, Ökokontofläche und Straßennutzung
+
+Aldersbach ist von der geplanten 380-kV-Ersatzleitung Pirach-Pleinting der TenneT TSO GmbH betroffen. Der Abschnitt 2 führt von Prienbach nach Pleinting und ist etwa 44 Kilometer lang. In der Gemeinde sind sieben neue Masten geplant. Die Gemeinde unterstützt die Trasse 2B, die später Trasse 2 b - Aldersbach Mitte genannt wurde. Gegen die Trasse 2A spricht sie sich aus. Der Gemeinderat hat den Bauantrag für eine Ökokontofläche in den Mooswiesen genehmigt. Zudem wurden Verträge für den Zugang, die Wartung und die Straßennutzung während der Bauphase beschlossen. Der Straßennutzungsvertrag wurde bereits abgeschlossen. Das Planfeststellungsverfahren wurde 2025 eingeleitet. Im August 2026 fand eine Anhörung statt. [30.07.2025#TOP12; 2025-02:14; 2025-04:17; 2026-04:16; 19.02.2025#TOP09; 17.03.2025#TOP05; 29.07.2026#TOP12]
+
+## Was die Leitung ist und warum Aldersbach betroffen ist
+
+Die TenneT TSO GmbH plant die neue 380-kV-Leitung zwischen Prienbach und Pleinting als Abschnitt 2 des Ersatzprojekts Pirach-Pleinting. Der Abschnitt ist Teil des Gesamtprojekts von der österreichischen Grenze bis nach Pleinting. Die Trasse folgt größtenteils der bestehenden 220-kV-Leitung. Diese soll nach der Inbetriebnahme der neuen Leitung entfernt werden. Von den 114 für den Abschnitt geplanten Masten sollen sieben in Aldersbach stehen. In den Mooswiesen plant die GreenneT Stiftung eine zusätzliche Ökokontofläche. [30.07.2025#TOP12; 2025-04:17; 17.03.2025#TOP05]
+
+## Trasse 2A gegen 2B
+
+Während der Bürgerbeteiligung, die bis zum 31. Juli 2025 lief, gingen drei Stellungnahmen von Bürgern oder Organisationen aus Aldersbach ein. Alle lehnten die Trasse 2A ab. Diese wird von einigen Bürgern in Vilshofen bevorzugt. Die Gemeinde schloss sich den Argumenten an. Die Trasse 2A würde die Leitung verlängern. Es wären mindestens zwei zusätzliche Masten nötig. Landwirte würden belastet. Der örtliche Modellflugclub wäre ernsthaft betroffen oder die Nutzung wäre unmöglich. Seine Anlagen müssten abgebaut werden. Die Gemeinde bat daher darum, dass das Verfahren mit der Trasse 2B von TenneT fortgesetzt wird. Bei der Anhörung an der Regierung von Niederbayern am 17. August 2026 unterstützte sie erneut die Trasse 2 b - Aldersbach Mitte. [30.07.2025#TOP12; 2026-04:16]
+
+## Ökokontofläche und Verträge
+
+Die Ökokontofläche wurde zunächst aufgeschoben. Im Dezember 2024 verschob der Gemeinderat die Entscheidung über den Bauantrag für die Ökokontofläche Mooswiesen, da keine endgültige Entscheidung getroffen werden konnte. Im Februar 2025 genehmigte er den Antrag. Im März 2025 beschloss er einen Sondervertrag mit der TenneT TSO GmbH aus Bayreuth. Dieser betrifft den Zugang zu den Flächen der Ökokontofläche und deren Wartung. Im Juli 2026 genehmigte der Gemeinderat einen separaten Sondernutzungsvertrag mit der TenneT TSO GmbH für die Bauphase. Mehrere Gemeindestraßen in Meiering, Beiglöd und Harreröd müssen über die gewöhnliche öffentliche Nutzung hinaus verwendet werden. Der Vertrag regelt die Straßennutzung, mögliche Schäden und die Vermeidung wirtschaftlicher Nachteile für die Gemeinde. Der Bürgermeister wurde mit der Unterzeichnung beauftragt. Im Newsletter der Gemeinde 2026 wird berichtet, dass der Vertrag abgeschlossen wurde. [12.12.2024#TOP05; 19.02.2025#TOP09; 17.03.2025#TOP05; 29.07.2026#TOP12; 2026-04:16]
+
+## Was die Bewohner merken und was noch offen ist
+
+Vor dem geplanten Bau kündigte TenneT Boden- und geotechnische Vorarbeiten in Aldersbach vom 7. Juli bis 26. September 2025 an. Dazu gehören Besichtigungen, vorübergehende Arbeits- und Lagerflächen, mögliche Munitionssuche und Bohrungen entlang der möglichen Trasse. Die rechtliche Grundlage ist §44 des Energiewirtschaftsgesetzes (EnWG). Offen sind noch das Ergebnis des Planfeststellungsverfahrens und die endgültige Trasse. Ein Baubeginn wurde noch nicht bekannt gegeben. [2025-02:14; 2026-04:16]

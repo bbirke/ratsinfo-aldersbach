@@ -1,0 +1,479 @@
+{
+ "380-kv-leitung-pirach-pleinting-und-oekokonto-mooswiesen": {
+  "research": true,
+  "reason": "The article leaves the plan-approval outcome, final route and construction timing open, and those are decided or documented by the Regierung von Niederbayern and TenneT rather than by the municipality. Because the plan-approval case has a public procedure with official notices and plans, the answer is likely available outside council documents.",
+  "question": "Residents need to know where the Planfeststellungsverfahren for the 380 kV Pirach–Pleinting line, section 2, currently stands and when the Regierung von Niederbayern will decide or provide further opportunities for public participation. Find the authority's official procedure page, notices and any published decision or plans showing the final route and mast sites in Aldersbach, as well as any official project-owner announcement on the construction timetable.",
+  "additions": [
+   "procedure",
+   "map"
+  ],
+  "unfinished": true,
+  "article": "4674c1f14589",
+  "evidence": {
+   "official": [
+    "https://www.regierung.niederbayern.bayern.de/service/planfeststellungsverfahren/energieversorgungsleitungen/20250617_prienbach_pleinting/index.html",
+    "https://www.tennet.eu/de/projekte/pirach-pleinting/abschnitt-2-prienbach-pleinting",
+    "https://www.regierung.niederbayern.bayern.de/mam/service/raumordnung/raumordnungsverfahren/20230417_lpb.pdf"
+   ],
+   "answerable": "yes",
+   "gain": "Die öffentliche Auslegung für Abschnitt 2 begann im Juni 2025; seit Herbst 2025 werden Hinweise und Einwendungen bearbeitet, und die Planunterlagen sind bei der Regierung von Niederbayern einsehbar. Ein Termin für Entscheidung oder weitere Beteiligung sowie ein Bauzeitplan sind aus den offiziellen Treffern nicht ersichtlich."
+  },
+  "selected": true,
+  "compared": "87ddcf0b5e51",
+  "selection": "Major disputed transmission corridor affecting many residents and landowners; the official procedure and plan documents support a route/mast-site map and make the current stage transparent until a decision is reached."
+ },
+ "aerztehaus-steg": {
+  "research": false,
+  "reason": "The article's only concrete unresolved issue is whether the Staatliches Bauamt Passau has approved or will approve the traffic light at the St 2083 crossing; that is an individual administrative approval, and no dedicated public procedure page or published plans are identified. The remaining missing cost and funding-share details are municipal award or budget matters, while general Städtebauförderung rules would not answer an Aldersbach-specific question.",
+  "question": "",
+  "additions": [],
+  "unfinished": false,
+  "article": "e6b9782d30e1"
+ },
+ "batteriespeicher-am-umspannwerk-poerndorf": {
+  "research": false,
+  "reason": "The remaining open points are company or administrative status updates—whether the first plant has been commissioned and whether Bayernwerk Natur has since submitted plans for the second project. These are not reliably answered by an official public procedure page or published plans, so research would only produce a weak status note.",
+  "question": "",
+  "additions": [],
+  "unfinished": true,
+  "article": "70358609e28a"
+ },
+ "baugebiet-schwaig-x": {
+  "research": false,
+  "reason": "The remaining open points are the council's future Satzungsbeschluss and pending individual water-law and construction-access permits. No dedicated public procedure page or published plans are identified, and permit status for a single site is not reliably published, so research would not answer an important public question.",
+  "question": "",
+  "additions": [],
+  "unfinished": false,
+  "article": "f4f43ab35843"
+ },
+ "bauschutt-recyclinganlage-hiendloed": {
+  "research": false,
+  "reason": "The open point is whether the Landratsamt Passau has issued the amendment permit and with what conditions, but that is the status of a single immission-control permit and no dedicated public procedure page or published plans are indicated. The municipal special-use contract and council conditions are not a question for another authority's public sources.",
+  "question": "",
+  "additions": [],
+  "unfinished": true,
+  "article": "a3954dd74e0c"
+ },
+ "breitbandausbau-in-aldersbach": {
+  "research": true,
+  "reason": "The article says the engineering office has determined addresses and a tender is due at the end of 2026, but residents are not told which addresses or areas are actually included, especially in Walchsing, nor the current award and construction timetable. That should be traceable through official procurement notices, published project plans, and UGG/Leonet public information.",
+  "question": "Find the public tender and award notices and any published project plan or area list for Aldersbach's funded fibre expansion, including the Walchsing areas left out of the 2022 commercial build, and establish the current status and timetable. Also check public UGG/Leonet information on the Walchsing takeover, remaining connections and later densification.",
+  "additions": [
+   "map",
+   "procedure"
+  ],
+  "unfinished": true,
+  "article": "d76ee482ae6b",
+  "evidence": {
+   "official": [
+    "https://www.landkreis-passau.de/wirtschaft-bildung-schulen/breitband/aldersbach/aldersbach-ii/",
+    "https://www.landkreis-passau.de/media/4019/muster_bekanntmachung_auswahlverfahren_2_aldersbach_m4_210515.pdf",
+    "https://www.schnelles-internet.bayern.de/ablage/BbR/PB/251113_Projektbeschreibung_Aldersbach_V4.pdf",
+    "https://www.schnelles-internet.bayern.de/ablage_foerderfortschritt/pdf/12004/170316_Projektbeschreibung_Aldersbach-V1.pdf",
+    "https://unseregrueneglasfaser.de/gemeinden/aldersbach/",
+    "https://www.landkreis-passau.de/wirtschaft-bildung-schulen/breitband/aldersbach/"
+   ],
+   "answerable": "partly",
+   "gain": "Residents can consult the county’s official Aldersbach broadband pages, the project-description PDFs and the selection-procedure notice to see the documented preliminary expansion area and procurement documents, and UGG’s page for its Aldersbach build/availability status. The hits do not settle the actual tender/award result or the Walchsing takeover and later densification timetable."
+  },
+  "selected": true,
+  "compared": "87ddcf0b5e51",
+  "selection": "Broadband coverage affects many households; the current project descriptions and UGG information allow an expansion-area map and make the Walchsing gaps visible, even though the award and takeover timetable remain unresolved."
+ },
+ "dorferneuerung-kriestorf-uttigkofen-und-haidenburg": {
+  "research": true,
+  "reason": "The article reports the ALE's tax-capacity objection but not the funding rules, thresholds or figures behind it, leaving residents unable to judge Haidenburg's eligibility or next steps; these are held outside the council and should be in public programme rules and official statistics. The Haidenburg matter is still under way.",
+  "question": "Residents want to know what the ALE's reference to Aldersbach's tax capacity means for Haidenburg's eligibility and how the planned urban improvement relates to the funding programme. The researcher should find the current Dorferneuerung funding rules and thresholds, the official tax-capacity figures for Aldersbach, and any published ALE procedure or timetable for the Haidenburg application.",
+  "additions": [
+   "procedure",
+   "figures"
+  ],
+  "unfinished": true,
+  "article": "d102b5c979e5",
+  "evidence": {
+   "official": [
+    "https://www.statistikdaten.bayern.de/genesis/online?operation=table&code=79111-105r&bypass=true&levelindex=0&levelid=1741460455344"
+   ],
+   "answerable": "partly",
+   "gain": "Residents can retrieve Aldersbach’s official Steuerkraftmesszahl from the GENESIS table, but the hits do not explain how the ALE applies it to Haidenburg’s eligibility or publish a Haidenburg procedure or timetable."
+  },
+  "selected": false,
+  "compared": "87ddcf0b5e51",
+  "selection": "Only the raw tax-capacity figure is available; the decisive ALE eligibility rules and any Haidenburg procedure or timetable are missing, and the result would mainly concern individual funding applicants."
+ },
+ "feuerwehrhaus-uttigkofen-haidenburg-und-schuetzenheim": {
+  "research": true,
+  "reason": "Residents cannot tell exactly which land the Haidenburg/Häusling development plan covers or at what stage the public planning and water-law steps stand; those plans and notices sit with the planning and permitting authorities rather than the council minutes. Official boundary plans and procedure notices should make the site and next participation step publicly verifiable.",
+  "question": "Residents need to know exactly where the Haidenburg/Häusling development-plan area, including the Schützenheim special area, lies and what stage the formal planning and water-law procedures have reached. Find the official boundary plan or notice, any published draft, and the next public-display, participation or decision step.",
+  "additions": [
+   "map",
+   "procedure"
+  ],
+  "unfinished": true,
+  "article": "330c84fed660",
+  "evidence": {
+   "official": [
+    "https://www.aldersbach.de/neuigkeiten/aufstellung-des-bebauungsplanes-allgemeines-wohngebiet-wa-haidenburghaeusling-sowie-sondergebiet-so-schuetzenheim/",
+    "https://www.uvp-verbund.de/trefferanzeige?docuuid=1C4691E0-B901-4639-A3B2-8DAC41DCA583",
+    "https://www.landkreis-passau.de/media/9412/2amtlicher-verordnungsentwurf-mit-anlagen-wasserschutzgebiet-tiefbrunnen-haidenburg.pdf",
+    "https://www.landkreis-passau.de/media/9411/1bekanntmachungstext-gehobene-erlaubnis-und-aenderungsverordnung-amtlicher-verordnungsentwurf.pdf"
+   ],
+   "answerable": "partly",
+   "gain": "Residents learn that the combined WA Haidenburg/Häusling and SO Schützenheim plan has been formally initiated, and that the Haidenburg deep well is in a separate water-law procedure for a renewed extraction permit and protection-zone designation. The hits do not yet establish the precise plan boundary or a concrete next display/participation date."
+  },
+  "selected": false,
+  "compared": "87ddcf0b5e51",
+  "selection": "The precise development-plan boundary and next participation date are not established; what remains is essentially the formal initiation plus a separate water-law procedure, which is too little for a durable section."
+ },
+ "feuerwehrwesen-der-gemeinde-aldersbach": {
+  "research": false,
+  "reason": "The open points are the municipal procurement of a fire-service needs plan and the municipality's own siren and children's-brigade rollout. These are internal municipal purchasing and project matters; any public-source check would mainly confirm whether the contract or works have progressed, not answer a question held by another authority or body.",
+  "question": "",
+  "additions": [],
+  "unfinished": false,
+  "article": "29d22b484f9c"
+ },
+ "friedhoefe-und-urnenwaende": {
+  "research": false,
+  "reason": "The only open points are the status of the municipality’s own urn-wall tender/construction and the replacement waste container, which are internal municipal procurement and construction matters. No external authority, court, association, or public procedure page is identified that would provide a researchable answer.",
+  "question": "",
+  "additions": [],
+  "unfinished": false,
+  "article": "d76a32f0914f"
+ },
+ "gemeindliche-gebaeude-und-bauunterhaltung": {
+  "research": false,
+  "reason": "The remaining open points are the municipality’s own planning and procurement steps for the Bräustüberl toilets and Rathaus meeting hall, not a decision or document held by an outside authority. The article identifies no permit, grant, or public procedure whose status official public sources would probably reveal.",
+  "question": "",
+  "additions": [],
+  "unfinished": false,
+  "article": "7f7bded4a0ce"
+ },
+ "gemeindlicher-bauhof-neubau-und-ausstattung": {
+  "research": false,
+  "reason": "The only important open question is when construction will begin and whether the required building and water-law approvals have been sought or granted. Those are individual approvals, and the article identifies no dedicated public procedure page or published plans; authorities generally do not publish the status of a single building or water permit.",
+  "question": "",
+  "additions": [],
+  "unfinished": true,
+  "article": "7bc52a675a9a"
+ },
+ "gewerbegebiet-uttigkofen-eggerting": {
+  "research": false,
+  "reason": "The remaining open question is when Aldersbach will hold the public display and consultation and when the plan will be adopted; those are steps controlled by the municipality itself, not by another authority, and no external public source can be expected to answer them now. The archaeological-monument, flood-zone and water-discharge points are either already summarised or would only concern individual permit status or general background.",
+  "question": "",
+  "additions": [],
+  "unfinished": true,
+  "article": "fd6697d95b8c"
+ },
+ "haushalt-und-jahresrechnung-der-gemeinde": {
+  "research": false,
+  "reason": "The article concerns the municipality's own budget and annual accounts, which are internal municipal financial matters. Any open question about figures, reserves or future planning would not be answered by a separate external authority or public procedure.",
+  "question": "",
+  "additions": [],
+  "unfinished": false,
+  "article": "50c5831c57bf"
+ },
+ "ile-foerderprogramme-klosterwinkel": {
+  "research": true,
+  "reason": "The article explains the programmes and past decisions but does not give the current application deadlines, forms or contact point for owners and clubs. Those procedural details are held and published by ILE Klosterwinkel or the responsible district/state funding office, not by the municipal council.",
+  "question": "Find the current application deadlines, required documents and submission contact for the ILE vacancy programme and the 2027 Regionalbudget as published by ILE Klosterwinkel or the responsible district/state office. Establish when the 2027 Regionalbudget applications are selected and when applicants can expect a decision.",
+  "additions": [
+   "procedure"
+  ],
+  "unfinished": true,
+  "article": "cf9fdca00a38",
+  "evidence": {
+   "official": [
+    "https://www.klosterwinkel.de/regionalbudget/",
+    "https://www.klosterwinkel.de/media/foerderanfrage_2027.pdf",
+    "https://www.egglham.de/fileadmin/user_upload/Autoren/ILE/Aufruf_ILE.pdf",
+    "https://www.klosterwinkel.de/",
+    "https://www.regierung.mittelfranken.bayern.de/mam/aufgaben/sg24/20240425_ile_klosterwinkel.pdf",
+    "https://www.klosterwinkel.de/foerderprogramm-innenentwicklung/"
+   ],
+   "answerable": "partly",
+   "gain": "Residents learn that 2027 Regionalbudget applications run until 14 January 2027, use the ILE Klosterwinkel Förderanfrage (with a De-minimis declaration where relevant), and can contact ILE project manager Stephan Romer at romer@aldersbach.de or the Rathaus Aldersbach. The official pages say projects are formally checked and then put to the ILE decision committee, but they do not publish a fixed selection or decision date."
+  },
+  "selected": false,
+  "compared": "87ddcf0b5e51",
+  "selection": "Deadlines and contacts are relevant mainly to funding applicants, and no fixed selection or decision date was found; this does not justify a standalone community section."
+ },
+ "kindergaerten-st-maria-und-st-michael": {
+  "research": true,
+  "reason": "The article never gives the actual kindergarten fees and leaves open what parents will pay once the temporary 100-euro deduction ends; that depends on the operator's fee schedule and the State's pending BayKiBiG reform rather than on council documents alone. Official State funding rules and Caritas publications should show the current rates, the final State rules, or the timetable for recalculating local fees.",
+  "question": "Residents and parents need to know the monthly fees charged at St. Maria and St. Michael from 1 January 2027 and from 1 September 2027, after the operator's temporary 100-euro deduction ends, including whether the lost State subsidy is restored or replaced. Find Caritas's published fee schedules and the final BayKiBiG rules or decisions that set the State contribution and any recalculated local fees; if the local rates are not yet fixed, find the authoritative timetable or procedure for setting them.",
+  "additions": [
+   "figures"
+  ],
+  "unfinished": true,
+  "article": "ad1fda7d3f5d",
+  "evidence": {
+   "official": [
+    "https://kinder-st-michael.de/wp-content/uploads/2026/05/Gebuehrenordnung-2026-27.pdf",
+    "https://www.kindergarten-st-maria.de/gebuehren/",
+    "https://www.stmas.bayern.de/themen/kindertagesbetreuung/finanzierung/beitragszuschuss.php",
+    "https://www.gesetze-bayern.de/Content/Document/BayKiBiG-23"
+   ],
+   "answerable": "partly",
+   "gain": "The official state sources confirm that the 100-euro state Beitragszuschuss ends at the end of 2026 and does not show a restored or equivalent per-child replacement. The published local schedules/pages do not yet fix the 2027/28 fees; St. Michael's operator only commits to reviewing fees at least once a year and notifying parents of changes."
+  },
+  "selected": true,
+  "compared": "87ddcf0b5e51",
+  "selection": "Directly affects many families; the definitive end of the 100-euro state subsidy, the absence of a replacement and the pending local fee-setting process are durable, decision-relevant facts that can be updated when rates are fixed."
+ },
+ "klimaschutz-und-energieplanung": {
+  "research": true,
+  "reason": "The article gives only a rough description and total size of the wind priority area east of Haidenburg, so residents cannot tell where its two subareas lie or which places and parcels are affected. That information should be held in the Regionaler Planungsverband Donau-Wald's published regional plan and maps.",
+  "question": "Residents cannot tell from the article exactly where the two subareas of the wind priority area east of Haidenburg lie or which areas and parcels are affected. Find the binding regional plan map and text for the energy chapter and report the spatial boundaries, the size and location of each subarea, and any site-specific restrictions stated for the designation.",
+  "additions": [
+   "map"
+  ],
+  "unfinished": false,
+  "article": "6192f3a9d11e",
+  "evidence": {
+   "official": [
+    "https://regierung.niederbayern.bayern.de/regierungsbezirk/energiewende/fortschreibung_regionalplan_donau_wald/index.html",
+    "https://www.region-donau-wald.de/fileadmin/user_upload/pdfs/Regionalplan/laufende_Fortschreibungen/Windenergie/Beteiligungsverfahren/2025_07_21_Unterlagen.pdf",
+    "https://www.region-donau-wald.de/regionalplan",
+    "https://www.regierung.niederbayern.bayern.de/mam/service/raumordnung/regionalplanung/rp_dw_b3_text_110714.pdf",
+    "https://www.region-donau-wald.de/fileadmin/user_upload/pdfs/Regionalplan/laufende_Fortschreibungen/Energie/Billigungsbeschluss/TOP2PA_Sitzungsunterlagen.pdf",
+    "https://www.region-donau-wald.de/regionalplan/b-iii-energie",
+    "https://www.ruhmannsfelden.de/app/download/5820994108/2025_07_21_Unterlagen+Vorranggebiet+Windenergie.pdf",
+    "https://www.region-donau-wald.de/fileadmin/user_upload/pdfs/Regionalplan/laufende_Fortschreibungen/Windenergie/Beteiligungsverfahren_Nr._2/2026_06_22_R12_Windenergie_Anlage_1_Umweltbericht.pdf",
+    "https://www.regierung.niederbayern.bayern.de/mam/service/raumordnung/regionalplanung/rp_dw_b3_karte_windenergie_250814.pdf"
+   ],
+   "answerable": "yes",
+   "gain": "Residents can use the official energy-chapter map and text to see precisely where the two subareas east of Haidenburg lie, their size and location, and the site-specific restrictions attached to the designation. This replaces the article’s vague description with the affected areas and boundaries."
+  },
+  "selected": true,
+  "compared": "87ddcf0b5e51",
+  "selection": "The wind priority area is disputed and parcel-specific; the official regional-plan map and text give the precise location, size and restrictions of both subareas east of Haidenburg and replace the vague description."
+ },
+ "knorr-bremse-erweiterung-aldersbach-nord": {
+  "research": false,
+  "reason": "The only open point is the status or conditions of the district authority's immission-control approval and the company's construction progress, which the council does not hold. The article indicates no dedicated public procedure page or published plans, and merely checking whether a permit or completion has occurred meanwhile is not sufficient for research under the rules.",
+  "question": "",
+  "additions": [],
+  "unfinished": false,
+  "article": "196f16dc35cc"
+ },
+ "kommunalwahl-2026-und-gemeinderat-2026-2032": {
+  "research": true,
+  "reason": "The article reports only preliminary election figures, leaving the certified final result of the 2026 municipal election as a substantive gap. That result is held and published by the district election authority or state statistical office outside the council and should be available in official statistics.",
+  "question": "Residents still need the certified final result of the 8 March 2026 municipal election, because the article reports only preliminary figures. The researcher should find the official final turnout, vote shares and seat allocation and note whether they differ from the preliminary result.",
+  "additions": [
+   "figures"
+  ],
+  "unfinished": false,
+  "article": "9c687576c0ef",
+  "evidence": {
+   "official": [],
+   "answerable": "no",
+   "gain": "Keine verwertbare Ergänzung: Die Treffer enthalten nur allgemeine Landesinformationen oder Bekanntmachungen anderer Gemeinden, aber kein amtliches Endergebnis für Aldersbach mit Wahlbeteiligung, Stimmenanteilen und Sitzverteilung."
+  },
+  "selected": false,
+  "selection": "no official sources found for this question"
+ },
+ "kultur-tourismus-und-buechereien": {
+  "research": false,
+  "reason": "The only substantive open item is whether the amended LEADER application for Klostererlebnis Aldersbach has been approved, which is a grant-status question and the article identifies no public procedure page or published plans. The other open item is internal municipal website work, while the 2027 announcements are forward programming rather than an answer held outside the council.",
+  "question": "",
+  "additions": [],
+  "unfinished": false,
+  "article": "848b5ce283b5"
+ },
+ "photovoltaikpark-edelsbrunn-und-regionalwerke": {
+  "research": false,
+  "reason": "The only open points are the project's completion date and the status or consequences of the tight funding conditions. These concern the state of a single project and would be decided by the project company or funding authority; the article points to no public procedure page or published plans that would reliably supply the answer, so research would at most yield a status update.",
+  "question": "",
+  "additions": [],
+  "unfinished": true,
+  "article": "17d4946497bf"
+ },
+ "satzungen-und-verordnungen": {
+  "research": true,
+  "reason": "The article names several roads and an 11 m² strip but gives no map or parcel-level location, so residents cannot tell which road sections and parcels the dedications cover. Official cadastral maps from the state survey authority, outside the council, should locate them.",
+  "question": "Find official cadastral maps or dedication plans showing exactly where the road sections affected by the 2026 dedications run, including the 11 m² strip added to Sagmeistergarten and the parts of Stocköder Straße treated as a municipal connecting road or a public field and forest path. Residents need to know which parcels and road segments are covered.",
+  "additions": [
+   "map"
+  ],
+  "unfinished": false,
+  "article": "834111337a4b",
+  "evidence": {
+   "official": [],
+   "answerable": "no",
+   "gain": "Die Treffer betreffen Pfarrkirchen, allgemeine Kataster- oder Widmungsinformationen bzw. andere Orte; zu Aldersbach, den Widmungen 2026, dem 11-m²-Streifen und der Stocköder Straße liefern sie nichts."
+  },
+  "selected": false,
+  "selection": "no official sources found for this question"
+ },
+ "seniorenwohnen-in-aldersbach": {
+  "research": false,
+  "reason": "The only important unresolved point is whether the private building permit has been granted and when construction will start; these are routine permit and private-project matters not normally published by the district or owner, and no dedicated public procedure page or published plans are identified. The floodplain issue is already stated, so a more detailed flood map would be background rather than answering the central question.",
+  "question": "",
+  "additions": [],
+  "unfinished": true,
+  "article": "05ffcb9aef4f"
+ },
+ "spielplatz-st-peter": {
+  "research": false,
+  "reason": "The playground is completed and in use, so no important open question remains. The only conceivable gap is whether the Landratsamt issued the final floodplain/building permit, but that is a single-site permit not ordinarily published in official public sources.",
+  "question": "",
+  "additions": [],
+  "unfinished": false,
+  "article": "103ff0072239"
+ },
+ "staedtebaufoerderung-brauereiumfeld-und-zisterzienserstrasse": {
+  "research": false,
+  "reason": "The remaining open points are the pending funding application and detailed construction planning for the Zisterzienserstraße phase, which are individual municipal and Regierung decisions; the article gives no indication of a dedicated public procedure page or published plans, so public research would probably only confirm a grant status.",
+  "question": "",
+  "additions": [],
+  "unfinished": true,
+  "article": "ee8d9db6d4a1"
+ },
+ "strassen-wege-und-bruecken": {
+  "research": true,
+  "reason": "The article leaves residents without the concrete scope, timing, traffic arrangements and participation opportunities for the 2027 St 2109 and Ritter-Ortolf-Straße project. Those are decided and documented outside the council by the Staatliches Bauamt Passau and the urban development funding authority, whose plans and notices are likely to be public.",
+  "question": "What is the current status, exact extent, schedule and traffic management of the 2027 St 2109 renovation in Aldersbach and the connected Ritter-Ortolf-Straße urban-design measure? Find the Staatliches Bauamt Passau's published plans and notices and the funding authority's procedural information, including any resident participation opportunities and published diversion or closure arrangements.",
+  "additions": [
+   "map",
+   "procedure"
+  ],
+  "unfinished": true,
+  "article": "d6f0d63e2871",
+  "evidence": {
+   "official": [],
+   "answerable": "no",
+   "gain": "Nothing reliable: the official hits concern the separate St 2109 bypass projects and the Egglham plan-approval procedure, while the Ritter-Ortolf-Straße item appears only in an excluded council notice and gives no schedule, extent, or traffic arrangements for the 2027 renovation."
+  },
+  "selected": false,
+  "selection": "no official sources found for this question"
+ },
+ "vergabeverfahren-fuer-freiflaechenphotovoltaikanlagen": {
+  "research": true,
+  "reason": "The article leaves open where the Wetzstein and Neustift projects stand and exactly which areas they affect; these are public planning procedures whose notices and plans should be available from the municipality or district. A map and procedure status would answer residents' practical questions.",
+  "question": "What is the current status of the planning procedures for the solar projects in Wetzstein and Neustift that the council allowed to proceed, and which exact areas do they cover? Find the published planning notices, draft site plans and any public participation dates from the municipality or Landratsamt Passau.",
+  "additions": [
+   "map",
+   "procedure"
+  ],
+  "unfinished": true,
+  "article": "c90eb00a6491",
+  "evidence": {
+   "official": [],
+   "answerable": "no",
+   "gain": "Kein Wissensgewinn: Die Treffer enthalten keine Angaben zum Verfahrensstand oder zu den Flächen der Solarprojekte in Wetzstein und Neustift."
+  },
+  "selected": false,
+  "selection": "no official sources found for this question"
+ },
+ "wasser-und-abwassergebuehren-sowie-herstellungsbeitraege": {
+  "research": false,
+  "reason": "The article already answers the central public questions about the new rates, the split, the chargeable areas, effective dates and development contributions. Any remaining questions concern individual assessments or the municipality's internal fee statutes and calculation, not a decision or document held by another authority that is likely to be published.",
+  "question": "",
+  "additions": [],
+  "unfinished": false,
+  "article": "54217b22a34b"
+ },
+ "wasserversorgung-und-abwasserentsorgung": {
+  "research": true,
+  "reason": "The article leaves the status and participation opportunities in the Landratsamt Passau water-law permit procedure for the shared treatment plant unresolved, although the procedure was publicly announced; the district authority, not the council, holds the notices, application documents and decision. Official notices or a procedure page should show the current step and whether residents can inspect or comment, and the matter is still running.",
+  "question": "Find out from Landratsamt Passau and its public notices whether the water-law permit procedure for the Kläranlage Aldersbach has been decided or remains pending, and what the current procedural step and timetable are. Identify whether residents can inspect the application, plans or hydraulic calculations, whether a participation or objection period is open or has closed, and, if a decision exists, what conditions it contains.",
+  "additions": [
+   "procedure"
+  ],
+  "unfinished": true,
+  "article": "d2c60e830832",
+  "evidence": {
+   "official": [
+    "https://www.landkreis-passau.de/media/16648/1-bekanntmachungstext.pdf"
+   ],
+   "answerable": "yes",
+   "gain": "Residents learn that the water-law permit procedure for the Aldersbach sewage plant is at the public-participation stage: the application documents can be inspected and objections lodged with the Landratsamt Passau or Gemeinde Aldersbach until 22 December 2026. The notice also indicates that no permit decision with conditions has yet been issued."
+  },
+  "selected": true,
+  "compared": "87ddcf0b5e51",
+  "selection": "The sewage-plant permit is at an actionable public-participation stage, with documents open to inspection and objections possible until 22 December 2026; this explains the pending decision and remains relevant for months."
+ },
+ "zuschuesse-an-vereine-und-familien": {
+  "research": false,
+  "reason": "This concerns municipal grant guidelines and council decisions on grants to clubs and families, which are internal municipal matters. Any open questions about current rules or individual awards belong to the municipality and its council documents, not to external public sources.",
+  "question": "",
+  "additions": [],
+  "unfinished": false,
+  "article": "c9399026891d"
+ },
+ "ehrungen-und-buergermedaillen": {
+  "research": false,
+  "reason": "The article concerns the municipality's own awards to named private residents, a municipal and personal matter decided by the council. Any remaining detail, such as the spelling of a name or the exact grounds, belongs to municipal records or private persons rather than to an external authority or official public source.",
+  "question": "",
+  "additions": [],
+  "unfinished": false,
+  "article": "c6b4af3746c0"
+ },
+ "homepage-und-heimat-info-app": {
+  "research": false,
+  "reason": "The remaining questions concern the municipality's own procurement, operation and design of its website and app, including the planned assistant-name survey. These are internal municipal/purchase matters, and any answer would be held by the municipality or Cosmema rather than in an official public source from another authority.",
+  "question": "",
+  "additions": [],
+  "unfinished": false,
+  "article": "1eb54b91ffa9"
+ },
+ "ortsumfahrung-st-2109-egglham-aidenbach-aldersbach": {
+  "research": true,
+  "reason": "The article reports that planning is ongoing and that residents may object, but does not say where the Egglham procedure stands, when the plans can be inspected, or how the Aidenbach–Aldersbach procedure will be opened. Those facts lie with the Regierung von Niederbayern and the Staatliches Bauamt Passau, whose public procedure notices and project plans should contain them.",
+  "question": "Find out from the Regierung von Niederbayern and the Staatliches Bauamt Passau where the plan approval procedure for the Egglham section currently stands, when and where the plans are available for inspection and objections or comments can be submitted, and what the next procedural steps and dates are. For the Aidenbach–Aldersbach section, establish what stage the approval planning has reached, when a formal plan approval procedure with public participation is expected, and how residents can take part. Also obtain the official route or corridor plans showing the course of the planned bypass and its connections through Egglham, Aidenbach and Aldersbach.",
+  "additions": [
+   "map",
+   "procedure"
+  ],
+  "unfinished": true,
+  "article": "6f883ac474c2",
+  "evidence": {
+   "official": [
+    "https://regierung.niederbayern.bayern.de/service/planfeststellungsverfahren/strassen/20230727_st2109/index.html",
+    "https://www.stbapa.bayern.de/strassenbau/projekte/B22S.ALSA0005.00.html",
+    "https://regierung.niederbayern.bayern.de/mam/service/planfeststellungsverfahren/aktuell/20260702_bek_st2109_egglham.pdf",
+    "https://regierung.niederbayern.bayern.de/mam/service/planfeststellungsverfahren/20230727_st2109_bekanntmachung_aidenbach.pdf",
+    "https://www.stbapa.bayern.de/strassenbau/projekte/B22S.ALSA0005.10.html"
+   ],
+   "answerable": "yes",
+   "gain": "For the Egglham section, the official pages show that the 2023 public inspection and objection phase has ended and the procedure has reached the announced Erörterungstermin stage, with the plan documents available via the Regierung page. The Aidenbach–Aldersbach section is a separate Teilprojekt still in the planning/approval-preparation stage, so residents should watch the Bauamt project page and the later formal public inspection and objection procedure."
+  },
+  "selected": true,
+  "compared": "87ddcf0b5e51",
+  "selection": "The bypass is a major disputed infrastructure project; official route and procedure information shows the Egglham hearing stage and the separate, earlier Aidenbach-Aldersbach stage, and supports a corridor map and clear next steps."
+ },
+ "sicherheitswacht-und-vandalismus": {
+  "research": true,
+  "reason": "The article leaves open what volunteers are legally allowed to do, what requirements and training apply, and how the police and Free State handle the launch; those rules and procedures sit with the Bavarian police/state rather than the municipal council.",
+  "question": "Find the Bavarian Sicherheitswacht rules that apply to Aldersbach: what tasks and powers volunteers have, what requirements and training are needed, and how residents apply and are selected. Also find whether the police or Free State have published a procedure, timetable or start date for establishing the watch here.",
+  "additions": [
+   "procedure"
+  ],
+  "unfinished": true,
+  "article": "f00a03d9ea42",
+  "evidence": {
+   "official": [
+    "https://www.gesetze-bayern.de/Content/Pdf/BaySWG?all=True",
+    "https://www.gesetze-bayern.de/Content/Document/BayVwV96521/true",
+    "https://sicherheitswacht.bayern.de/befugnisse/index.html",
+    "http://kontakte.polizei.bayern.de/",
+    "https://www.polizei.bayern.de/mam/pp-niederbayern/sonstige/kriminalit%C3%A4tslagebericht_2025.pdf"
+   ],
+   "answerable": "partly",
+   "gain": "Residents learn the exact legal limits of the volunteer watch—supporting the police and stopping, questioning or identifying people only where needed to avert a concrete danger—and that applicants must pass a police suitability test and training before appointment. The official hits do not publish a concrete Aldersbach start date or timetable; the spring-2027 date appears only in local press."
+  },
+  "selected": false,
+  "compared": "87ddcf0b5e51",
+  "selection": "The result is largely general state law and applicant requirements; no official Aldersbach establishment procedure or timetable is published, and the reported start date rests only on local press."
+ },
+ "grundschule": {
+  "research": false,
+  "reason": "The remaining open points are the outcome of Aldersbach's individual funding and room-programme discussions with the Regierung von Niederbayern and pending municipal award decisions for the OGTS extension. These are case-specific grant and procurement statuses with no identified public procedure page or published plans; official programme rules would provide only general background, not Aldersbach's current status.",
+  "question": "",
+  "additions": [],
+  "unfinished": false,
+  "article": "ab4704267db0"
+ }
+}

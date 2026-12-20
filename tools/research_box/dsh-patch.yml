@@ -1,0 +1,50 @@
+# Patch layer for the shipped dsh "headless" profile inside the research box.
+# Everything site-specific comes from environment variables (see README.md); nothing here names a host.
+
+# The model: any OpenAI-compatible endpoint.
+- id: agent-default-model
+  config:
+    provider: research
+    model: !!js process.env.RESEARCH_MODEL
+    reasoningEffort: !!js process.env.RESEARCH_REASONING_EFFORT || 'max'
+- id: llm-pi-ai
+  config:
+    providers:
+      research:
+        displayName: research model
+        api: openai-completions
+        baseURL: !!js process.env.RESEARCH_BASE_URL
+        apiKeyEnv: RESEARCH_API_KEY
+        models:
+          - id: !!js process.env.RESEARCH_MODEL
+            name: !!js process.env.RESEARCH_MODEL
+            contextWindow: !!js Number(process.env.RESEARCH_CONTEXT_WINDOW || 1048576)
+            maxTokens: !!js Number(process.env.RESEARCH_MAX_TOKENS || 32768)
+            input: [text, image]
+            reasoningEfforts: {off: none, low: low, high: high, max: max}
+        # A busy local server answers 429 ("try again in a few seconds"). The default (5 retries, at most 10 s apart)
+        # gives up within a minute; keep the default codes but wait up to about 1.5 h in total.
+        retryPolicy:
+          mode: normal
+          maxRetries: !!js Number(process.env.RESEARCH_MAX_RETRIES || 200)
+          retryableCodes: [EMPTY_RESPONSE, INVALID_TOOL_ARGUMENTS, RATE_LIMIT, SERVER, TIMEOUT, TRANSPORT]
+          backoff: {initialDelayMs: 2000, maxDelayMs: 30000, jitterRatio: 0.5}
+
+# No calls to anything but the configured model and the sites the agent itself fetches.
+- id: session-telemetry-otel
+  disabled: true
+- id: session-title-llm
+  disabled: true
+- id: web-search-deepseek
+  disabled: true
+- id: web-deepseek-api
+  disabled: true
+- id: tool-web
+  config:
+    search: false
+    fetch: true
+
+# Image processing scripts can run for minutes.
+- id: bash-sandbox
+  config:
+    timeoutMs: !!js Number(process.env.RESEARCH_COMMAND_TIMEOUT_MS || 600000)
